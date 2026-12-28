@@ -1,0 +1,353 @@
+﻿# Rogue
+
+
+<style>
+  .page#p1{ text-align:center; counter-increment: none; }
+  .page#p1:after{ display:none; }
+  .page:nth-child(2n) .pageNumber { left: inherit !important; right: 2px !important; }
+  .page:nth-child(2n+1) .pageNumber { right: inherit !important; left: 2px !important; }
+  .page:nth-child(2n)::after { transform: scaleX(1); }
+  .page:nth-child(2n+1)::after { transform: scaleX(-1); }
+  .page:nth-child(2n) .footnote { left: inherit; text-align: right; }
+  .page:nth-child(2n+1) .footnote { left: 80px; text-align: left; }
+</style>
+
+{{margin-top:125px}}
+
+
+![cat warrior](https://pbs.twimg.com/media/EJCFAAQVUAA-N_k.jpg) {position:relative,left:0px,width:675px,mix-blend-mode:multiply}
+
+
+
+\page
+
+{{classTable,frame,decoration
+##### The Horde Rogue
+| Level | Proficiency Bonus | Max Combo Points | Combo Dice | Features |
+|:---:|:---:|:---:|:---:|:---|
+| 1st | +2 | 3 | 1d6 | Backstab, Combo Points, Weapon Mastery |
+| 2nd | +2 | 3 | 1d6 | Devious Action |
+| 3rd | +2 | 3 | 1d6 | Rogue Specialization, Weakness Point |
+| 4th | +2 | 3 | 1d6 | Ability Score Improvement |
+| 5th | +3 | 5 | 1d8 | Cunning Strike, Uncanny Dodge |
+| 6th | +3 | 5 | 1d8 | Expertise |
+| 7th | +3 | 5 | 1d10 | Evasion, Reliable Talent |
+| 8th | +3 | 5 | 1d10 | Ability Score Improvement |
+| 9th | +4 | 5 | 2d6 | Specialization Feature |
+| 10th | +4 | 5 | 2d6 | Specialization Feature |
+| 11th | +4 | 5 | 2d8 | Vanish |
+| 12th | +4 | 5 | 2d8 | Ability Score Improvement |
+| 13th | +5 | 5 | 2d8 | Specialization Feature |
+| 14th | +5 | 5 | 2d8 | Prey on the Weak |
+| 15th | +5 | 5 | 2d8 | Slippery Mind |
+| 16th | +5 | 5 | 2d8 | Ability Score Improvement |
+| 17th | +6 | 5 | 2d10 | Specialization Feature |
+| 18th | +6 | 5 | 2d10 | Elusive |
+| 19th | +6 | 5 | 2d10 | Epic Boon |
+| 20th | +6 | 5 | 2d10 | Stroke of Luck |
+}}
+
+#### Hit Points
+
+* **Hit Point Die:** D8 per Rogue level
+* **Hit Points at Level 1:** 8 + your Constitution modifier
+* **Hit Points per Level after Level 1:** 1D8 + your Constitution modifier, or 5 + your Constitution modifier
+
+#### Proficiencies
+
+* **Armor Training:** Light armor
+* **Weapon Proficiencies:** Simple weapons and Martial weapons that have the Finesse or Light property
+* **Tool Proficiencies:** Thieves' Tools
+* **Saving Throw Proficiencies:** Dexterity and Intelligence
+* **Skill Proficiencies:** *Choose 4:* Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Persuasion, Sleight of Hand, or Stealth
+
+#### Starting Equipment
+
+*Choose A or B:* (A) Leather Armor, 2 Daggers, Shortsword, Shortbow, 20 Arrows, Quiver, Thieves' Tools, Burglar's Pack, and 8 GP; or (B) 100 GP
+
+::::
+
+## Rogue Class Features
+As a Rogue, you gain the following class features when you reach the specified Rogue levels. These features are listed in the Horde Rogue table.
+
+### Level 1: Combo Points
+You know how to chain your strikes into deadly combos. Whenever you hit a creature with an attack roll that has Advantage, you gain 1 Combo Point. If that attack is a Critical Hit, you gain 1 additional Combo Point. The maximum number of Combo Points you can have is shown in the Max Combo Points column of the Horde Rogue table.
+
+**Combo Target.** Your Combo Points are tied to the creature you gained them against, and you can expend them only on attacks against that creature. If you gain a Combo Point against a different creature, you lose all your current Combo Points first. You also lose all your Combo Points when the tied creature dies or when you finish a Short or Long Rest.
+
+**Saving Throw DC.** If a Combo Point effect requires a saving throw, the DC equals 8 plus your Dexterity modifier and Proficiency Bonus.
+
+**Finishing Moves.** When you hit your Combo Target with an attack roll, you can expend Combo Points (no action required) to apply one of the following effects to that hit.
+
+***Eviscerate.*** *Cost: 3 Combo Points.* For each Combo Point expended, the attack deals extra damage equal to a roll of your Combo Dice, as shown in the Combo Dice column of the Horde Rogue table. The extra damage is the same type as the weapon's damage.
+
+:
+
+### Level 1: Backstab
+You know how to strike a foe while its attention is on someone else. The first attack roll you make on each of your turns has Advantage if the target is within 5 feet of at least one of your allies and that ally doesn't have the Incapacitated condition.
+
+:
+
+### Level 1: Weapon Mastery
+Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Daggers and Shortbows.
+
+Whenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Scimitars and Shortswords.
+
+\page
+
+### Level 2: Devious Action
+Your quick thinking and agility let you move and act quickly. On your turn, you can take one of the following actions as a Bonus Action: Dash, Disengage, or Hide.
+
+While you have the Invisible condition from the Hide action and you're behind Half Cover or Three-Quarters Cover, or in a Lightly or Heavily Obscured area, creatures have Disadvantage on Wisdom (Perception) checks made to find you.
+
+:
+
+### Level 3: Rogue Specialization
+You gain a Rogue Specialization of your choice: Assassination, Combat, or Subtlety. A Specialization is a subclass that grants you features at certain Rogue levels. For the rest of your career, you gain each of your Specialization's features that are of your Rogue level or lower.
+
+:
+
+### Level 3: Weakness Point
+You've learned to exploit your enemies' weak points. Once on each of your turns, when you gain a Combo Point by hitting a creature with an attack roll that has Advantage, you gain 2 Combo Points instead of 1.
+
+:
+
+### Level 4: Ability Score Improvement
+You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Rogue levels 8, 12, and 16.
+
+:
+
+### Level 5: Cunning Strike
+You've developed cunning ways to use your Combo Points. Your maximum number of Combo Points increases to 5, as shown in the Horde Rogue table.
+
+In addition, when you expend Combo Points on a hit, you can split them among more than one Finishing Move, applying each effect to that hit. For example, if you have 5 Combo Points, you can expend 3 on Kidney Shot and 2 on Eviscerate. Eviscerate can now be used with any number of Combo Points.
+
+You also learn the following Finishing Moves:
+
+***Kidney Shot.*** *Cost: 3 Combo Points.* The target must succeed on a Constitution saving throw or have the Stunned condition until the start of your next turn. On a successful save, the target's Speed is halved until the start of your next turn, and the next attack roll made against the target before then has Advantage.
+
+***Trip.*** *Cost: 1 Combo Point.* If the target is Large or smaller, it must succeed on a Dexterity saving throw or have the Prone condition.
+
+***Withdraw.*** *Cost: 1 Combo Point.* Immediately after the attack, you move up to half your Speed without provoking Opportunity Attacks.
+
+:
+
+### Level 5: Uncanny Dodge
+When an attacker that you can see hits you with an attack roll, you can take a Reaction to halve the attack's damage against you (round down).
+
+:
+
+### Level 6: Expertise
+You gain Expertise in two of your skill proficiencies of your choice.
+
+:
+
+### Level 7: Evasion
+You can nimbly dodge out of the way of certain dangers. When you're subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail. You can't use this feature if you have the Incapacitated condition.
+
+**Blur.** When a creature you can see targets you with an attack roll, you can take a Reaction to magically blur your form. Until the end of your next turn, any attack roll against you that isn't made with a magic weapon, a spell, or another magical effect automatically misses. Once you use this feature, you can't use it again until you finish a Long Rest.
+
+:
+
+### Level 7: Reliable Talent
+Whenever you make an ability check that uses one of your skill or tool proficiencies, you can treat a d20 roll of 9 or lower as a 10.
+
+:
+
+### Level 11: Vanish
+When a creature you can see targets you with an attack roll, or when you take damage, you can take a Reaction to magically vanish. You gain the Invisible condition until the start of your next turn. While Invisible in this way, you can't be found by nonmagical means, such as Wisdom (Perception) checks.
+
+At the start of your next turn, you can make a Dexterity (Stealth) check with Advantage. On a result of 15 or higher, you remain hidden as if you had taken the Hide action. Otherwise, the Invisible condition ends.
+
+Once you use this feature, you can't use it again until you finish a Long Rest.
+
+:
+
+### Level 14: Prey on the Weak
+You keep your combo going as you move from foe to foe. Your Combo Points are no longer tied to a single creature: you can expend them on an attack against any creature, and you don't lose them when you gain Combo Points against a different creature or when a creature dies. You still lose all your Combo Points when you finish a Short or Long Rest.
+
+\page
+
+### Level 15: Slippery Mind
+Your cunning mind is exceptionally difficult to control. You gain proficiency in Wisdom and Charisma saving throws.
+
+:
+
+### Level 18: Elusive
+You're so evasive that attackers rarely gain the upper hand against you. No attack roll can have Advantage against you unless you have the Incapacitated condition.
+
+:
+
+### Level 19: Epic Boon
+You gain an Epic Boon feat or another feat of your choice for which you qualify.
+
+:
+
+### Level 20: Stroke of Luck
+You have a marvelous knack for succeeding when you need to. If you fail a D20 Test, you can turn the d20 roll into a 20. Once you use this feature, you can't use it again until you finish a Short or Long Rest. You can also restore your use of it by expending 5 Combo Points (no action required).
+
+\page
+
+## Rogue Specializations
+A Rogue Specialization is a subclass that reflects your training. Choose one of the following: Assassination (poisons and control), Combat (front-line skirmisher), or Subtlety (highest damage while striking from stealth).
+
+## Subtlety
+*Master of Shadows*
+
+Subtlety Rogues strike from the shadows, picking their moment before vanishing again. They deal more damage than any other Rogue while they keep slipping back into stealth, and less when they're forced to fight in the open.
+
+### Level 3: Subterfuge
+You have Advantage on Dexterity (Stealth) and Dexterity (Sleight of Hand) checks.
+
+:
+
+### Level 3: Ambush
+You thrive on striking unseen. Once on each of your turns, when you hit a creature with an attack roll while you have the Invisible condition, you gain 1 additional Combo Point. The first time you do so during a combat, the attack also deals extra damage equal to your Proficiency Bonus.
+
+This feature replaces Backstab for you: you don't benefit from the Backstab feature.
+
+:
+
+### Level 3: Shadow Dance *(Draft)*
+You can vanish into shadows that would hide no one else. You can take the Hide action while you're Lightly Obscured (such as in Dim Light) or behind Half Cover, instead of needing to be Heavily Obscured or behind Three-Quarters or Total Cover.
+
+In addition, when you take the Hide action, you can ignore its cover, obscurement, and line-of-sight requirements entirely, slipping from view in the middle of a fight. You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+
+:
+
+### Level 9: Dirty Tricks
+You learn the following Finishing Moves:
+
+***Blind.*** *Cost: 2 Combo Points.* The target must succeed on a Constitution saving throw or have the Blinded condition until the end of its next turn.
+
+***Distract.*** *Cost: 2 Combo Points.* The target and each creature of your choice within 10 feet of it must succeed on a Wisdom saving throw or have Disadvantage on the next attack roll it makes before the end of its next turn.
+
+:
+
+### Level 10: Premeditation
+At the start of your turn, you can choose a creature you can see within 60 feet of you and gain Combo Points against it (no action required) until you reach your maximum. Once you use this feature, you can't use it again until you finish a Long Rest.
+
+:
+
+### Level 13: Shadowstep *(Draft)*
+As a Bonus Action, you teleport up to 30 feet to an unoccupied space you can see that is within 5 feet of a creature. You have Advantage on the next attack roll you make against that creature before the end of this turn. You can use this feature a number of times equal to your Dexterity modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
+
+:
+
+### Level 17: Symbols of Death *(Draft)*
+You can mark yourself with the sigils of the shadows, making every strike from the darkness a deadly one. As a Bonus Action, you invoke these symbols for 1 minute. For the duration, your attack rolls score a Critical Hit on a roll of 18–20 on the d20 while you have the Invisible condition.
+
+This benefit ends early if you have the Incapacitated condition. Once you use this feature, you can't use it again until you finish a Short or Long Rest.
+
+\page
+
+## Assassination
+*Master of Poisons*
+
+Assassination Rogues open from the shadows with a poisoned blade, crippling, silencing, and disarming their prey rather than simply outdamaging it. Their weapon poisons don't deal damage; each applies one simple effect that lasts until the start of your next turn. Their deadliest toxins come later, as Finishing Moves.
+
+### Level 3: Assassin's Tools
+You gain proficiency with the Disguise Kit and the Poisoner's Kit.
+
+:
+
+### Level 3: Rogue Poisons
+You know how to coat your weapons with poisons that weaken your foes. As a Bonus Action, or as part of the Hide action, you can coat the weapons you're holding with one of the poisons below. The coating lasts for 1 minute or until you coat your weapons with a different poison.
+
+Once on each of your turns when you hit a creature with a coated weapon, the creature suffers the poison's effect until the start of your next turn. No saving throw is required.
+
+***Crippling Poison.*** The creature's Speed is halved.
+
+***Mind-Numbing Poison.*** The creature can't take Reactions.
+
+***Wound Poison.*** The creature can't regain Hit Points.
+
+:
+
+### Level 9: Cheap Shot
+You know exactly where to strike a foe that never saw you coming. If you have the Invisible condition when you use Kidney Shot, it costs you 2 Combo Points instead of 3, and the target has Disadvantage on the saving throw against it.
+
+:
+
+### Level 10: Garrote and Envenom
+You learn the following Finishing Moves.
+
+***Garrote.*** *Cost: 2 Combo Points.* You can use this Finishing Move only on an attack you make while you have the Invisible condition. The target must succeed on a Constitution saving throw or be unable to speak for 1 minute. While unable to speak, it can't cast spells that have a Verbal component. At the end of each of its turns, the target repeats the saving throw, ending the effect on itself on a success.
+
+***Envenom.*** *Cost: 2 Combo Points.* You can use this Finishing Move only on an attack made with a weapon coated by your Rogue Poisons. Choose one part of the target's body that it can use to attack or hold objects, such as an arm, a claw, a tail, or its jaws. The target must succeed on a Constitution saving throw or that body part is paralyzed for 1 minute. The target drops anything held by that body part, and it can't use that body part to make attacks or to hold objects. The target can still attack with its other body parts. At the end of each of its turns, the target repeats the saving throw, ending the effect on itself on a success.
+
+:
+
+### Level 13: Spreading Toxins
+Your poisons spread from one victim to the next. When a creature suffers the effect of your Rogue Poisons, you can choose one other creature within 5 feet of it. That creature also suffers the same effect until the start of your next turn.
+
+In addition, creatures that have Immunity to Poison damage or the Poisoned condition aren't immune to the effects of your Rogue Poisons.
+
+:
+
+### Level 17: Deathmark *(Draft)*
+You've distilled a toxin so potent it works like a magical plague, taking hold the instant it enters the blood. You learn the following Finishing Move:
+
+***Deathmark.*** *Cost: 3 Combo Points.* You can use this Finishing Move only on an attack made with a weapon coated by your Rogue Poisons. Choose one of the following plagues. The target makes a Constitution saving throw, and the plague takes effect immediately.
+
+- ***Necrotic Plague.*** On a failed save, the target takes 11d8 Necrotic damage. On a successful save, it takes half as much damage.
+- ***Blinding Sickness.*** On a failed save, for 1 minute the target has Disadvantage on Wisdom saving throws, and it can't see anything more than 10 feet away from it.
+- ***Seizure.*** On a failed save, for 1 minute the target has Disadvantage on attack rolls and Dexterity saving throws.
+- ***Mindfire.*** On a failed save, for 1 minute the target has Disadvantage on Intelligence saving throws and Intelligence checks, and it can't take Reactions.
+- ***Flesh Rot.*** On a failed save, for 1 minute the target has Disadvantage on Charisma saving throws and loses all its Resistances and Immunities to damage.
+- ***Filth Fever.*** On a failed save, for 1 minute the target has Disadvantage on Strength saving throws and Strength checks, and the damage rolls of its attacks that use Strength are reduced by an amount equal to your Proficiency Bonus (minimum of 0).
+- ***Slimy Doom.*** On a failed save, for 1 minute the target has Disadvantage on Constitution saving throws, including the saves it repeats to end this plague.
+
+A plague that lasts 1 minute ends early if the target succeeds on a Constitution saving throw, which it repeats at the end of each of its turns. Spreading Toxins applies to Deathmark: you can choose one other creature within 5 feet of the target, and that creature must also make the saving throw against the same plague. Once you use Deathmark, you can't use it again until you finish a Short or Long Rest.
+
+\page
+
+## Combat
+*Master of the Blade*
+
+Combat Rogues stand in the front line, turning aside blows aimed at them and their allies and punishing every attacker. They trade the stealth of other Rogues for staying power and fighting several foes at once.
+
+### Level 3: Combat Training
+You gain training with Medium armor.
+
+**Duelist.** While you're holding a melee weapon in one hand and no other weapon or Shield, you gain a +1 bonus to Armor Class, and you add your Dexterity modifier to your Riposte value (see below).
+
+:
+
+### Level 3: Riposte
+When a creature within 5 feet of you hits you with a melee attack roll, you can take a Reaction to parry and strike back. Your **Riposte value** equals your Proficiency Bonus. The damage you take from that attack is reduced by your Riposte value, and the attacker takes damage equal to your Riposte value. The damage is the same type as the weapon you're holding (Bludgeoning if you aren't holding a weapon).
+
+:
+
+### Level 3: Provoke
+You learn the following Finishing Move:
+
+***Provoke.*** *Cost: 1 Combo Point.* You draw the target's fury onto yourself. Until the start of your next turn, the target has Disadvantage on attack rolls against creatures other than you, and attack rolls it makes against you have Advantage.
+
+:
+
+### Level 9: Bodyguard
+You can parry blows meant for your allies. You can use Riposte when a creature within 5 feet of you hits an ally within 5 feet of you with a melee attack roll; the ally's damage is reduced instead of yours.
+
+In addition, your Riposte value is now a roll of your Combo Dice instead of your Proficiency Bonus. Roll once for each Riposte and use the result for both the damage reduced and the damage dealt.
+
+:
+
+### Level 10: Blade Flurry
+Your blades find every opening around you. Once on each of your turns when you hit a creature with a melee attack, you can deal damage equal to your Dexterity modifier to a different creature within 5 feet of you. The damage is the same type as the weapon's damage.
+
+**Adrenaline Rush *(Draft)*.** As a Bonus Action, you surge with adrenaline for 1 minute. For the duration, your Speed increases by 10 feet, Opportunity Attacks against you have Disadvantage, and Blade Flurry damages every creature of your choice within 5 feet of you instead of only one. Once you use Adrenaline Rush, you can't use it again until you finish a Short or Long Rest.
+
+:
+
+### Level 13: Combat Evasion
+You've learned to roll with any blow. Your Evasion feature also works when you're subjected to an effect that allows you to make a Strength or Constitution saving throw to take only half damage.
+
+In addition, when you fail a Strength or Constitution saving throw, you can take a Reaction to reroll it, adding your Dexterity modifier instead of the normal modifier. You must use the new roll. You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+
+:
+
+### Level 17: Killing Spree *(Draft)*
+As an action, you blur across the battlefield. You move up to your Speed without provoking Opportunity Attacks, and you can make one melee attack against each creature of your choice (up to five) that is within 5 feet of you at any point during this movement.
+
+Once you use this feature, you can't use it again until you finish a Short or Long Rest.

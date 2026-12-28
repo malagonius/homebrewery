@@ -1,0 +1,195 @@
+# Rogue
+
+
+<style>
+  .page#p1{ text-align:center; counter-increment: none; }
+  .page#p1:after{ display:none; }
+  .page:nth-child(2n) .pageNumber { left: inherit !important; right: 2px !important; }
+  .page:nth-child(2n+1) .pageNumber { right: inherit !important; left: 2px !important; }
+  .page:nth-child(2n)::after { transform: scaleX(1); }
+  .page:nth-child(2n+1)::after { transform: scaleX(-1); }
+  .page:nth-child(2n) .footnote { left: inherit; text-align: right; }
+  .page:nth-child(2n+1) .footnote { left: 80px; text-align: left; }
+</style>
+
+{{margin-top:125px}}
+
+
+![cat warrior](https://pbs.twimg.com/media/EJCFAAQVUAA-N_k.jpg) {position:relative,left:0px,width:675px,mix-blend-mode:multiply}
+
+
+
+\page
+
+{{classTable,frame,decoration
+##### The Horde Rogue
+| Level | Proficiency Bonus | Combo Point | Features ||
+|:---:|:---:|:---|:---:|:---:|
+| 1st | +2 | 1d6 | Combo Points, Weapon Mastery | 
+| 2nd | +2 | 1d6 |Devious Action | 
+| 3rd | +2 | 2d6 | Talent Specialization, Weakness Point | 
+| 4th | +2 | 2d6 | Ability Score Improvement | 
+| 5th | +3 | 2d8 | Cunning Strike | 
+| 6th | +3 | 2d8 | Expertise | 
+| 7th | +3 | 3d8 | Evasion, Reliable Talent | 
+| 8th | +3 | 3d8 | Ability Score Improvement | 
+| 9th | +4 | 3d10 | Specialization Improvement | 
+| 10th | +4 | 3d10 | Specialization Improvement | 
+| 11th | +4 | 4d10 | Vanish 
+| 12th | +4 | 4d10 | Ability Score Improvement |
+| 13th | +5 | 4d12 | Specialization Improvement | 
+| 14th | +5 | 4d12 | Pray of the Weak |
+| 15th | +5 | 5d12 | Slippery Mind |
+| 16th | +5 | 5d12 | Ability Score Improvement |
+| 17th | +6 | 6d12 | Specialization Improvement |
+| 18th | +6 | 6d12 | Elusive |
+| 19th | +6 | 7d12 | Epic Boon |
+| 20th | +6 | 7d12 | Stroke of Luck |
+}}
+
+#### Hit Points
+
+* *Hit Dice:* 1d8 per Horde Rogue level::
+* *Hit Points at 1st Level:* 8 + your Constitution modifier
+* *Hit Points at Higher Levels:* 1d8 + your Constitution modifier per Horde Rogue level after 1st</br>
+
+
+
+#### Proficiencies
+
+* **Armor**: Light armor
+* **Weapons**: Simple weapons and Martial weapons that have the Finesse or Light property
+* **Tools**: Thieves’ Tools
+* **Saving & Proficiencies** Throws: Dexterity & Intelligence
+* **Skills Proficiencies**: Choose 4: Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Persuasion, Sleight of Hand, or Stealth
+
+#### Equipment
+
+You start with the following Equipment, in addition to the Equipment granted by your background:
+- Choose A or B:
+  - (A) Leather Armor, 2 Daggers, Shortsword, Shortbow, 20 Arrows, Quiver, Thieves’ Tools, Burglar’s Pack, and 8 GP;
+  - (B) 100 GP
+
+
+::::
+
+## Class Features
+### Weapon Mastery
+Your training with weapons allows you to use the mastery properties of two kinds of weapons of your choice with which you have proficiency, such as Daggers and Shortbows.
+
+Whenever you finish a Long Rest, you can change the kinds of weapons you chose. For example, you could switch to using the mastery properties of Scimitars and Shortswords.
+
+:
+
+### Combo Point
+Starting at 1st level, you learn how to inflict dealdy combos.
+Every time you hit a creature with advantage you gain **1 Combo Point (Max 3)** measured in dice as described in the table above, Every Critical Strike gives you 1 additional point.
+You can consume these points in different way:
+- **Eviscerate**: **Consume 3 Combo Point**; On your next attack damage roll increase the damage done by the number of dice described in table.
+- **Kidney Shot**: **Consume 3 Combo Point**; On your next attack damage roll to force the targe to make a CON save throw or will be stunned until the end of his next turn. The DC equals 8 plus your Dexterity modifier and Proficiency Bonus.
+
+:
+
+### Devious Action
+At your 2nd level, your quick thinking and agility allow you to move and act quickly. On your turn, you can take one of the following actions as a Bonus Action: **Dash, Disengage, or Hide**. If you are covered and you use the Hide action you are considered stealthed and almost invisible, enemy creature have disadvantage on ability check in order to find you.
+
+:
+
+### Rogue Specialization
+At 3rd lvl, you gain a Rogue Specialization of your choice. A Specialization grants you features at certain Rogue levels. For the rest of your career, you gain each of your Specialization’s features that are of your Rogue level or lower. There are 3 Specialization, **Assasination, Subtetly and Combat**, every described below.
+
+:
+
+### Weakness Point
+At 3rd lvl, you understood how to take advantage of enemy weaknesses. Your first attack versus a creature that will gives you a **Combo Point** now gives 2.
+
+\page
+
+### Ability Score Improvement
+At your 4th lvl, you gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Rogue levels 8, 10, 12, and 16.
+
+:
+
+### Cunning Strike
+At your 5th lvl, You’ve developed cunning ways to use your **Combo Point**. Increase the Maximum **Combo Point** you can hold to 5 and now you can arrange your **Combo Point** as you wish. For example if u have 5 combo point as part of the same action you can use 3 point to Kidney Shot and the others 2 to Eviscerate.
+You also learn:
+- **Trip**: Cost 1 **Combo Point**. If the target is Large or smaller, it must succeed on a Dexterity saving throw or have the Prone condition.
+
+- **Withdraw**: Cost 1 **Combo Point**. Immediately after the attack, you move up to half your Speed without provoking Opportunity Attacks.
+
+:
+### Expertise
+At your 6th lvl, you gain Expertise in two more of your skill proficiencies of your choice.
+
+:
+
+### Evasion
+At your 7th lvl, you can nimbly dodge out of the way of certain dangers. When you’re subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail. You can’t use this feature if you have the Incapacitated condition.
+Also, as a reaction once per long rest untill the end of your next turn, you can magically evade every NON magical attacks made against you.
+
+:
+
+### Reliable Talent
+Also at your 7th lvl, whenever you make an ability check that uses one of your skill or tool proficiencies, you can treat a d20 roll of 9 or lower as a 10.
+
+:
+
+### Vanish
+Starting at 11th level, as a reaction you magically become invisible, untill the start of your next turn no one can find you in “normal ways”. At the start of your turn you can make a Stealth check with advantage to keep the stealth or be revealed instead. Once per long rest.
+
+:
+
+### Pray of the weak
+Starting at 14th level, whenever you damage a creature with advantage you gain 2 combo point instead of 1.
+
+:
+
+### Slippery Mind
+At your 15th lvl, your cunning mind is exceptionally difficult to control. You gain proficiency in Wisdom and Charisma saving throws.
+
+:
+
+### Elusive
+At your 18th lvl, you’re so evasive that attackers rarely gain the upper hand against you. No attack roll can have Advantage against you unless you have the Incapacitated condition.
+
+:
+
+### Epic Boon
+At your 19th lvl, You gain an Epic Boon feat or another feat of your choice for which you qualify.
+
+:
+
+### Stroke of Luck
+At your 20th lvl, You have a marvelous knack for succeeding when you need to. If you fail a D20 Test, you can turn the roll into a 20. Also increase the critical strike range by 1.
+
+Once you use this feature, you can’t use it again until you finish a Short or Long Rest.
+
+\page
+
+## Subtlety
+
+:
+Below you will find every Specialization Feat that you will gain and at wich lvl choosing this path:
+
+:
+
+### Talent Specialization (lvl 3)
+* **Subterfuge**: You gain advantage on all Stealth and Sleight of Hand checks.
+* **Ambush**: The first time in a fight you hit a creature while you are stealthed increase the damage done by your proficency bonus, also gain 1 extra **Combo Point**.
+
+:
+
+### Talent Specialization (lvl 9)
+Gain acces to more cunning strike action:
+* **Blind**: Cost 2 Combo Point. The target has to make a CON save or will be blinded untill the end of his next turn.
+* **Distract**: Cost 2 Combo Point. The target and every creature in a 10ft radius has to make a WILL save or they will have a disadvantage on theyr next attack roll.
+
+:
+
+### Talent Specialization (lvl 10)
+Gain the **Premeditation** ability, that once per long rest as a free action, allows you to instantly gain 5 **Combo Point**.
+
+:
+
+### Talent Specialization (lvl 13)
+shadowstep

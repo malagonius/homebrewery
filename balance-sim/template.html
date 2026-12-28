@@ -1,0 +1,226 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Horde Rogue – Damage Profile</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root { --bg:#1b1712; --panel:#26201a; --ink:#eadfcf; --muted:#a89a85; --gold:#d8a64a; --base:#6fa8dc; --written:#e06666; --sugg:#93c47d; --subt:#b48ce0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Segoe UI, system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:20px 28px 8px; }
+  h1 { margin:0; color:var(--gold); font-size:26px; }
+  h2 { margin:0 0 4px; font-size:18px; color:var(--gold); }
+  p.sub { margin:4px 0 0; color:var(--muted); }
+  .controls { position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 28px; display:flex; gap:28px; flex-wrap:wrap; align-items:center; border-bottom:1px solid #3a3128; }
+  .controls label { color:var(--muted); font-size:13px; margin-right:8px; }
+  .seg button { background:var(--panel); color:var(--ink); border:1px solid #4a3f33; padding:6px 10px; cursor:pointer; }
+  .seg button.on { background:var(--gold); color:#1b1712; font-weight:600; }
+  .seg button:first-of-type { border-radius:6px 0 0 6px; } .seg button:last-of-type { border-radius:0 6px 6px 0; }
+  input[type=range] { width:220px; vertical-align:middle; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(520px,1fr)); gap:18px; padding:18px 28px 28px; }
+  .card { background:var(--panel); border-radius:10px; padding:16px 18px; }
+  .card.wide { grid-column:1/-1; }
+  .how { color:var(--muted); font-size:13px; margin:2px 0 10px; line-height:1.45; }
+  .how b { color:var(--ink); }
+  canvas { max-height:340px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th, td { padding:5px 8px; text-align:center; border-bottom:1px solid #3a3128; }
+  th { color:var(--muted); font-weight:500; }
+  td.name { text-align:left; font-weight:600; }
+  .heat td { font-variant-numeric:tabular-nums; padding:4px 2px; font-size:12px; }
+  .legend { display:flex; gap:16px; font-size:13px; margin-bottom:6px; }
+  .sw { display:inline-block; width:12px; height:12px; border-radius:2px; margin-right:5px; vertical-align:-1px; }
+  .note { font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Horde Rogue – Damage Profile</h1>
+  <p class="sub">Simulated average damage over a 4-round fight against one target, compared with the 2024 Rogue. Builds:
+    <span style="color:var(--base)">■ Baseline Rogue</span> ·
+    <span style="color:var(--written)">■ Horde Rogue as written (Combo Dice up to 7d12)</span> ·
+    <span style="color:var(--sugg)">■ Horde Rogue, new rules, core class (Backstab: Advantage when an ally is next to the target, no subclass damage)</span> ·
+    <span style="color:var(--subt)">■ Horde Rogue, new rules, Subtlety (Ambush every turn while Invisible, no Backstab from level 3)</span></p>
+</header>
+
+<div class="controls">
+  <div><label>How often you start your turn hidden (have Advantage)</label>
+    <span class="seg" id="hideSeg"></span></div>
+  <div><label>Level</label><input type="range" id="lvl" min="1" max="20" value="11"> <b id="lvlOut">11</b></div>
+  <div><label><input type="checkbox" id="showWritten" checked> Show "as written"</label></div>
+</div>
+
+<div class="grid">
+  <div class="card wide">
+    <h2>1 · Average damage per round, by level</h2>
+    <div class="how">The core comparison. <b>Shaded areas</b> show the typical range of single-turn damage (10th–90th percentile): a wide band means swingy damage. Uncheck "as written" to zoom in on the new rules.</div>
+    <canvas id="dprChart"></canvas>
+  </div>
+
+  <div class="card wide">
+    <h2>2 · How far off the baseline (ratio)</h2>
+    <div class="how">1.00 = same damage as the baseline Rogue. <b>Green band</b> = target (±10%). <b>Red lines</b> = must change (above +25% or below −15%).</div>
+    <canvas id="ratioChart"></canvas>
+  </div>
+
+  <div class="card">
+    <h2>3 · Damage per turn: how consistent? (selected level)</h2>
+    <div class="how">How often each amount of damage happens in one turn. The baseline is a single hump (steady). The Horde Rogue has a <b>tall spike near low values</b> (build-up turns) and a <b>long tail</b> (finishing turns).</div>
+    <canvas id="histChart"></canvas>
+  </div>
+
+  <div class="card">
+    <h2>4 · Damage by round of the fight (selected level)</h2>
+    <div class="how">The Horde Rogue banks Combo Points, so <b>round 1 is weak</b> and later rounds are strong. Short fights or fights with many targets hurt it; long boss fights help it.</div>
+    <canvas id="roundChart"></canvas>
+  </div>
+
+  <div class="card wide">
+    <h2>5 · Consistency numbers (selected level and hide chance)</h2>
+    <div class="how"><b>Bad turn</b> = a turn dealing less than half your average. <b>Std dev</b> = how much turns swing; higher means streakier. <b>Worst 10% / Median / Best 10%</b> = what a bad, normal and great turn look like.</div>
+    <table id="statTable"></table>
+  </div>
+
+  <div class="card wide">
+    <h2>6 · Heat map: ratio to baseline for every level × hide chance</h2>
+    <div class="how">Each cell is (Horde Rogue average) ÷ (baseline average). Green ≈ balanced, red = too strong, blue = too weak.</div>
+    <div class="legend">
+      <span><span class="sw" style="background:#3d6fb6"></span>&lt; 0.85</span>
+      <span><span class="sw" style="background:#3f7d4a"></span>0.90–1.10</span>
+      <span><span class="sw" style="background:#b8862f"></span>1.10–1.25</span>
+      <span><span class="sw" style="background:#b03a3a"></span>&gt; 1.25</span>
+    </div>
+    <h3 style="margin:10px 0 4px;font-size:14px;color:var(--written)">As written</h3>
+    <table class="heat" id="heatWritten"></table>
+    <h3 style="margin:14px 0 4px;font-size:14px;color:var(--sugg)">New rules, core class</h3>
+    <table class="heat" id="heatSugg"></table>
+    <h3 style="margin:14px 0 4px;font-size:14px;color:var(--subt)">New rules, Subtlety</h3>
+    <table class="heat" id="heatSubt"></table>
+    <p class="note">Assumptions: Dex +3/+4/+5 at levels 1/4/8; target AC 13→18; short sword + dagger (two attacks, Vex gives the 2nd attack Advantage after a hit). An ally is next to the target on 50% of turns (baseline Sneak Attack, Horde Backstab Advantage). "Hidden" means Invisible from Hide for the first attack of the turn. The Horde Rogue spends Combo Points only on Eviscerate, cashing in at the cap or in the last round. Kidney Shot, Trip and Steady Aim are not modelled.</p>
+  </div>
+</div>
+
+<script>
+const DATA = /*DATA*/null;
+const HIDES = ["0","30","60","80","100"];
+const LEVELS = Array.from({length:20},(_,i)=>i+1);
+const C = { baseline:"#6fa8dc", written:"#e06666", core:"#93c47d", subtlety:"#b48ce0" };
+const NAMES = { baseline:"Baseline Rogue", written:"Horde as written", core:"Horde core (new)", subtlety:"Horde Subtlety (new)" };
+let hide = "60", lvl = 11, showWritten = true;
+
+Chart.defaults.color = "#a89a85";
+Chart.defaults.borderColor = "#3a3128";
+Chart.defaults.font.family = "Segoe UI, system-ui, sans-serif";
+
+const seg = document.getElementById("hideSeg");
+HIDES.forEach(h => {
+  const b = document.createElement("button");
+  b.textContent = h + "%"; b.dataset.h = h;
+  b.onclick = () => { hide = h; render(); };
+  seg.appendChild(b);
+});
+document.getElementById("lvl").oninput = e => { lvl = +e.target.value; render(); };
+document.getElementById("showWritten").onchange = e => { showWritten = e.target.checked; render(); };
+
+const builds = () => showWritten ? ["baseline","written","core","subtlety"] : ["baseline","core","subtlety"];
+const alpha = (hex,a) => hex + Math.round(a*255).toString(16).padStart(2,"0");
+
+const levelMarker = {
+  id:"levelMarker",
+  afterDatasetsDraw(chart) {
+    if (!chart.options.plugins.levelMarker) return;
+    const x = chart.scales.x.getPixelForValue(lvl - 1), {top, bottom} = chart.chartArea, ctx = chart.ctx;
+    ctx.save(); ctx.strokeStyle = "#d8a64a88"; ctx.setLineDash([4,4]); ctx.beginPath(); ctx.moveTo(x,top); ctx.lineTo(x,bottom); ctx.stroke(); ctx.restore();
+  }
+};
+const bands = {
+  id:"bands",
+  beforeDatasetsDraw(chart) {
+    if (!chart.options.plugins.bands) return;
+    const {ctx, chartArea, chartArea:{left,right,top,bottom}, scales:{y}} = chart;
+    ctx.save();
+    ctx.beginPath(); ctx.rect(left, top, right-left, bottom-top); ctx.clip();
+    ctx.fillStyle = "#3f7d4a33"; ctx.fillRect(left, y.getPixelForValue(1.1), right-left, y.getPixelForValue(0.9)-y.getPixelForValue(1.1));
+    ctx.strokeStyle = "#b03a3a"; ctx.lineWidth = 2; ctx.setLineDash([6,4]);
+    [1.25,0.85].forEach(v => { const p = y.getPixelForValue(v); ctx.beginPath(); ctx.moveTo(left,p); ctx.lineTo(right,p); ctx.stroke(); });
+    ctx.restore();
+  }
+};
+
+const dprChart = new Chart(document.getElementById("dprChart"), {
+  type:"line", data:{labels:LEVELS, datasets:[]}, plugins:[levelMarker],
+  options:{ interaction:{mode:"index",intersect:false}, plugins:{ levelMarker:true, legend:{labels:{filter:i=>!i.text.includes("band")}},
+    tooltip:{filter:i=>!i.dataset.label.includes("band"), callbacks:{label:c=>`${c.dataset.label}: ${c.parsed.y.toFixed(1)}`}} },
+    scales:{ x:{title:{display:true,text:"Level"}}, y:{title:{display:true,text:"Damage per round"}, beginAtZero:true} } }
+});
+const ratioChart = new Chart(document.getElementById("ratioChart"), {
+  type:"line", data:{labels:LEVELS, datasets:[]}, plugins:[bands, levelMarker],
+  options:{ interaction:{mode:"index",intersect:false}, plugins:{ bands:true, levelMarker:true,
+    tooltip:{callbacks:{label:c=>`${c.dataset.label}: ×${c.parsed.y.toFixed(2)}`}} },
+    scales:{ x:{title:{display:true,text:"Level"}}, y:{title:{display:true,text:"× baseline"}, suggestedMin:0.6, suggestedMax:1.4} } }
+});
+const histChart = new Chart(document.getElementById("histChart"), {
+  type:"line", data:{labels:[], datasets:[]},
+  options:{ interaction:{mode:"index",intersect:false}, plugins:{ tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${c.parsed.y.toFixed(1)}% of turns`}} },
+    scales:{ x:{title:{display:true,text:"Damage dealt in one turn"}}, y:{title:{display:true,text:"% of turns"}, beginAtZero:true} } }
+});
+const roundChart = new Chart(document.getElementById("roundChart"), {
+  type:"bar", data:{labels:["Round 1","Round 2","Round 3","Round 4"], datasets:[]},
+  options:{ plugins:{ tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${c.parsed.y.toFixed(1)}`}} },
+    scales:{ y:{title:{display:true,text:"Average damage"}, beginAtZero:true} } }
+});
+
+function render() {
+  document.querySelectorAll("#hideSeg button").forEach(b => b.classList.toggle("on", b.dataset.h === hide));
+  document.getElementById("lvlOut").textContent = lvl;
+  const D = DATA[hide], cell = D[lvl];
+
+  dprChart.data.datasets = builds().flatMap(b => [
+    { label:`${b} band high`, data:LEVELS.map(l=>D[l][b].p90), borderWidth:0, pointRadius:0, fill:"+1", backgroundColor:alpha(C[b],0.12) },
+    { label:`${b} band low`, data:LEVELS.map(l=>D[l][b].p10), borderWidth:0, pointRadius:0, fill:false },
+    { label:NAMES[b], data:LEVELS.map(l=>D[l][b].mean), borderColor:C[b], backgroundColor:C[b], borderWidth:3, pointRadius:3, tension:.25 }
+  ]);
+  dprChart.update();
+
+  ratioChart.data.datasets = builds().filter(b=>b!=="baseline").map(b => ({
+    label:NAMES[b], data:LEVELS.map(l=>D[l][b].mean / D[l].baseline.mean), borderColor:C[b], backgroundColor:C[b], borderWidth:3, pointRadius:3, tension:0 }));
+  ratioChart.update();
+
+  const maxV = Math.max(...builds().map(b=>cell[b].p90)) * 1.4;
+  const binW = Math.max(2, Math.ceil(maxV / 30));
+  const nb = Math.ceil(maxV / binW) + 1;
+  histChart.data.labels = Array.from({length:nb},(_,i)=> i===nb-1 ? `${i*binW}+` : `${i*binW}–${i*binW+binW-1}`);
+  histChart.data.datasets = builds().map(b => {
+    const t = cell[b].turns, h = new Array(nb).fill(0);
+    t.forEach(v => h[Math.min(nb-1, Math.floor(v/binW))]++);
+    return { label:NAMES[b], data:h.map(x=>100*x/t.length), borderColor:C[b], backgroundColor:alpha(C[b],.18), fill:true, tension:.3, pointRadius:0, borderWidth:2 };
+  });
+  histChart.update();
+
+  roundChart.data.datasets = builds().map(b => ({ label:NAMES[b], data:cell[b].byRound, backgroundColor:C[b] }));
+  roundChart.update();
+
+  const rows = builds().map(b => { const s = cell[b]; return `<tr><td class="name" style="color:${C[b]}">${NAMES[b]}</td>
+    <td>${s.mean.toFixed(1)}</td><td>×${(s.mean/cell.baseline.mean).toFixed(2)}</td><td>${s.sd.toFixed(1)}</td>
+    <td>${s.p10}</td><td>${s.p50}</td><td>${s.p90}</td><td>${s.max}</td><td>${(s.low*100).toFixed(0)}%</td></tr>`; }).join("");
+  document.getElementById("statTable").innerHTML = `<tr><th></th><th>Average</th><th>vs baseline</th><th>Std dev</th><th>Worst 10%</th><th>Median</th><th>Best 10%</th><th>Highest seen</th><th>Bad turns</th></tr>${rows}`;
+
+  heat("heatWritten","written"); heat("heatSugg","core"); heat("heatSubt","subtlety");
+}
+
+function color(r) { return r>1.25?"#b03a3a": r>1.10?"#b8862f": r>=0.90?"#3f7d4a": r>=0.85?"#5a6f4a":"#3d6fb6"; }
+function heat(id, b) {
+  let h = `<tr><th>Hide \\ Lvl</th>${LEVELS.map(l=>`<th style="${l===lvl?'color:#d8a64a':''}">${l}</th>`).join("")}</tr>`;
+  HIDES.forEach(hk => {
+    h += `<tr><th style="${hk===hide?'color:#d8a64a':''}">${hk}%</th>` + LEVELS.map(l => {
+      const r = DATA[hk][l][b].mean / DATA[hk][l].baseline.mean;
+      const sel = (hk===hide && l===lvl) ? "outline:2px solid #d8a64a;" : "";
+      return `<td style="background:${color(r)};${sel}">${r.toFixed(2)}</td>`; }).join("") + "</tr>";
+  });
+  document.getElementById(id).innerHTML = h;
+}
+render();
+</script>
+</body>
+</html>
