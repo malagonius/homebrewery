@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Horde Shaman – Damage Profile</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root { --bg:#1b1712; --panel:#26201a; --ink:#eadfcf; --muted:#a89a85; --gold:#d8a64a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Segoe UI, system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:20px 28px 8px; }
+  h1 { margin:0; color:var(--gold); font-size:26px; }
+  h2 { margin:0 0 4px; font-size:18px; color:var(--gold); }
+  p.sub { margin:4px 0 0; color:var(--muted); line-height:1.5; }
+  .controls { position:sticky; top:0; z-index:5; background:var(--bg); padding:12px 28px; display:flex; gap:28px; flex-wrap:wrap; align-items:center; border-bottom:1px solid #3a3128; }
+  .controls label { color:var(--muted); font-size:13px; margin-right:8px; }
+  .seg button { background:var(--panel); color:var(--ink); border:1px solid #4a3f33; padding:6px 10px; cursor:pointer; }
+  .seg button.on { background:var(--gold); color:#1b1712; font-weight:600; }
+  .seg button:first-of-type { border-radius:6px 0 0 6px; } .seg button:last-of-type { border-radius:0 6px 6px 0; }
+  input[type=range] { width:220px; vertical-align:middle; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(520px,1fr)); gap:18px; padding:18px 28px 28px; }
+  .card { background:var(--panel); border-radius:10px; padding:16px 18px; }
+  .card.wide { grid-column:1/-1; }
+  .how { color:var(--muted); font-size:13px; margin:2px 0 10px; line-height:1.45; }
+  .how b { color:var(--ink); }
+  canvas { max-height:360px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th, td { padding:5px 8px; text-align:center; border-bottom:1px solid #3a3128; }
+  th { color:var(--muted); font-weight:500; }
+  td.name { text-align:left; font-weight:600; white-space:nowrap; }
+  td.plan { text-align:left; color:var(--muted); font-size:12px; }
+  .heat td { font-variant-numeric:tabular-nums; padding:4px 2px; font-size:12px; }
+  .heat th.name { text-align:left; white-space:nowrap; }
+  .legend { display:flex; gap:16px; font-size:13px; margin-bottom:6px; flex-wrap:wrap; }
+  .sw { display:inline-block; width:12px; height:12px; border-radius:2px; margin-right:5px; vertical-align:-1px; }
+  .note { font-size:12px; color:var(--muted); line-height:1.5; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Horde Shaman – Damage Profile</h1>
+  <p class="sub">Simulated average damage over a 4-round fight against one target, compared with the 2024 Paladin (the half caster the Shaman must stay below).
+    Solid lines = <b>revised rules (v2, now in the class text)</b>, dashed lines = <b>Shaman as first drafted</b>. For each Shaman build, level and mode the sim tries every resource plan and keeps the best (an optimizing player); the plan is listed in table 5.</p>
+  <p class="sub">v2 changes: Pulses replace attacks of the Attack action (also on the turn you plant), every totem planted as a Bonus Action, one Greater Totem at a time (Restoration two),
+    no Elemental Spirit / Searing Smite / Conjure Minor Elementals, Primal Fire Elemental = level 5 with Concentration, Overload and Enhancement Stormstrike = (slot+1)d6 once per turn,
+    Searing caps at 2d6 (Elemental: d10s and one extra die from 5, no Bonus Action Pulse), Liquid Magma (slot−1)d6, Windfury's extra attack adds no modifier, Flametongue +1d4 from 5 and +1d6 from 11. No Extra Attack for Elemental/Restoration.</p>
+</header>
+
+<div class="controls">
+  <div><label>Resources</label><span class="seg" id="modeSeg"></span></div>
+  <div><label>Level</label><input type="range" id="lvl" min="1" max="20" value="11"> <b id="lvlOut">11</b></div>
+  <div><label><input type="checkbox" id="showWritten" checked> Show "as written"</label></div>
+  <div><label><input type="checkbox" id="showRanger"> Show Ranger</label></div>
+</div>
+
+<div class="grid">
+  <div class="card wide">
+    <h2>1 · Average damage per round, by level</h2>
+    <div class="how"><b>Shaded areas</b> show the typical range of single-turn damage (10th–90th percentile). <b>No resources</b> = attacks, cantrips and Lesser Totems only. <b>Spell slots</b> = slots may be spent. <b>Everything</b> = slots plus every per-rest feature.</div>
+    <canvas id="dprChart"></canvas>
+  </div>
+
+  <div class="card wide">
+    <h2>2 · Damage compared with the Paladin (ratio)</h2>
+    <div class="how">1.00 = same damage as the Paladin. <b>Green band</b> = target for the damage subclasses (×0.80–0.95). <b>Red line</b> = hard cap: a Shaman must never reach ×1.00. Restoration is a support subclass and is expected well below the band.</div>
+    <canvas id="ratioChart"></canvas>
+  </div>
+
+  <div class="card">
+    <h2>3 · Damage per turn: how consistent? (selected level)</h2>
+    <div class="how">How often each amount of damage happens in one turn. Smite spikes give the Paladin a long tail; aura totems give the Shaman steadier, smaller turns.</div>
+    <canvas id="histChart"></canvas>
+  </div>
+
+  <div class="card">
+    <h2>4 · Damage by round of the fight (selected level)</h2>
+    <div class="how">Totems cost setup time. A Shaman that plants a Greater Totem first is weak in round 1 and catches up later; the Paladin front-loads smites.</div>
+    <canvas id="roundChart"></canvas>
+  </div>
+
+  <div class="card wide">
+    <h2>5 · Numbers and chosen plan (selected level and mode)</h2>
+    <div class="how"><b>Bad turn</b> = a turn dealing less than half your average. <b>Plan</b> = the resource choices that gave the best average for that build.</div>
+    <table id="statTable"></table>
+  </div>
+
+  <div class="card wide">
+    <h2>6 · Heat map: ratio to the Paladin, every build × level</h2>
+    <div class="how">Each cell is (build average) ÷ (Paladin average) in the selected mode.</div>
+    <div class="legend">
+      <span><span class="sw" style="background:#3d6fb6"></span>&lt; 0.70</span>
+      <span><span class="sw" style="background:#5a6f4a"></span>0.70–0.80</span>
+      <span><span class="sw" style="background:#3f7d4a"></span>0.80–0.95 (target)</span>
+      <span><span class="sw" style="background:#b8862f"></span>0.95–1.00</span>
+      <span><span class="sw" style="background:#b03a3a"></span>≥ 1.00</span>
+    </div>
+    <table class="heat" id="heat"></table>
+    <p class="note">Assumptions: main stat +3/+4/+5 at levels 1/4/8; target AC 13→18 and saving throw bonus +1→+5; 4 rounds, one target.
+      Paladin: Devotion, longsword + shield, Dueling, Divine Smite on the first hit each turn with the highest slot, Radiant Strikes from 11; "Everything" adds the free Paladin's Smite, Sacred Weapon and Holy Nimbus.
+      Ranger: Hunter, longbow, Archery, Hunter's Mark, Colossus Slayer.
+      Shaman: totem auras (Liquid Magma, Conjure Elemental effects) catch the target on 70% of its turns. Healing, control, buffs to allies and Restoration's support value are not counted: this page only measures damage.</p>
+  </div>
+</div>
+
+<script>
+const DATA = /*DATA*/null;
+const MODES = { none:"No resources", slots:"Spell slots", all:"Everything" };
+const LEVELS = Array.from({length:20},(_,i)=>i+1);
+const C = { paladin:"#f1c232", ranger:"#6fa8dc", elemental:"#e06666", enhancement:"#93c47d", restoration:"#76a5af" };
+const NAMES = { paladin:"Paladin", ranger:"Ranger", elemental:"Elemental (written)", enhancement:"Enhancement (written)", restoration:"Restoration (written)",
+  elemental_v2:"Elemental (v2)", enhancement_v2:"Enhancement (v2)", restoration_v2:"Restoration (v2)" };
+const colorOf = b => C[b.replace("_v2","")];
+const dashed = b => !b.endsWith("_v2") && !(b in {paladin:1, ranger:1});
+let mode = "slots", lvl = 11, showWritten = true, showRanger = false;
+
+Chart.defaults.color = "#a89a85";
+Chart.defaults.borderColor = "#3a3128";
+Chart.defaults.font.family = "Segoe UI, system-ui, sans-serif";
+
+const seg = document.getElementById("modeSeg");
+Object.entries(MODES).forEach(([k, v]) => {
+  const b = document.createElement("button");
+  b.textContent = v; b.dataset.m = k;
+  b.onclick = () => { mode = k; render(); };
+  seg.appendChild(b);
+});
+document.getElementById("lvl").oninput = e => { lvl = +e.target.value; render(); };
+document.getElementById("showWritten").onchange = e => { showWritten = e.target.checked; render(); };
+document.getElementById("showRanger").onchange = e => { showRanger = e.target.checked; render(); };
+
+const builds = () => Object.keys(NAMES).filter(b => (showRanger || b !== "ranger") && (showWritten || !dashed(b)));
+const alpha = (hex,a) => hex + Math.round(a*255).toString(16).padStart(2,"0");
+
+const levelMarker = {
+  id:"levelMarker",
+  afterDatasetsDraw(chart) {
+    if (!chart.options.plugins.levelMarker) return;
+    const x = chart.scales.x.getPixelForValue(lvl - 1), {top, bottom} = chart.chartArea, ctx = chart.ctx;
+    ctx.save(); ctx.strokeStyle = "#d8a64a88"; ctx.setLineDash([4,4]); ctx.beginPath(); ctx.moveTo(x,top); ctx.lineTo(x,bottom); ctx.stroke(); ctx.restore();
+  }
+};
+const bands = {
+  id:"bands",
+  beforeDatasetsDraw(chart) {
+    if (!chart.options.plugins.bands) return;
+    const {ctx, chartArea:{left,right,top,bottom}, scales:{y}} = chart;
+    ctx.save();
+    ctx.beginPath(); ctx.rect(left, top, right-left, bottom-top); ctx.clip();
+    ctx.fillStyle = "#3f7d4a33"; ctx.fillRect(left, y.getPixelForValue(0.95), right-left, y.getPixelForValue(0.8)-y.getPixelForValue(0.95));
+    ctx.strokeStyle = "#b03a3a"; ctx.lineWidth = 2; ctx.setLineDash([6,4]);
+    const p = y.getPixelForValue(1); ctx.beginPath(); ctx.moveTo(left,p); ctx.lineTo(right,p); ctx.stroke();
+    ctx.restore();
+  }
+};
+
+const dprChart = new Chart(document.getElementById("dprChart"), {
+  type:"line", data:{labels:LEVELS, datasets:[]}, plugins:[levelMarker],
+  options:{ interaction:{mode:"index",intersect:false}, plugins:{ levelMarker:true, legend:{labels:{filter:i=>!i.text.includes("band")}},
+    tooltip:{filter:i=>!i.dataset.label.includes("band"), callbacks:{label:c=>`${c.dataset.label}: ${c.parsed.y.toFixed(1)}`}} },
+    scales:{ x:{title:{display:true,text:"Level"}}, y:{title:{display:true,text:"Damage per round"}, beginAtZero:true} } }
+});
+const ratioChart = new Chart(document.getElementById("ratioChart"), {
+  type:"line", data:{labels:LEVELS, datasets:[]}, plugins:[bands, levelMarker],
+  options:{ interaction:{mode:"index",intersect:false}, plugins:{ bands:true, levelMarker:true,
+    tooltip:{callbacks:{label:c=>`${c.dataset.label}: ×${c.parsed.y.toFixed(2)}`}} },
+    scales:{ x:{title:{display:true,text:"Level"}}, y:{title:{display:true,text:"× Paladin"}, suggestedMin:0.3, suggestedMax:1.3} } }
+});
+const histChart = new Chart(document.getElementById("histChart"), {
+  type:"line", data:{labels:[], datasets:[]},
+  options:{ interaction:{mode:"index",intersect:false}, plugins:{ tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${c.parsed.y.toFixed(1)}% of turns`}} },
+    scales:{ x:{title:{display:true,text:"Damage dealt in one turn"}}, y:{title:{display:true,text:"% of turns"}, beginAtZero:true} } }
+});
+const roundChart = new Chart(document.getElementById("roundChart"), {
+  type:"bar", data:{labels:["Round 1","Round 2","Round 3","Round 4"], datasets:[]},
+  options:{ plugins:{ tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${c.parsed.y.toFixed(1)}`}} },
+    scales:{ y:{title:{display:true,text:"Average damage"}, beginAtZero:true} } }
+});
+
+function render() {
+  document.querySelectorAll("#modeSeg button").forEach(b => b.classList.toggle("on", b.dataset.m === mode));
+  document.getElementById("lvlOut").textContent = lvl;
+  const D = DATA[mode], cell = D[lvl];
+
+  dprChart.data.datasets = builds().flatMap(b => [
+    { label:`${b} band high`, data:LEVELS.map(l=>D[l][b].p90), borderWidth:0, pointRadius:0, fill:"+1", backgroundColor:alpha(colorOf(b), dashed(b) ? 0.05 : 0.1) },
+    { label:`${b} band low`, data:LEVELS.map(l=>D[l][b].p10), borderWidth:0, pointRadius:0, fill:false },
+    { label:NAMES[b], data:LEVELS.map(l=>D[l][b].mean), borderColor:colorOf(b), backgroundColor:colorOf(b), borderWidth:dashed(b)?2:3,
+      borderDash:dashed(b)?[6,4]:[], pointRadius:dashed(b)?0:3, tension:.25 }
+  ]);
+  dprChart.update();
+
+  ratioChart.data.datasets = builds().filter(b=>b!=="paladin").map(b => ({
+    label:NAMES[b], data:LEVELS.map(l=>D[l][b].mean / D[l].paladin.mean), borderColor:colorOf(b), backgroundColor:colorOf(b),
+    borderWidth:dashed(b)?2:3, borderDash:dashed(b)?[6,4]:[], pointRadius:dashed(b)?0:3, tension:0 }));
+  ratioChart.update();
+
+  const maxV = Math.max(...builds().map(b=>cell[b].p90)) * 1.4;
+  const binW = Math.max(2, Math.ceil(maxV / 30));
+  const nb = Math.ceil(maxV / binW) + 1;
+  histChart.data.labels = Array.from({length:nb},(_,i)=> i===nb-1 ? `${i*binW}+` : `${i*binW}–${i*binW+binW-1}`);
+  histChart.data.datasets = builds().map(b => {
+    const t = cell[b].turns, h = new Array(nb).fill(0);
+    t.forEach(v => h[Math.min(nb-1, Math.floor(v/binW))]++);
+    return { label:NAMES[b], data:h.map(x=>100*x/t.length), borderColor:colorOf(b), backgroundColor:alpha(colorOf(b),.12),
+      borderDash:dashed(b)?[6,4]:[], fill:!dashed(b), tension:.3, pointRadius:0, borderWidth:2 };
+  });
+  histChart.update();
+
+  roundChart.data.datasets = builds().map(b => ({ label:NAMES[b], data:cell[b].byRound, backgroundColor:dashed(b) ? alpha(colorOf(b),.45) : colorOf(b) }));
+  roundChart.update();
+
+  const rows = builds().map(b => { const s = cell[b]; return `<tr><td class="name" style="color:${colorOf(b)}">${NAMES[b]}</td>
+    <td>${s.mean.toFixed(1)}</td><td>×${(s.mean/cell.paladin.mean).toFixed(2)}</td><td>${s.sd.toFixed(1)}</td>
+    <td>${s.p10}</td><td>${s.p50}</td><td>${s.p90}</td><td>${s.max}</td><td>${(s.low*100).toFixed(0)}%</td><td class="plan">${s.plan || ""}</td></tr>`; }).join("");
+  document.getElementById("statTable").innerHTML = `<tr><th></th><th>Average</th><th>vs Paladin</th><th>Std dev</th><th>Worst 10%</th><th>Median</th><th>Best 10%</th><th>Highest seen</th><th>Bad turns</th><th style="text-align:left">Plan</th></tr>${rows}`;
+
+  heat();
+}
+
+function color(r) { return r>=1?"#b03a3a": r>0.95?"#b8862f": r>=0.8?"#3f7d4a": r>=0.7?"#5a6f4a":"#3d6fb6"; }
+function heat() {
+  let h = `<tr><th>Build \\ Lvl</th>${LEVELS.map(l=>`<th style="${l===lvl?'color:#d8a64a':''}">${l}</th>`).join("")}</tr>`;
+  builds().filter(b=>b!=="paladin").forEach(b => {
+    h += `<tr><th class="name" style="color:${colorOf(b)}">${NAMES[b]}</th>` + LEVELS.map(l => {
+      const r = DATA[mode][l][b].mean / DATA[mode][l].paladin.mean;
+      const sel = l===lvl ? "outline:2px solid #d8a64a;" : "";
+      return `<td style="background:${color(r)};${sel}">${r.toFixed(2)}</td>`; }).join("") + "</tr>";
+  });
+  document.getElementById("heat").innerHTML = h;
+}
+render();
+</script>
+</body>
+</html>

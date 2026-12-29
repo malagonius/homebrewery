@@ -1,0 +1,41 @@
+In this file i will keep track of class design rules for the homebrew: structure, wording and complexity.
+Numbers (DPR, power budget, scaling) go in "balance discoveries".
+
+# Structure
+- **Uniform progression:** every class gets Specialization features at 3, 9, 10, 13, 17 and ASIs at 4, 8, 12, 16 (+ Epic Boon at 19). Classes whose baseline has extra ASIs (Rogue lvl 10, Fighter 6/14) lose them - account for it.
+- **Features the subclass needs earlier than its levels** (e.g. Extra Attack at 5) go inside a level 3 feature with "Starting at level N" (Shaman Enhancement), not as a separate subclass level.
+- **Group small utility unlocks into one feature** that grows with level, instead of many one-line features (Shaman Farseer's Kit: Ghost Wolf 2, Water Walking 5, Elemental Shields 6, Far Sight 11, Astral Recall 14). Keeps the table and the page readable.
+- **Removing a feature from the baseline must be paid back** in the same pillar (skills/RP, defense, damage) or the class drops in that pillar even if DPR is fine.
+- Mark features that still need testing with *(Draft)* and empty subclass slots with *(To be designed)*.
+
+# Complexity
+- **No stacks, charges, pools or DoTs (any class).** Anything the player must count during combat besides HP, spell slots and limited uses per rest is a red flag: stacks that build up, "N charges" on a buff, healing/damage pools that are subtracted from, or damage-over-time effects. Replace them with:
+  - **Once per turn / once per round** limits, or a **Reaction** (the Reaction is the natural cap - Shaman shields).
+  - **Single trigger** effects that end when used (Shaman Grounding totem).
+  - **Short fixed durations** ("until the end of your third turn") instead of pools (Shaman Healing Tide/Rain).
+  - Uses per rest are fine (Channel Divinity-style); Rogue Combo Points are the one accepted exception, because they *are* the class resource.
+- **Effects instead of extra math:** riders should be conditions or simple effects, not extra damage to track (Rogue poisons are effects only).
+- **One class resource on top of spell slots at most** (Rogue Combo Points, Shaman Awakening uses). If a feature needs its own counter, try uses per rest of an existing resource first.
+
+# Subclass identity
+- **Subclass identity via trade-off:** a subclass that is stronger in its niche should give up part of the generic floor and get tools to reach its niche more often (Subtlety: Ambush replaces Backstab; Shadow Dance lets it hide in dim light / half cover and a few times per day anywhere). It ends up below baseline out of its niche and above the core class inside it.
+- **Subclass roles by damage (Rogue):** Subtlety = highest DPR in its niche; Assassination = core DPR, value in utility; Combat = core single-target DPR plus a little from Riposte, value in defense + multi-target (Blade Flurry, Killing Spree).
+- Non-damage specs get multi-target or utility cooldowns, not single-target damage ones.
+
+# Free vs paid effects
+- **Free, unlimited effects** (Shaman Lesser Totems, cantrip-like features) can't restore real Hit Points or modify attack rolls / saving throws. Temporary HP, movement, terrain and small damage are fine.
+- Stronger versions cost a real resource (spell slot or use per rest) and are priced like a spell of that level.
+
+# Wording
+- Use 2024 (5.5e) D&D language and the Markdown of the existing classes (see "references").
+- **Reactions need a trigger** ("when a creature you can see targets you with an attack roll...").
+- **Avoid names that collide with existing spells or features** (Shaman: the spell *Elemental Weapon* exists, so the features are Elemental Imbue and Weapon Attunement).
+- Write what a creature *has* (Resistance, Advantage, a condition) rather than inventing new keywords. Explain new keywords once, in the feature that introduces them (Aura, Pulse).
+
+# Half casters (Shaman review)
+- **Compare the chassis, not just the damage.** A 2024 half caster gets: Fighting Style or an equivalent at 2, Weapon Mastery at 1, Extra Attack at 5 (or a subclass replacement), one class resource, ~2 ribbons. Paladin has 0 extra table columns, Ranger 1. The Shaman draft had 3 extra columns (Totems Known, Active Totems, Awakenings) - now 1 (Awakenings). Its ~9 per-rest trackers are not fixed yet: Farseer's Kit (Ghost Wolf, Elemental Shields, Far Sight, Astral Recall) and Bloodlust still track their own uses.
+- **Extra Attack is a chassis choice, not a default.** It fits weapon specs (Enhancement keeps it inside Weapon Attunement); caster specs scale their at-will attack instead (Elemental: Searing's Pulse gains a die at 5). Don't hand out a Bonus Action Pulse as a substitute - it eats the Bonus Action budget below.
+- **Don't create a second "spells known" list for a spellcaster.** Greater Totems are prepared like spells; the class's own spells always prepared go through Specialization and affinity tables.
+- **Limit concurrent permanent effects by one simple rule** ("one Greater Totem at a time", Restoration two) instead of a scaling column.
+- **Bonus Action budget:** count the features that compete for the Bonus Action (the Shaman draft had ~9). Signature features should ride on the Attack action (Pulses replace attacks), so the Bonus Action stays free for planting totems and the odd spell.
+- **A planted object must do something the turn it lands.** Totems that only paid off on a later turn felt unfun; now they can pulse the turn they're planted.

@@ -133,7 +133,7 @@ def run():
 if __name__ == "__main__":
     here = os.path.dirname(os.path.abspath(__file__))
     data = run()
-    with open(os.path.join(here, "template.html"), encoding="utf-8") as f:
+    with open(os.path.join(os.path.dirname(here), "template.html"), encoding="utf-8") as f:
         html = f.read().replace("/*DATA*/null", json.dumps(data, separators=(",", ":")))
     out = os.path.join(here, "rogue-damage-profile.html")
     with open(out, "w", encoding="utf-8") as f:
