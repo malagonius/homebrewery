@@ -44,7 +44,7 @@ To regenerate the report, run this from the `homebrewery` folder:
 python .\balance-sim\druid\druid_sim.py
 ```
 
-The simulator compares the four Specializations against the 2024 Paladin and Ranger in three resource modes (no resources, spell slots, everything), and in two starts: "ready" (already in a CR 0 form) and "cold" (must use Shapeshift first). It also has a tank check (Guardian vs Paladin, damage taken) and a healer check (Restoration's healing without spell slots vs Lay on Hands). Set `CLEARCASTING = False` to measure what Clearcasting adds.
+The simulator compares the four Specializations against the 2024 Paladin and Ranger in three resource modes (no resources, spell slots, everything). It also has a tank check (Guardian vs Paladin, damage taken) and a healer check (Restoration's healing without spell slots vs Lay on Hands). Set `CLEARCASTING = False` to measure what Clearcasting adds.
 
 ## Warrior
 

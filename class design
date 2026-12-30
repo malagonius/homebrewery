@@ -2,7 +2,12 @@ In this file i will keep track of class design rules for the homebrew: structure
 Numbers (DPR, power budget, scaling) go in "balance discoveries".
 
 # Structure
-- **Uniform progression:** every class gets Specialization features at 3, 9, 10, 13, 17 and ASIs at 4, 8, 12, 16 (+ Epic Boon at 19). Classes whose baseline has extra ASIs (Rogue lvl 10, Fighter 6/14) lose them - account for it.
+- **Uniform progression by chassis.** Before you write a new class, pick its chassis and copy its level skeleton. Check the class table row by row against the skeleton. If a class breaks the skeleton, write the reason in this file.
+  - **All classes:** Specialization at 3, ASIs at 4, 8, 12, 16, Epic Boon at 19, capstone at 20. Classes whose baseline has extra ASIs (Rogue lvl 10, Fighter 6/14) lose them - account for it.
+  - **Half caster (Shaman, Druid; baseline 2024 Paladin / Ranger):** Specialization features at **3, 7, 11, 15**. Core features at 1, 2, 5, 6, 9, 10, 13, 14, 17, 18. Spell slots up to level 5 (the half-caster table). One class-resource column.
+  - **Martial (Rogue; baseline 2024 Rogue):** Specialization features at **3, 9, 13, 17** (Rogue also has one at 10, replacing its baseline ASI).
+  - **Warrior** (baseline 2024 Fighter / Barbarian) currently uses 3, 7, 10, 15, 17. Not aligned yet - decide if it follows the martial skeleton.
+  - The Shaman and the Druid are sister classes: keep the same skeleton, so a feature at level N in one class has a peer of similar weight at level N in the other (e.g. 17/18 = two strong core features, 20 = party-wide capstone).
 - **Features the subclass needs earlier than its levels** (e.g. Extra Attack at 5) go inside a level 3 feature with "Starting at level N" (Shaman Enhancement), not as a separate subclass level.
 - **Group small utility unlocks into one feature** that grows with level, instead of many one-line features (Shaman Farseer's Kit: Ghost Wolf 2, Water Walking 5, Elemental Shields 6, Far Sight 11, Astral Recall 14). Keeps the table and the page readable.
 - **Removing a feature from the baseline must be paid back** in the same pillar (skills/RP, defense, damage) or the class drops in that pillar even if DPR is fine.
