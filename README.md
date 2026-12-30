@@ -35,6 +35,16 @@ The simulator reads its own [template](balance-sim/shaman/template.html) and com
 ## Druid
 
 - [Class source](druid/druid) (brainstorm draft): half caster with Ranger and Artificer as the baseline. The 2024 Druid is a reference for spells, shape-shift power and flavor only.
+- Earlier ideas, for inspiration only (not a baseline): [old homebrew Druid](druid/druid_old) and [PF2e Druid](druid/druid_pf2e)
+- [Balance simulator](balance-sim/druid/druid_sim.py) and [report](balance-sim/druid/druid-damage-profile.html)
+
+To regenerate the report, run this from the `homebrewery` folder:
+
+```powershell
+python .\balance-sim\druid\druid_sim.py
+```
+
+The simulator compares the four Specializations against the 2024 Paladin and Ranger in three resource modes (no resources, spell slots, everything), and in two starts: "ready" (already in a CR 0 form) and "cold" (must use Shapeshift first). It also has a tank check (Guardian vs Paladin, damage taken) and a healer check (Restoration's healing without spell slots vs Lay on Hands). Set `CLEARCASTING = False` to measure what Clearcasting adds.
 
 ## Warrior
 
