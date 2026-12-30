@@ -32,6 +32,10 @@ python .\balance-sim\shaman\shaman_sim.py
 
 The simulator reads its own [template](balance-sim/shaman/template.html) and compares the three Specializations, both as first drafted and with the revised rules, against the 2024 Paladin (and Ranger), in three resource modes: no resources, spell slots, everything.
 
+## Druid
+
+- [Class source](druid/druid) (brainstorm draft): half caster with Ranger and Artificer as the baseline. The 2024 Druid is a reference for spells, shape-shift power and flavor only.
+
 ## Warrior
 
 - [Class source](warrior/warrior), [Rage Maneuvers draft](warrior/rage-maneuvers) and [Protection draft](warrior/protection)
