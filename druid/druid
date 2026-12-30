@@ -62,7 +62,7 @@
 
 *Choose A or B:* (A) Leather Armor, Shield, Sickle, Quarterstaff (Druidic Focus), Explorer's Pack, Herbalism Kit, and 9 GP; or (B) 50 GP
 
-::::
+:
 
 ## Druid Class Features
 As a Druid, you gain the following class features when you reach the specified Druid levels. These features are listed in the Druid table.
@@ -80,12 +80,11 @@ You draw on the magic of nature itself. See the Player's Handbook for the rules 
 
 **Spellcasting Focus.** You can use a Druidic Focus as a Spellcasting Focus for your Druid spells.
 
-:
+\page
 
 ### Level 1: Shapeshift
 The animals of the world lend you their shapes. As a Magic action, you shape-shift into a Beast form that you know. You stay in that form until you leave it as a Bonus Action, use this feature again, take your Incarnation form, have the Incapacitated condition, or die. **Taking damage doesn't end the form.** You can use this feature an unlimited number of times.
 
-**Known Forms.** You know four Beast forms, chosen from Beast stat blocks with a Challenge Rating of 0 that lack a Fly Speed. Cat, Lizard, Rat, and Spider are recommended. Whenever you finish a Long Rest, you can replace one of your known forms with another eligible form.
 
 **Rules While Shapeshifted.** While in a form, you keep your personality, memories, and ability to speak, and the following rules apply:
 
@@ -96,7 +95,7 @@ The animals of the world lend you their shapes. As a Magic action, you shape-shi
 
 **Wild Forms.** You unlock more forms as you gain Druid levels:
 
-* ***Level 5: Travel Forms.*** Your known forms can have a Fly Speed. You also always know two extra forms that don't count against your known forms: the **Travel Form** (Riding Horse stat block) and the **Aquatic Form** (the stat block of one Beast of Challenge Rating 1/4 or lower with a Swim Speed, chosen when you finish a Long Rest). You can't make attack rolls in either form. In Travel Form, one willing Medium or smaller creature can ride you.
+* ***Level 5: Travel Forms.*** Your known forms can have a Fly Speed. You also always know two extra forms: the **Travel Form** (Riding Horse stat block) and the **Aquatic Form** (the stat block of one Beast of Challenge Rating 1/4 or lower with a Swim Speed). You can't make attack rolls in either form. In Travel Form, one willing Medium or smaller creature can ride you.
 * ***Level 13: Flight Form.*** You always know the **Flight Form** (Giant Eagle stat block). You can't make attack rolls in this form. One willing Medium or smaller creature can ride you.
 
 :
@@ -106,10 +105,9 @@ You know Druidic, the secret language of Druids. You always have *Speak with Ani
 
 You can use Druidic to leave hidden messages. You and others who know Druidic automatically spot such a message. Others spot it with a successful DC 15 Intelligence (Investigation) check but can't read it without magic.
 
-\page
-
+::::
 ### Level 2: Incarnation
-You call the spirit of a primal beast into your body without losing yourself. As a Bonus Action, you can expend one use of this feature to take your Incarnation form for 1 minute. The form ends early if you leave it as a Bonus Action, use Shapeshift, have the Incapacitated condition, or die.
+You call the spirit of a primal beast into your body without losing yourself. As a Bonus Action while shapeshifted, you can expend one use of this feature to take your Incarnation form for 1 minute. The form ends early if you leave it as a Bonus Action, use Shapeshift, have the Incapacitated condition, or die.
 
 Your Druid Specialization determines your Incarnation form: Cat Form, Bear Form, Owlkin Form, or Treant Form. Until you gain a Specialization, you use the Wild Incarnation below.
 
@@ -117,7 +115,7 @@ Your Druid Specialization determines your Incarnation form: Cat Form, Bear Form,
 
 * ***Primal Strikes.*** When you make an Unarmed Strike to deal damage, you can use your Wisdom modifier instead of your Strength modifier for the attack and damage rolls. The damage die and type depend on your form.
 
-**Wild Incarnation.** Your Speed increases by 10 feet. Your Primal Strikes deal 1d6 Bludgeoning, Piercing, or Slashing damage (your choice on each hit).
+**Wild Incarnation.** Your Speed increases by 10 feet. Your Primal Strikes deal 2d6 Bludgeoning, Piercing, or Slashing damage (your choice on each hit). Damage done aganist you are reduced by 1 (min 1)
 
 **Uses.** You have the number of uses shown in the Incarnations column of the Druid table. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.
 
@@ -126,13 +124,12 @@ Your Druid Specialization determines your Incarnation form: Cat Form, Bear Form,
 ### Level 2: Clearcasting *(Draft)*
 Sometimes nature answers before you ask.
 
-**Omen of Clarity.** Once per turn, when you hit a creature with an attack roll, a creature fails a saving throw against one of your Druid spells, or one of your Druid spells restores Hit Points to a creature, roll 1d6. On a 6, you gain Clearcasting. While you are in your Incarnation form, you gain it on a 5 or 6.
+**Omen of Clarity.** Once per turn, when you hit a creature with an attack roll, a creature fails a saving throw against one of your Druid spells, or one of your Druid spells restores Hit Points to a creature, roll 1d12. On a 12, you gain Clearcasting. While you are in your Incarnation form, you gain it on a 11 or 12.
 
-**Using Clearcasting.** While you have Clearcasting, you can cast a level 1 Druid spell without expending a spell slot. Clearcasting then ends. Starting at Druid level 11, you can instead cast a level 1 or 2 Druid spell this way, as if you expended a level 2 spell slot.
+**Using Clearcasting.** While you have Clearcasting, you can cast a a Druid spell without expending a spell slot. Clearcasting ends after casting a spell or after then end of your next turn.
 
 A spell cast with Clearcasting counts as expending a spell slot for the rule that limits you to one spell slot per turn.
 
-**Limits.** You either have Clearcasting or you don't: you can't have it more than once. It ends when you use it or when you finish a Long Rest.
 
 \page
 
@@ -164,10 +161,10 @@ Plants and the land itself speak to you. You can cast *Speak with Plants* and *C
 ### Level 10: Innervate *(Draft)*
 As a Bonus Action, you can expend one Incarnation use to touch the spirit of another willing creature you can see within 30 feet of yourself. Within the next minute, the creature can cast one spell of level 3 or lower without expending a spell slot. The spell is cast at its lowest level. If the creature can't cast spells, it gains Heroic Inspiration instead.
 
-\page
+
 
 ### Level 11: Clearcasting Improvement
-Clearcasting can now cast a level 1 or 2 Druid spell (see Clearcasting).
+You may gain clercasting with a 11 or 12 and you roll 2d12 with incarnation
 
 :
 
@@ -182,13 +179,12 @@ You always have *Revivify* prepared. You can cast it once without a spell slot a
 :
 
 ### Level 17: Heart of the Wild
-When you roll Initiative and have no Incarnation uses left, you regain one expended use.
+##### tbd
 
 :
 
 ### Level 18: Primal Shapeshifting
-You can use Shapeshift as a Bonus Action. In addition, you can cast Druid spells while shapeshifted, except spells with a Material component that has a cost or that the spell consumes.
-
+##### tbd
 :
 
 ### Level 19: Epic Boon
@@ -196,11 +192,10 @@ You gain an Epic Boon feat or another feat of your choice for which you qualify.
 
 :
 
-### Level 20: Archdruid *(Draft)*
-Whenever you take your Incarnation form, you gain Clearcasting.
+### Level 20: Mark of the wild *(Draft)*
+During your daily preparation chose up to 5 willing creatures, they gain mark of the wild.
 
-In addition, the primal magic that you wield slows your aging. For every 10 years that pass, your body ages only 1 year.
-
+These creatures have a +2 bonus to Str, Dex, Con, Win, Int, Charisma. These stats can go above 20 but not 30
 \page
 
 ## Druid Specializations
@@ -224,21 +219,21 @@ Feral Druids hunt as great cats, weaving claw and spell in quick, nimble strikes
 ### Level 3: Cat Form
 Your Incarnation form is a lithe great cat, or a hybrid of you and one. While in this form, you gain the following benefits:
 
-* ***Claws.*** Your Primal Strikes deal 1d8 Slashing damage.
+* ***Claws.*** Your Primal Strikes deal 2d8 Slashing damage.
 * ***Prowl.*** Your Speed increases by 10 feet. You can take the Dash, Disengage, or Hide action as a Bonus Action.
-* ***Rake.*** Once on each of your turns, when you hit a creature with a Primal Strike, it takes an extra 1d6 Slashing damage.
+* ***Instinct.*** You can shapeshift as a bonus action.
 
 ### Level 3: Feral Instinct
 You gain proficiency in the Stealth skill. Starting at Druid level 5, you can attack twice instead of once whenever you take the Attack action on your turn.
 
 ### Level 7: Primal Weaving
-When you take the Attack action on your turn, you can replace one of the attacks with a casting of one of your Druid cantrips that has a casting time of an action.
+When you take the Attack action on your turn, you can replace one of the attacks with a casting of one of your Druid cantrips that has a casting time of an action, or cast a spell with clearcasting.
 
 ### Level 11: Shred
 Once on each of your turns, when you hit a creature with a Primal Strike, the creature has Disadvantage on the next saving throw it makes against a spell you cast before the end of your next turn.
 
 ### Level 15: Pounce *(Draft)*
-When you cast a spell using Clearcasting, you can move up to half your Speed without provoking Opportunity Attacks, and then make one Primal Strike (no action required).
+When you cast a spell using Clearcasting, you can move up to twice your Speed towards an enemy without provoking Opportunity Attacks, and then make one Primal Strike (no action required).
 
 \page
 
@@ -262,20 +257,20 @@ Your Incarnation form is a massive bear, or a hybrid of you and one. While in th
 
 * ***Maul.*** Your Primal Strikes deal 1d8 Bludgeoning damage.
 * ***Thick Fur.*** Your base Armor Class equals 13 plus your Wisdom modifier, if that is higher than your normal AC. You can still benefit from a Shield.
-* ***Bulk.*** Your size becomes Large, if there is room. When you take this form, you gain Temporary Hit Points equal to your Druid level.
+* ***Bulk.*** Your size becomes Large, if there is room. While in this form reduce damage you suffer by your proficency level ( min 1 ).
 * ***Growl.*** Once on each of your turns, when you hit a creature with a Primal Strike, the creature has Disadvantage on attack rolls against creatures other than you until the start of your next turn.
 
 ### Level 3: Thick Hide
 Your Hit Point maximum increases by 3, and it increases by 1 whenever you gain another Druid level. Starting at Druid level 5, you can attack twice instead of once whenever you take the Attack action on your turn.
 
 ### Level 7: Ironfur
-When a creature you can see hits you with an attack roll while you are in Bear Form, you can take a Reaction to gain a +2 bonus to AC until the start of your next turn, including against the triggering attack.
+When a creature you can see hits you with an attack roll while you are in Bear Form, you can take a Reaction to gain a +2 bonus to AC until the start of your next turn, including against the triggering attack. If a friendly creature is whiting 5ft of you, you may also chose to use Ironfur to deflect the attack against you possibly negating it.
 
 ### Level 11: Thrash
 While you are in Bear Form, once on each of your turns when you hit a creature with a Primal Strike, each other creature of your choice within 5 feet of you takes Bludgeoning damage equal to your Wisdom modifier. Growl also affects each of those creatures.
 
 ### Level 15: Survival Instincts
-When you take damage, you can take a Reaction and expend one Incarnation use to have Resistance to all damage, including the triggering damage, until the start of your next turn. If you aren't in Bear Form, you also take Bear Form.
+When you take damage, you can take a Reaction and expend one Incarnation use to have Resistance to all damage, including the triggering damage, until the start of your next turn. If you aren't in Bear Form, you also take Bear Form. (This resistance is applied before Bulk damage reduction)
 
 \page
 
@@ -300,12 +295,12 @@ Your Incarnation form is a feathered moonkin, half owl and half you. While in th
 * ***Talons.*** Your Primal Strikes deal 1d6 Slashing damage.
 * ***Astral Power.*** When you deal damage with a Druid cantrip, you add your Wisdom modifier to one damage roll of that cantrip.
 * ***Focus of the Stars.*** You have Advantage on Constitution saving throws that you make to maintain Concentration.
-* ***Wings.*** You don't take damage from falling, and you descend at a rate of 60 feet per round.
+* ***Flap, Flap, Flap.*** You don't take damage from falling, and you descend at a rate of 60 feet per round.
 
 ### Level 3: Eclipse *(Draft)*
-You are always in one of two Eclipses: Solar or Lunar. When you finish a Long Rest, choose one. After you cast a level 1+ Druid spell, you switch to the other Eclipse.
+##### maybe randomly chosen at start? Later we learn how to controll it better?
 
-***Lunar Eclipse.*** When you cast a Druid spell that has a "Using a Higher-Level Spell Slot" section, it is cast as if you expended a spell slot one level higher than the one you expended (maximum level 5).
+***Lunar Eclipse.*** When you cast a Druid spell that has a "Using a Higher-Level Spell Slot" section, it is cast as if you expended a spell slot one level higher than the one you expended (maximum level 6).
 
 ***Solar Eclipse.*** When you cast a level 2+ Druid spell that has a "Using a Higher-Level Spell Slot" section, you can expend a spell slot one level lower than the spell's level. If you do, the spell is cast at its own level but loses one level of the benefit from that section. For example, *Moonbeam* cast with a level 1 slot deals 1d10 Radiant damage instead of 2d10. A level 1 spell cast in Solar Eclipse works normally.
 
@@ -316,10 +311,10 @@ When you hit a creature with a Druid cantrip or it fails its saving throw agains
 * ***Sunfire (Solar).*** One other creature of your choice within 5 feet of the target takes Fire damage equal to your Wisdom modifier.
 
 ### Level 11: Celestial Alignment *(Draft)*
-When you take Owlkin Form, you can expend one additional Incarnation use to align the sun and the moon. While the form lasts, you don't switch Eclipses, and spells you cast in Solar Eclipse with a lower slot don't lose any benefit.
+When you take Owlkin Form, you can expend one additional Incarnation use to align the sun and the moon. While the form lasts, you benefit from both eclipses allowing you to upcast a spell, using a lower spell slot
 
 ### Level 15: Starfall *(Draft)*
-As a Magic action, you can expend one Incarnation use to call down the stars on a 20-foot-radius Sphere centered on a point you can see within 120 feet of yourself. Each creature of your choice in the Sphere makes a Dexterity saving throw against your spell save DC. On a failed save, a creature takes 8d6 Radiant damage. On a successful save, it takes half as much damage only. Starfall counts as a level 3 Druid spell.
+##### Make this as a 7th level meter swarm damage profile, that last 3 turns ( so the damage is 10d6 per 3 turns or similar)
 
 \page
 
@@ -327,6 +322,7 @@ As a Magic action, you can expend one Incarnation use to call down the stars on 
 Restoration Druids take root as living trees and keep their friends standing without always reaching for a spell slot.
 
 ### Level 3: Restoration Spells
+##### goodbarry maybe?
 
 {{
 | Druid Level | Spell |
@@ -353,6 +349,7 @@ When a creature you can see within 30 feet of yourself takes damage, you can tak
 
 ### Level 11: Tranquility *(Draft)*
 As a Magic action, you can expend one Incarnation use to fill the air with calm. Up to six creatures of your choice that you can see within 30 feet of yourself regain Hit Points equal to 3d8 plus your Wisdom modifier.
+##### maybe stronger for higher level?
 
 ### Level 15: Flourish *(Draft)*
 Your Lifebloom affects each Bloodied creature of your choice within 30 feet of yourself, instead of only one creature.

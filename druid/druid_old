@@ -1,0 +1,464 @@
+
+
+# Druid
+
+
+<style>
+  .page#p1{ text-align:center; counter-increment: none; }
+  .page#p1:after{ display:none; }
+  .page:nth-child(2n) .pageNumber { left: inherit !important; right: 2px !important; }
+  .page:nth-child(2n+1) .pageNumber { right: inherit !important; left: 2px !important; }
+  .page:nth-child(2n)::after { transform: scaleX(1); }
+  .page:nth-child(2n+1)::after { transform: scaleX(-1); }
+  .page:nth-child(2n) .footnote { left: inherit; text-align: right; }
+  .page:nth-child(2n+1) .footnote { left: 80px; text-align: left; }
+</style>
+
+{{margin-top:125px}}
+
+
+![cat warrior](https://www.gamersdecide.com/sites/default/files/styles/news_images/public/wow_druid.jpg) {position:relative,left:0px,width:675px,mix-blend-mode:multiply}
+
+
+
+
+
+
+\page
+
+{{classTable,decoration,frame
+##### The Druid
+| Level | Proficiency Bonus | Features ||
+|:---:|:---:|:---|:---:|
+| 1st | +2 | Specialization | 
+| 2nd | +2 | Travel Form | 
+| 3rd | +2 | Talents | 
+| 4th | +2 | Ability Score Improvement | 
+| 5th | +3 | Shape Affinity | 
+| 6th | +3 | Talent Feature | 
+| 7th | +3 | Mastery | 
+| 8th | +3 | Ability Score Improvement | 
+| 9th | +4 | Talent Impovement | 
+| 10th | +4 | Incarnation | 
+| 11th | +4 | Wild Charge | 
+| 12th | +4 | Ability Score Improvement |
+| 13th | +5 | Mastery Feature | 
+| 14th | +5 | Talent Feature |
+| 15th | +5 | Barskin |
+| 16th | +5 | Ability Score Improvement |
+| 17th | +6 | Mastery Improvement |
+| 18th | +6 | Master Affinity |
+| 19th | +6 | Ability Score Improvement |
+| 20th | +6 | Cyclone |
+}}
+
+
+
+#### Hit Points
+___
+- **Hit Dice:** 1d6 per Druid level
+- **Hit Points at 1st Level:** 6 + your Constitution modifier
+- **Hit Points at Higher Levels:** 1d6 + your Constitution modifier per Druid level after 1st
+
+#### Proficiencies
+___
+- **Armor:** Light armor, medium armor
+- **Weapons:** Simple weapons, martial weapons,
+- **Tools:** Herbalism Kit
+
+___
+- **Saving Throws:** Constitution.
+- **Skills:** Pick Animal Handling then choose two from , Athletics, Insight, Investigation, Nature, Perception, Stealth, and Survival
+
+#### Equipment
+You start with the following equipment, in addition to the equipment granted by your background:
+
+- *(a)* scale mail or (b) leather armor
+- *(a)* two shortswords or (b) two simple melee weapons
+- *(a)* a dungeoneer's pack or (b) an explorer's pack
+- A longbow and a quiver of 20 arrows
+<br/>
+
+## Class Features
+### Specialization
+Starting at 1st level you have to choose which specialization to use. Balance, Feral, Guardian or Restoration; All Specialization are described below.
+
+### Travel Form
+Starting at 2st level you have access to the Travel Form. Depending on the 
+environment you shapeshift on different beast. While in this forms you can't perform any attack and you aren't able to talk, if you recieve any damage or try to perferom any attacking action you automatically revert to the human form.
+* **Ground**: Stag,Deer o quello che ti piace: While in this form your movement speed and carrying capacity is tripled.
+* **Water**: Qualsiasi pesce che ti piace: While in this form your swimming speed is doubled and you don't need to breath underwater. 
+
+At level 10 while on the ground environment you can choose instead to fly, while in this form your movement speed is doubled.
+
+### Talents
+Starting at 3rd level, you gain different talents in according to your Druid specialization, granting you specific features.
+
+
+### Shape Affinity
+Stating at 5th level, You can choose which affinity have. You can choose 1 from the other 3 specialization that you haven't choose at lvl 1.
+* **Guardian Affinity**: Increase your AC by 1.
+* **Feral Affinity**: Increase your movement speed by 10 ft.
+* **Restoration Affinity**: At the end of your every turn while in combat restore 2hp. If you are at Max Hp restore health to the nearest ally with the lowest hp 60ft range.
+* **Balance Affinity**: You gain 5ft range from every attack. (10 for ranged attacks).
+
+
+### Talent Improvement
+Starting at 9th level your talent gives you additional benefits:
+Every druid specialization will gain the Stampeding Roar abilities.
+Once per fight every friendly creature that can hear you in a 100ft range will have theyr movement speed doubled until the end of theyr next turn. While the movement speed bonus is active, every impairing movement effect is removed and the MS can't be reduced in any way. This abilities can be used as well as a bonus action or reaction.
+
+\page
+
+
+### Incarnation
+Starting at 10th level, once per long rest you can incarnate to an improved shapeshift of your specialization. Every incarnation last for 1 minute. All described Below.
+* **Incarnation Guardian of Ursoc**: While in this form increase your AC by 2, Trash has Maul has no cost and all the damage dice are maxed. (Guardian Specialization).
+* **Incarnation Chosen of Elune**: While in this form double the range of every spells (Stacks with Balance Affinity), Enter in one eclipses (you choose wich one) and count every 1-2 damage roll as a 2 or 3.
+* **Incarnation Tree of Life**: While in this form increase your AC by 1, Increase all your direct healing by 1 Dice and you can cast every healing spell as a bonus action.
+
+### Wild Charge
+Starting at 11th level, you have access to different Abilities in according of your specialization while shaped. Every abilities can be casted once per short rest.
+* **Bear Form**: Charge to an enemy creature (30 ft range). The choosen creature must make a Str check contested by your on a fail he knock prone.
+* **Cat Form**: Jump behind to an enemy creature (25 ft range). This jump don't provoke any opportunit attack and don't reveal you if you are stealthed.
+* **Moonkin Form**: Jump back of 15 ft from your position. This jump don't provoke any opportunityattack.
+* **Treant Form**: Fly to a creature position you choose within 20ft from you. Don't provoke any opportunity attack.
+
+### Barskin
+Stating at 15th level, you can gain the Barskin Abilities. PB times as a reaction you can cast barskin. While Barskin is active you reduce every incoming damage by 2d8 for the next minute.
+
+
+### Master Affinity
+Starting at 18th levl, you can now choose a different affinity and double thery effects.
+
+### Cyclone
+Starting at 20th level, you can now Cyclone enemy creature. Once per fight an enemy creature you choose must make a dex sav throw against your dc, on a fail he is cycloned for the next minute. While in this state he can't perform any action and can't take any damage. Cyclone can't be dispelled alone in any way.
+
+\page
+## Guardian Specialization
+
+### Specialization Features (lvl 1)
+While in Bear Form you gain the Following features:
+* **Natural Armor**: While unarmored your AC is equal to 10 + Dex Mod + Con mod + PB/2. You can't equip a shield too in order to benefit from this Feature.
+* **Swipe**: Your attack action are now replaced with swipe. Your attack now hit all enemy creature within 5ft from you dealing 1d8 + Str mod.
+* You have advantage on Str Saving trow.
+* You can now perform the **Taunt** action.
+	* Any creature in 60 ft will have to make a Cha saving throw or be forced to attack you untill they fail the save . The DC is 8 + Str mod + profency.
+
+### Rage (lvl 3)
+Starting at level 1 the Guardian Druid gains another resource called "**Rage**" with the following properties:
+* Every time you succesfully hit a creature with an attack that NOT consume Rage, you gain 1  rage (max 2 per turn ).
+* Every time a creature performs an attack roll against you and deals damage, you gain 2 rage (Max 4 per turn).
+* Your maximum Rage is 20.
+	
+### Talents (lvl 3)
+* **Thrash**: As an action you can perform the **Trash** action. Every enemy creature within 10ft from you must make a DEX save throw, on a fail suffer 3d6+Str mod damage and half of the damage as bleeding at the start of theyr next 3 turns. **Cost 2 Rage point**.
+* While in **Bear Form** double your total HP.
+
+Now **Swipe** can be used a Bonus Action.
+
+
+### Talent Feature (lvl 6)
+* **Frienzied Regeneration**: As a Reaction you can spend 1 hit Dice to regain 3 times that hp + Con Mod. **Cost 2 Rage point**.
+* **Infected Wounds**: Increase the Damage of **Swipe**, **Thrash** and **Maul** by 1 dice if the target is under the effect of one of yours DOT.
+* **Maul**: As an action you can perform the **Maul** action. Make a melee attack roll, the target suffer 2d12 damage + your PB (the dice are maxed). **Cost 4 Rage point**.
+
+### Mastery (lvl 7)
+* While in **Bear Form** increase every heal you recive by your PB bonus.
+* **Brambles**: While in bear Form reduce every damage by 1d4, the damage avoided in this way are reflected to the nearest enemy within reach (if the attacker is not the closest). This effect is doubled if under the effect of **Barskin**.
+
+### Mastery Feature (lvl 13)
+* **Gore**: Every time you max on a damage die you gain a stack of **Gore** (max 3). You can expend 3 stack of **Gore** to gain a free **Thrash** action for free.
+* **Thick Hide**: **Brambles** die is now 2d4.
+
+### Talent Perfection (lvl 14)
+* **Galactic Guardian**: Every time an enemy creature suffer damage from you roll a d20. on a 15 or more a **Moonfire** is automatically casted on the target.
+* **Rage of the Sleeper**: Once per long reast as a free action you can unleash the power of Ursoc. For 1 minute Double the effect of **Brambles** (stack with Barskin), and you restore Half of the damage dealt as hp (Not with DOT).
+
+### Mastery Improvement (lvl 17)
+* **Enreged Regeneration** now heals you for the max.
+* **Rend and Tear**: Every DOT against a enemy creature apply a stack of **Rend and Tear** (Max 3). Every stack increase every damage done from you to that creature by 2. You decrease every incoming damage by 2 from that creature for each stack.
+
+
+![cat warrior](https://www.noxxic.com/_next/image?url=%2Flegacy%2Fbanners%2Fdruid-guardian.jpg&w=3840&q=75) {position:relative,left:-20px,width:395px}
+
+\page
+## Balance Specialization
+
+### Specialization Feature (lvl 1)
+While in Moonkin Form you gain the Following features:
+* **Natural Armor**: While unarmored your AC is equal to 10 + Dex Mod + Wis Mod. 
+* You have advantage on Wis saving throw.
+* Your attacks range for every attack is increased by 10ft.
+* **Moonfire** and **Sunfire** can be casted as Bonus Action.
+* You can add your WIS mod to **Wrath** and **Starfire** damage roll.
+
+### Talents (lvl 3)
+* **Starsurge**: PF Bonus times per long rest Make a Ranged spell attack to a target within 60ft from you. Launch a surge of stellar energies dealing 4d6+Wis Mod Astral damage and double the effect of the current ecplise. Increase the damage by 2 die at the levels 5th, 11th, 17th.
+
+
+### Talent Feature (lvl 6)
+* **Shooting Star**s: **Moonfire** and **Sunfire** damage over time has a chance to call down a falling star that deal your WIS mod. At the star of every turn the target must make a CON sav throw on a fail suffer this effect.
+* **Starfall**: Once per Short Rest as an Action you can call down a **Starfall**. Every creature that you choose that start theyr turn inside the **Starfall** take 2d6 Arcane damage and must make a Dex Sav throw, on a success they take half damage. This spells last for 3 turns and you must keep concentration on it. Increase the damage die by1 at lvl 11th and 17th.
+
+### Mastery (lvl 7)
+Casting 2 times **Wrath** or **Starfire** Buff the other one Spells for the next 2 cast (these 2 cast don't count toward the stacks for ecplise). These ecplises occur in alternation.
+* **Solar Eclipse**: **Wrath** now can be casted as Bonus action and increase the damage die by 1.
+* **Lunar Eclipse**: **Starfire** now can be casted as Bonus Action and his Critical Range increase by 2.
+
+### Mastery Feature (lvl 13)
+* **Solar Ecplise** now increase all Nature damage by your PF Bonus.
+* **Lunar Ecplise** now increase all Arcane Damage by your PF Bonus.
+
+### Talent Perfection (lvl 14)
+* **Celestial Alignement**: Once per long rest gain the effects of both ecplises for 3 turns and you can cast every spell as Bonus Action. 
+* **New Moon**: Half of your PF Bonus per long rest As an Action Make a ranged spell attack to a creature within 40ft from you, dealing 8d10 Astral Damage, and allowing you to cast "**New Moon**".
+* **Half Moon**: As an Action  Make a ranged spell attack to a creature within 50ft from you, dealing 12d10 Astral Damage, and allowing you to cast **Full Moon**.
+* **Full Moon**: Consume both your action and bonus action,  Make a ranged spell attack to a creature within 60ft from you, dealing 16d10 Astral Damage, and every creature within 10 ft from the target suffer the same effect.
+
+### Mastery Improvement (lvl 17)
+While under the effect of any **Ecplise** you have 2 Bonus Action per turn.
+
+
+![cat warrior](https://cdn-images.win.gg/resize/w/620/format/webp/type/progressive/fit/cover/path/wp/uploads/2021/07/balance-druids-sit-on-top-of-wow-dps-rankings-in-patch-9-dot-1.jpg) {position:relative,left:0px,width:355px,top:20px}
+
+
+\page
+## Restoration Specialization
+
+### Specialization Feature (lvl 1)
+While in Treant Form you gain the Following features:
+* **Natural Armor**: While unarmored your AC is equal to 10 + Dex Mod + Int Mod. 
+* You have **Advantage** on Int saving throw.
+* At the end of your every turn while in combat restore 2hp. If you are at Max Hp restore health to the nearest ally with the lowest hp 60ft range. 
+* Gain acces to spell slots.
+
+### Spellcasting Ability
+Intelligence is your spellcasting ability for your Druid spells.
+
+Spell save DC = 8 + your proficiency bonus + your Intelligence modifier.
+
+Spell attack modifier = your proficiency bonus + your Intelligence modifier.
+
+### Ritual Casting
+You can cast a Druid spell as a ritual if that spell has the ritual tag and you have the spell prepared.
+
+### Talents (lvl 3)
+* **Mark of the Wild**: As a bonus action buff every creature you choose in a 100ft range from you. Every creature with this buff will reduce every incoming magical damage by 1d4 for the next hour. Increase to 1d6, 1d8 and 1d10 at 5th, 11th and 17th.
+* **Thorns**: At the start of your each turn you choose 1 creature within 60ft from you and buff him with Thorn. Thorns increase 1 AC and reflect 1d4 damage to any melee attacker. Increase to 1d6 at 5th lvl, 1d8 at 11th lvl and 2d6 at 17th lvl. Thorns can be active only to 1 creature at time.
+
+
+### Talent Feature (lvl 6)
+* **Mark of the Ancients**: At the start of your each turn for free you can place a Mark to a friendly creature within 60ft range, every creature can have max 1 **Mark of the Ancients**:
+ * **Mark of Ursoc**: Increase the STR mod by 1.
+ * **Mark of Elune**: Increase the WIS mod by 1.
+ * **Mark of Ashamane**: Increase the DEX mod by 1.
+ * **Mark of G'hanir**: Increase the INT mod by 1.
+ 
+ These buffs can't exceed the limit of 20.
+Increase the Mod by 2 and can exceed the limit of 20 at 18th lvl.
+
+* **Ironbark**: Once per short rest choose a creature within 60ft from you. Untile the end of creature next turn, that creature reduce every incoming damage by 25% (Rounded down) and increase every incoming healing by the same amount.
+
+### Mastery (lvl 7)
+* **Harmony**: Every time you heal a target add 1 bonus Hp for every your druid's benefical effect active on the target.
+
+### Mastery Feature (lvl 13)
+* **Cultivation**: Every time you use a direct heal on a target, that have 50% or less of his max Hp, a "Rejuvenation" spells of 1st lvl is automatically casted on the target without spending action or spell slots.
+* **Omen of Clarity**: Every time a Rejuvenation effects end on a target roll 1d20, on a 18 or more your next Regrowth as 1st lvl spell slot can be casted as bonus action and cost no Spell slots.
+
+### Talent Perfection (lvl 14)
+* **Efflorescence**: Your first turn after rolling initiative as a free action you can place a 25ft radius circle of healing. Every friendly creature that start his turn inside the circle recover 2d8hp. Last for 5 turns.
+* **Innervate**: Choose a friendly creature within 60ft from you. At the start of his next 3 turn will regain 1 spell slot of the lowest level  missing, using a spell slot of the lower lvl. (E.s. if you are missing only a spell slot of lvl 7, Innervate will consume 1 spell slot of lvl 6 to regain the spell slot of lvl 7).
+
+
+### Mastery Improvement (lvl 17)
+* **Germination**: You can now aplly Rejuvenation twice to the same target, and they both count as unique buffs for harmony.
+
+
+
+![cat warrior](https://i.pinimg.com/originals/36/ce/72/36ce72be720b029403475febcf736d1f.png) {position:absolute,left:470px,width:300px,top:750px}
+
+
+
+\page
+
+### Moonfire
+ **Casting Time:** 1 Action <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+Make a Ranged spell attack to a target within range, Deal 1d4 + 1d4 Arcane damage for the next 5 turns. Increase the damage by 1 die at the levels 5th, 11th, 17th.
+
+### Sunfire
+ **Casting Time:** 1 Action <br>
+ **Range:** 35 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+Make a Ranged spell attack to a target within range, Deal 1d4 + 1d4 Nature Damage for the next 3 turns. Every enemy within 10ft from the targeted target must make a Con save throw or suffer the same effect.
+Increase the damage by 1 die at the levels 5th, 11th, 17th.
+
+### Wrath
+ **Casting Time:** 1 Action <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+Make a Ranged spell attack to a target within range, Deal 1d10 Nature Damage.
+Increase the damage by 1 die at the levels 5th, 11th, 17th.
+
+### Starfire
+ **Casting Time:** 1 Action <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+Make a Ranged spell attack to a target within range, Deal 1d8 Arcane. Every enemy within 10ft from the targeted target must make a Con save throw or suffer the same effect.
+Increase the damage by 1 die at the levels 5th, 11th, 17th.
+
+
+\page
+
+## Restoration Spells
+
+### 1st Level Spell Slots:
+
+
+### Regrowth
+ **Casting Time:** 1 Action <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+
+Choose a creature within range and restore 1d6 hp + Int Mod. And half of the HP restored every start of his next 3 turns.
+
+
+### Rejuvenation
+ **Casting Time:** 1 Bonus Action <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+
+Choose a creature within range and restore 2hp per turn for 3 turns.
+
+
+### Entanglings Roots
+ **Casting Time:** 1 Action <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+
+A creature within range you choose must make a Strenght Sav throw. On a fail the creature will be restrained and take 1d6 damage for every turn he remain restrained. At the start of each his turn the creature can make the saving throw until he passes. If the creature take damage from a melee attack roll he have advantage on the next save throw to get free.
+
+
+### Nature's Cure
+ **Casting Time:** 1 Bonus Action <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+
+Choose a creature within range removing all curses, poison and harmfull magic effect.
+
+
+### Cenarion Ward
+ **Casting Time:** 1 Reaction <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+
+Choose a creature within range and increase his AC by 1, if the attack still hit he will recover 1d4 Hp every turn for 3 turns.
+
+
+### 2st Level Spell Slots:
+
+
+### Nourish
+ **Casting Time:** 1 Action <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+
+Heal a creature within range by 1d8 + Spell casting. You can choose to remove 1 benefical effect on the target to double the healing effect.
+
+
+
+### Wild Growth
+ **Casting Time:** 1 Action <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+
+Heal every creature you choose up to 5 within range by 1d6 + Int Mod, and half of the Hp restored for the next 3 turns.
+
+
+
+### Ursol's Vortex
+ **Casting Time:** 1 Action <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+
+Conjure a Vortex of 10ft radius, every enemy creature that start thery turn inside the vortex has they MS halved. The first time a creature try to walk out the Vortex must make a Str Sav throw on a fail will be pushed back on the center of the vortex.
+
+
+### 3st Level Spell Slots:
+
+### Revive
+ **Casting Time:** 1 Action <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+
+Ressa.
+\page
+
+
+### 4st Level Spell Slots:
+
+
+### Nature's Swiftness
+ **Casting Time:** 1 Free Action <br>
+ **Range:** 60 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+
+Double the healing effect of your next Healing spell
+
+
+
+### Tranquillity
+ **Casting Time:** 1 Action <br>
+ **Range:** 150 feet <br>
+ **Components:** V, S <br>
+ **Duration:** Concentration <br>
+ <br>
+Every friendly creature within range from you recover 4d10Hp + your spell casting ability at the start of theyr each turn. Every friendly creature insiede tranquillity have advantage on all his saving throw. While keeping concentration on it you can't move or take any other action except removing it. This spell last 3 turns or untill dispelled.
+
+
+
+### 5st Level Spell Slots:
+
+### Hybernate
+ **Casting Time:** 1 Action <br>
+ **Range:** Touch <br>
+ **Components:** V, S <br>
+ **Duration:** Istantaneous <br>
+ <br>
+
+Choose a Beast, dragonkin or similiar creature, the choosen creature must make a WIS sav throw, on a fail is forced to sleep for 1 hour.
+
+
+
+

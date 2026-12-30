@@ -1,0 +1,457 @@
+{{pageNumber,auto}}
+# Druid
+
+
+<style>
+  .page#p1{ text-align:center; counter-increment: none; }
+  .page#p1:after{ display:none; }
+  .page:nth-child(2n) .pageNumber { left: inherit !important; right: 2px !important; }
+  .page:nth-child(2n+1) .pageNumber { right: inherit !important; left: 2px !important; }
+  .page:nth-child(2n)::after { transform: scaleX(1); }
+  .page:nth-child(2n+1)::after { transform: scaleX(-1); }
+  .page:nth-child(2n) .footnote { left: inherit; text-align: right; }
+  .page:nth-child(2n+1) .footnote { left: 80px; text-align: left; }
+</style>
+
+{{margin-top:125px}}
+
+
+![cat warrior]( https://i.pinimg.com/originals/7d/16/da/7d16da10b655ff3e2986c531edcc7823.jpg ) {position:relative,left:60px,width:575px,height:600px}
+
+
+
+
+\page
+{{pageNumber,auto}}
+
+### Druid Advancement
+| Your Level    | Class Feature                                   |
+|:--------------|:-----------------------------------------------:|
+| 1             |	Druid Specialization, Runinc Power, Initiation, Mastery   |
+| 2             | Druid Feat, Skill Feat                        |
+| 3             | General Feat, Skill Increase (Expert Will)      | 
+| 4             | Druid Feat, Skill Feat                        |
+| 5             | Ability Boosts, Ancestry Feat, Skill Increase (Master Weapon Group)   |
+| 6             | Druid Feat, Skill Feat                        |
+| 7             | General Feat, Skill Increase (Master Perception), Weapon Specialization      |
+| 8             | Druid Feat, Skill Feat                        |
+| 9             | Ancestry Feat, Skill Increase (Master Fortitude)                  |
+| 10            | Ability Boost, Druid Feat, Skill Feat         |
+| 11            | General Feat, Skill Increase (Expert in Defense and class DC)                   |
+| 12            | Druid Feat, Skill Feat                        |
+| 13            | Ancestry Feat, Skill Increase (Legendary Weapon Group and Master Simple+Martial) |
+| 14            | Druid Feat, Skill Feat                        |
+| 15            | Ability Boosts, General Feat, Skill Increase (Master Reflex), Greater Weapon Specialization    |
+| 16            | Druid Feat, Skill Feat                        |
+| 17            | Ancestry Feat, Skill Increase (Master defense)                   |
+| 18            | Druid Feat, Skill Feat                        |
+| 19            | General Feat, Skill Increase (Legendary Simple+Martial, Master defense and class DC)                 |
+| 20            | Ability Boost, Druid Feat, Skill Feat         |
+
+::
+### Druid Starting bonus
+* **KEY ABILITY**: At 1st level, your class gives you an extra ability boost to 1 Stats you choose.
+* **HIT POINTS**: *6 plus constitution modifier.* You Increase your maximum number of HP by this number at 1st level and every level thereafter.
+:
+
+### Druid Initial Proficiencies
+* **Perception:** Expert in Perception.
+* **Saving Throws:** Expert in Will and Depends on Specialization.
+* **Skills:** Trained in Nature and 4+INT Mod.
+* **Attacks:** Trained in Unarmored, Martial and Simple.
+* **Defenses:** Trained in Unarmored, Ligth, Medium.
+* **Class DC:** Trained in Druid class DC.
+
+### Form - Animal
+As a druid you gain the ability to change form. As an action you can change your current form and morph into an animal. All your gear merge with you, you retain all your feat and abilities, but gain additional ones based on the form you chose. You can chose between: *Bear Form*, *Cat Form*, *Moonkin Form* and *Human Form*.
+
+* **Bear Form[1 action]** - Double your current and maximum HP. Leaving this form reduce your current and maximum HP by half
+:
+* **Cat Form[1 action]** - Your attacks performed within reach deal 1d12 slashing ( claw ), piercing ( bite ) or bludgoning ( tail-sweep ) damage
+:
+* **Moonking Form[1 action]** - Gain the ability to cast spells. Lose 1 AC because you are fat
+:
+* **Human Form[1 action]** - No benefits, but as a human you can perform manipulative actions and relate with other person with ease.
+
+### Druid Specialization
+At 1st level choose your Specialization beetween Guardian, Balance, Restoration or Feral; Each granting extra bonus to your class:
+
+
+* ***Nature's Guardian*** ( *Guardian* ) : Become Expert in Fortitude, and Reflex.<br>
+Gain 1 resistance to all damage for every 4 levels, also whenever you gain hp, gain additional hp equal to your level.
+:
+
+* ***Astral Invocation*** ( *Balance* ): Become Expert in Will and Fortitude.<br> 
+Increase your range with spells by 30ft. Add your level to your damage whenever you perform a lunar action after a solar action, or whenever you perform a solar action after a lunar action.
+:
+* ***Harmony*** ( *Restoration* ): Become Expert in Will, Perception.<br>
+Gain the "Natural Medicine" skill feat, and consider every "Treat Wounds" check as 1 step higher
+:
+
+* ***Razor Claws*** ( *Feral* ): Become Expert in Reflex, and Perception.<br>
+Your succesfull damaging melee abilites apply Bleeding which is persistant damage equal to their minimum possible damage. Multiple application may stack the Bleeding. The Bleeding damage can never be more then twice your level.
+\page
+## Class Features
+
+### 1st LvL:
+
+* **Pest Form:[1 action][Focus Point]** : Add the pest form to your Form - Animal. You transform into the battle form of a Tiny animal, such as a cat, insect, lizard, or rat. You can decide the specific type of animal (such as a rat or praying mantis), but this has no effect on your Size or statistics, making you tiny. While in this form you gain Weakness 5 to all damage, making you suffer 5 more damage from all attacks. While in this form you can not perform attacks
+At level 8 or more you may chose Flying and water-breathing creatures.
+:
+* **Travel Form:[1 action]** -  Add the Travel Form to yout Form - Animal. You may transform into a cheeta doubling your movement speed. While in this form you can only perform movement actions or change Form.<br>
+At level 8 you may chose water-breathing creatures.<br>
+At level 15 you may chose flying creatures.
+
+### 2nd LvL:
+* **Wild Charge[1 action]** - Change form and stride in the direction of an unfriendly creature
+:
+* **Matted Fur** - Gain the following benefit based on your current form
+  * **Bear Form** - +5 to intimidation ( Roar! )
+  * **Cat Form** - +5 to persuasion ( Mehow )
+  * **Moonkin Form** - +5 to performance ( sexy dance )
+  * **Human Form** - +5 to nature ( he just knows )
+  * **Pest Form** - +5 to investigation  ( see small details )
+  * **Travel Form** - +5 to survival ( run boy run! )
+:
+* **Soothe[1 minute]** -  You can "Make an Impression ( dipolmacy )" using nature. Can be used in battle to stop the fight. You need to sustain this action for at least 1 minute, and damaging the creature while Soothe will decrease the result by one step. At the end of the minute, or later by GM descretion, take the avarage result to determine the outcome.
+
+### 4th LvL:
+* **Moment of Clarity** - Disarm, Grapple, Shove, Trip do not increase your MAP
+:
+* **Frienzied Rejuvneration[Reaction]** - After suffering damage equal or more then your current level - Gain temp HP equal to your level, and increase healing received by the same ammount. Gain Slow 1.
+:
+* **Wild Mark** - Chose up to 5 willing creatures. Untill the next daily preparation target creature gain resistance to all damage equal to half your level. This resistance can only occur once per round.
+:
+* **Astral Influence[2 action][Focus Point]** - Call upon the cosmos to your aid.
+  * **Bear Form** - Creature within 15ft of you must make a will save, or have disadvantage to all attacks except against you. Refund focus point if no creatures are taunted this way
+  
+  * **Cat Form** -  A creature within reach must make a reflex save
+  
+    *S* - Apply Bleeding half your level
+    
+    *F* - Apply Bleeding equal to your level
+    
+    *CF* - Apply bleeding equal to twice your level
+    
+  * **Moonkin Form** - Perform any spell and change it's type to either lunar or solar.
+  
+  * **Human Form** - Perform Treat Wounds, ignoring the Hour limit, at 30ft range 
+  
+### 6th LvL:
+\page
+# OLD CONTENT
+
+## Class Features
+
+### Lycara's Teaching
+Your nature bond gives you additional bonus based on your specialization:
+* **Guardian:** Gain the Warrior, "Rage" feat and "Maul":
+  * **Maul**: **1 action**, Make a melee attack roll dealing your normal weapon damage, double the STR mod for the damage. Consume 4 Rage
+  :
+* **Balance:** Gain the "Eclipse" feat.
+  * **Eclispe:** Every time you deal damage with an "Arcane" spell gain 1 stack of "Solar Eclipse". When you reach 3 stacks increase the damage and attack roll of your next "Primal" spell equal to your level. Dealing damage with a "Primal" spell does the same but gives you a stack of "Lunar Eclipse". You can only have stacks of 1 eclipse at time.
+:
+
+* **Restoration:** Gain the "Lifebloom" feat.
+  * **Lifebloom:** Every time you succed on a "Treat Wound" check using Nature instead of Medicine, you implant a "Lifebloom" seed, that heal the target by 1 every round, after 3 rounds the seed bloom healing the target equal to your level.
+:  
+
+* **Feral:** Gain the Rogue, "Combo Point" feat and "Rip"
+  * **Rip:** **3 action**, make an attack action dealing your normal weapon damage increase your number of die per combo point used -2 also the creature must make a Fortitude save increase the DC by 1 for every combo point:
+    * CF: 3 Persistant damage and become flat-footed for 3 rounds.
+    * F: 2 Persistant damage and become flat-footed for 3 rounds.
+    * S: 1 Persistant damage.
+    * CS: Become immune to Rip for 1 minute.
+
+**Use all your combo point**
+\page
+
+### Druid Specialization
+At 1st level choose your Specialization beetween Guardian, Balance, Restoration or Feral; Each granting extra bonus to your class:
+
+
+* ***Nature's Guardian*** ( *Guardian* ) : Become Expert in Fortitude, also become Trained in Reflex.
+
+**1 Action**, Shapeshift yourself into a Bear, while in this form Double your maximum and current HP, Increase your AC by 4 and increase every heal recived equal to your level.
+:
+
+* ***Astral Invocation*** ( *Balance* ): Become Trained in Reflex and Fortitude. 
+
+**1 Action**, Shapeshift yourself into a Pollo, while in this form increase every spell range by 20ft, the crit range by 1 and your AC by 1.
+:
+
+* ***Harmony*** ( *Restoration* ): Become Trained in Reflex, Fortitude and Medicine.
+
+**1 Action**, Shapeshift yourself into a Treant, while in this form gain the "Natural Medicine" skill feat, and consider every "Treat Wounds" check as 1 step higher.
+:
+
+* ***Razor Claws*** ( *Feral* ): Become Expert in Reflex, Fortitude and.
+
+**1 Action**, Shapeshift yourself into a Cat, while in this form consider every persistant damage as "Bleedings"; increase the damage and attack roll by 1 for each stack of bleedings. Every time you make a critical attacks apply 1 stack of bleeding.
+
+
+{{pageNumber,auto}}
+
+:::::::::::::::::::::::::::::
+## Class Feat:
+
+### 1st LvL:
+
+* **Frenzied Regeneration:** **1 Action**: Restore Hp equal to your CON mod X your level. **Consume 4 Rage**
+:
+* **Iron Fur:** **1 Reaction**: Increase your AC by 1 per 2 rage consumed. **Consume X Rage**, you can choose how much spend.
+: 
+
+ ### 2nd LvL:
+
+* **Trash:** **2 Action**: Deal half of your normal weapon damage to every creature in a 10ft around you. Generate Max 3 rage.
+:
+
+* **Mangle:** **2 Action**: Once per round; Make a melee attack roll dealing your normal weapon damage. Increase the attack and damage roll, and the rage gained by 1 for each condition effect (Max. 3) on the creature.
+:
+
+### 4th LvL:
+
+* **Primal Fury:** Shove, Trip, Disarm and grapple lose the "attack" trait and you can use them without weapon and while shapeshifted.
+:
+
+
+### 6th LvL:
+* **Nature's Mastery:** Choose another 1st level "Druid Specialization".
+:
+### 8th LvL:
+
+*	**Galictic Guardian:** Gain access to "Moonfire" cantrip usable in Bear form. Every time you make a critical attack action, your next "Moonfire" is always critical and generate 2 extra Rage.
+:
+
+*	**Flashing Claws:** Every time you use "Trash" make a flat dc 16 check. On a success Istantly cast another "Trash" without using action and penalty attack.
+\page
+
+{{pageNumber,auto}}
+### 10th LvL:
+
+*	**Incarnation:** **1 Action**, Enter in your primordial Incarnation for 1 minute, gain additional bonus based on your current shapeshift.
+  * **Guardian:** While in this form, reduce the rage cost of your abilities and increase the rage generated by 1. Also increase your AC by 2.
+  * **Balance:** Your Arcane and Primal spell, gives instantly you 3 stacks of theyr Eclipse.
+  * **Restoration:** Increase the range of your healing abilities, including "Natural Medicine" by 30ft, also increase by 1 the targets you can heal with single target healing abilities.
+  * **Feral:** Increase the Combo Point and the "Bleeding" stacks generated by 1, also increase the DC of your save by 2.
+
+ 
+
+### 12th LvL:
+
+* **Twin Moonfire:** Your "Moonfire" abilities also hit another creature within 10ft from the target.
+:
+
+* **Thorns of Iron:**	Deal 2 damage to every creature in a 10ft radius per stacks of Ironfur when casted.
+:
+
+
+### 14th LvL:
+
+* **Tombstone:** **1 action**, Consume up to 5 Bone shield stacks, recover 1 Runic power per Bone shield stack consumed.
+
+* **Bonegrinder:** Everytime you proc "Killing Machine", increase your crit range by 1 (max 2). When you make a critical with "Frost strike" remove the stacks, and increase your frost damage by 5 for 2 rounds.
+:
+
+* **Consumption:** **2 action**, Make an attack roll against every creature in 10ft cone, dealing double the "Heart strike" damage. Heal for half of the damage dealt.
+:
+
+
+### 16th LvL:
+
+* **Obliteration:** When "Pillar of Frost" is active, "Obliterate" always proc "Killing Machine".
+:
+
+* **Shattering Bone:** Whenever you lose a "Bone shield" stack, every creature in a 5ft range around you, take 2 damage
+:
+* **Everlasting Bone:** Your maximum bone shield stack is now 10, and you gain 2 bone shields istead of 1 for every 2 runic power spent.
+:::
+
+### 18th LvL:
+
+* **Sanguine Ground:**  Double the area effect of "Death and Decay". While standing in, increase your reach by 5ft and increase the "Runic Power" gainede from every source by 1.
+:
+
+* **Abomination Limb:** **3 Action**, you sprout an additional limb that will cast "Death Grip" to every enemy creature within reach, on a success they recive 1d10 damage. Repeat the effect at the start of your every turn for 3 turns.
+**Consume 1**. **Cost 2 Runic Power**.
+:
+* **Dancing Rune Weapon**: **2 action**, Summon an ethereal untargettable rune weapon that float around you for 3 rounds. The Rune weapon will replicate every attack action dealing half of your damage (he can generate runic power). While active you gain 2 AC.
+**Cost 5 Runic Power**.
+:
+* **Rime**: Every time an enemy critical fails within 60ft of you, you may use your reaction to cast 5th level howling blast against him without expending runic power.
+:
+
+### 20th LvL:
+
+* **Unholy Bond:** Choose another lvl 6 talents. Double the effects of your enchants.
+:
+
+* **Rune Mastery** Increase to 10 the "Rune Power" stacks you can hold. Consumig 5 or more stacks in a single turn gives you 2 extra action. Once per round.
+:
+* **Death Presence** : Chose a lvl 10 talent that you haven't already chosen.
+Your presence range is increased to 50ft, and they gain additional benefits and you may have 2 stance active at the same time.
+
+  * **Frost Presence** : ***Icy Talon*** - Every friendly creature second attack action in a turn gains +10 to attack roll and slow 1 on a critical hit
+  * **Blood Presence** : ***Gift of San'layn*** -  Gain a bone shield for runic power spent, also whenever any friendly creature crit inside blood presence it gains 20temp hp
+   * **Unholy Presence** : ***Unholy Aura*** - Creature inside your presence must make a fortitude save or have a -2 circumstance malus on thier constituion saves for each turn inside this presence on a success or lower. On a fail the creature is drain 1
+
+
+\page
+
+## Generators
+
+* **Obliterate: 2 Action** - Frost - deal your weapon damage - Grants 2 runic power  
+***Heightened:*** Add 1 weapon damage die
+
+* **Heart Strike: 1 Action** - Blood - deal your weapon damage  up to 2 targets. This attack always deal half damage. Grants 1 runic power per target hit
+
+   ***Heightened:*** Add 1 weapon damage die
+
+
+* **Festering Strike: 1 Action** deal your weapon damage, decreased by 2 steps - Unholy - Target is Festering 1, on a crit is Festering 2. Grants 1 runic power on hit
+
+   ***Heightened:*** Target gains 1 additional festering
+
+
+* **Scourge Strike: 2 Actions** 1d4 - Unholy - Increase the damage by 1 die for every festering the target has, and remove all festering on success. Grants 2 Runic power
+
+   ***Heightened:*** Add 1d4 damage
+   
+   
+### 8th Level
+* **Horn of Winter:**  **1 action**, or  **1 reaction**, Increase Reflex and Fortitude save for every friendly creature within 30ft by 3 untill for 3 turns. - Grants 1 runic poiwer - **Consume**
+
+   ***Heightened:*** Add 1 turn.
+### 10th Level
+   
+* **Runic Tap**: **Free Action**, **Consume** - Blood - Lose hp equal to half your level. Gain 1 runic power
+
+***Heightened 2:*** Lose hp equal to your level and gain 2 runic power<br>
+***Heightened 3:*** Lose hp equal to 3 times half your level gain 3 runic power
+
+* **Summon Worm**: **2 Action**, **Consume** - Blood - Chose Blood Worm, Frost Worm, Unholy Worm, that will follow you and are considered in your space and can only be killed by using 1 action to crush them, they will always attack a creature of your choice in reach dealing 1 damage and generating 1 runic power on hit.
+  * **Blood** - Also grants 1 bone shield
+  * **Frost** - Attacks twice
+  * **Unholy** - Apply Frightened 1
+
+***Heightened:*** Increase the maximum number of worms by 1
+
+
+## Spenders
+The spenders in the below list will all cost 1 runic power ( unless otherwise specified ), plus 1 additional runic power per heithenening level.
+A player that knows a spender of higher level can chose at any time wich level to cast the spender.
+The level is the level of which one can start learning such spenders with the 'Initiation Feat'
+
+### 1st Level
+
+* **Frost Strike: 2 Action** - Frost - deal your weapon damage + 1d12
+  ***Heightened:*** + 1d12
+
+:
+* **Holwling Blast: 1 Action** - Frost - The target and every creature adjacent to the target also have to make a fortitude save throw.
+
+  **Critical Success** the target become immune to the save throw for 1 minute.
+
+  **Success** 1d6
+  
+  **Fail** 1d6 + the target suffer 2 frost persistant damage for 2 rounds.
+  
+  **Critical Fail** 1d6 + the target suffer 1 frost persistant damage for 2 rounds.
+  
+  **Heightened:*** + 1d6 damage ( on Fail and CF + 1 persistant damage )
+  
+:
+
+* **Blood Boil: 1 Action** - Blood - 2d4 15ft around you	- Damages all creature, they are Always off guard to this attack.
+  
+   ***Heightened:*** + 2d4
+:
+   
+* **Death Strike: 2 Action** - Blood - Deal your weapon damage	- heal for half the damage dealt
+  
+   ***Heightened:*** +weapon damage die
+:
+* **Outbreak: 2 Action** - Unholy - 30ft- All creature within 10ft make a Fortutude save
+
+  **Critical Success** Target loses 2 festering
+  
+  **Success** Target is festering 1
+  
+  **Fail** Target is festering 2
+  
+  **Critical Fail** Target is festering 4
+  
+  ***Heightened*** increase festering by 1 **CF** increase festering by 2 
+  
+### 2st Level
+* **Death Rune** **Free action**, **Consume**, Frost - Unholy - Blood - Use the expended runic power to create a Death Rune. A death rune is considered runic power that can be expended whenever necessary, mainly used to avoid going over the limit.
+Max 10 death rune, last for 1 hour.
+
+  ***Heightened*** +1 death rune 
+:
+* **Contagion** **1 action**, **Consume**,  Unholy - Chose a condition from 1 target with 15ft and spread it to another creature with 15ft. The affected creature must make a fortitude save or gain the same condition
+
+  ***Heightened*** +1 condition spreaded
+ 
+
+
+
+\page
+### 4th level
+* **Vampiric blood** **1 action**, **Consume**,  Blood - The next time you deal damage this turn you also gain temp hp equal to half the damage dealt ( for area of effects only consider one istance of damage ). Consume will also increase the runic power cost of this spender.
+  ***Heightened*** +1 instance of damage
+ 
+
+### 8th Level
+
+* **Remorsless Winter:** **1 action**, - Frost - Create a frost aura of 10 ft around you. Every creature that begin his turn inside the area effect must make a reflex save. Increase the damage die by 1 step ( max d12 ) at the start of you every turn while the spell is active.
+  * **CF**: Creature take 2d4 frost damage apply weak 2 to frost for 1 minute.
+  * **F**: Creature take 2d4 frost damage.
+  * **S**: Creature take 1d4 frost damage.
+  
+    ***Heightened*** +1 die **F, CF** +2die, increase the runic power cost per turn by 1
+  
+**Cost 2 Runic Power at the start of every turn and the first time it is casted**.
+
+* **Marrowrend:** **2 action**, - Blood -  deal your normal weapon damage + 1d12, on a hit gain 2 stacks of "Bone Shield". **Cost 3 Runic Power**.
+
+***Heightened***: +1d12 and 1 stack of bone shield
+
+### 10th Level
+
+* **Breath of Sindragosa**: **1 Action**, - Frost - Enter in Breath of Sindragosa stance untill the end of the next turn. Every time you spend runic power while in Breath of Sindragosa stance, you gain 1 stack of **sindy**. When leaving this stance or with 1 action you can perform the "Breath of Sindragosa action" to every creature in a 15 cone in front of you, of which must make a reflex save.
+While in Breath of Sindragosa Stance you lose 1 runic power wich doesn't grant a sindy stack
+  * **F**: Creature take 1d6 frost damage per 2 stack of sindy.
+  * **S**: Creature take 1d6 frost damage per stack of sindy.
+  * **CS**: Creature take 2d6 frost damage per stack of sindy apply weak 1 to frost for 1 minute for stack of sindy .
+    
+***Heightened***: increase the duration by 1 turn.
+
+### 15th Level
+
+* **Rise Dead**: **3 Action**, **1 Focus point**, **5 Runic Power** - Unholy - Chose a willing creature within reach and command him to come back to life. A creature that has been dead within the last minute come back to life with half it's maximum hitpoints.
+After being resurrected trough raise dead, a creature it's scarred forever and can't be resurrected trough rise dead for the next 6d6 weeks
+
+    
+***Heightened***: reduce the resurrection timer by 2d6 weeks
+
+* **Army of the dead**: **6 Action-Activity**, **1 Focus point** - Unholy - Summon 2 Blood, 2 Frost, 2 Unholy Worm. They last for 1 minute and require 2 actions to be killed
+
+    
+***Heightened***: These summoned worms gain +3 to attack roll.
+
+### 20th Level
+
+
+* **Reaper's Mark**: **1 Action**, **1 Focus point** - Frost - Blood - Mark a creature with reaper's mark up to 1 minute. While a creature has reaper's mark all damage are redirected to the mark and the creature will take no damage, thus ignoring any resistances and vulnerability the target might have. With an action or after the mark expires the mark expodes dealing damage to the target and every creature in a 15 ft area. Every time the target is damaged you lose 1 runic power, the mark explodes early if you have no runic power left. If the mark is holding at least 50% of the target maximum hitpoint the mark explodes early instantly killing the target.
+:
+* **Riders Champion**: **Free Action**, **Consume** - Frost - Unholy - Untill the end of next turn gain Curse of the horsmen wich allows you to summon powerfull companions. This companions last for 3 rounds and summoning the same horsman twice will reset it's duration back to 3 rounds. Every time an action will consume runic power roll a d6
+  * **1-2** Nothing happens
+  * **4** Summon Mograine which prevents negative condition from being consumed
+  * **4** Summon Whitemane which will cast your Obliterate on a frost action, Heart Strike on a blood action, Festering Strike on a unholy action ( 1 generator per round )
+  * **5** Summon Trollbane wich will cast Death Grip, Chain of Ice, Strangulate in this order.
+  * **6** Summon Nazgrim which increase your and nearby friendly creature attack and damage roll by 5
+    
+
+

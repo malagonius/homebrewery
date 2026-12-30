@@ -210,9 +210,14 @@ At level 7 whenever you suffered damage gain 1d4 damage to your next attack roll
 :
 
 ### Titan Grip
-At 10th level, you can wield a weapon with the Two-Handed property in one hand. While you hold such a weapon in each hand, both count as having the Light property for you. When you take the Attack action, the Nick property lets you make the extra Light attack with each weapon once per turn, instead of only once. You don't add your ability modifier to the damage of these extra attacks.
+At 10th level, you can wield a weapon with the Two-Handed property in one hand. While you hold such a weapon in each hand, both count as having the Light property for you. You don't add your ability modifier to the damage of extra attacks you make with Nick while wielding two weapons this way.
 
 At the start of each of your turns, choose one of the weapons as your main-hand weapon. While you wield two weapons with Titan Grip, Great Weapon Master's Heavy Weapon Mastery extra damage applies only to hits with your main-hand weapon that are part of the Attack action and aren't extra attacks from Nick.
+
+### Rampage
+At 10th level, when you make an attack as part of the Attack action on your turn and would qualify for Nick's extra attack but have already used it this turn, you can spend 1 **Rage** to make that extra attack with the other weapon as part of the same action.
+
+You can spend 1 **Rage** this way for each qualifying attack, but an extra attack from Nick, including one granted by Rampage, can't trigger Rampage.
 
 ### BloodThirst
 Starting at 13th level, once per turn when you hit a creature with a weapon attack, you can spend 2 Rage to deal an extra 2d6 damage of the weapon's type. You regain Hit Points equal to the extra damage dealt. You can combine Bloodthirst with Heroic Strike on the same attack. Also gain 10ft movement speed untill the end of your next turn
