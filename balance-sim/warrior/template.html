@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horde Warrior vs Champion Fighter — damage profile</title>
+<style>
+  :root { --bg:#16130f; --panel:#221d17; --line:#3a3128; --text:#eee3d0; --dim:#a8987f; --good:#7fc77f; --warn:#e2b04a; --bad:#e0645a; --acc:#c8452f; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui, sans-serif; background:var(--bg); color:var(--text); }
+  main { max-width:1100px; margin:auto; padding:16px; }
+  h1 { font-size:1.45rem; margin:.2rem 0; color:var(--acc); }
+  h2 { font-size:1.1rem; margin:1.6rem 0 .5rem; }
+  p, li { color:var(--dim); }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; background:var(--panel); padding:12px; border-radius:8px; position:sticky; top:0; z-index:2; border:1px solid var(--line); }
+  label { display:flex; flex-direction:column; font-size:.8rem; color:var(--dim); gap:3px; }
+  select { background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:5px; padding:5px 7px; font-size:.95rem; }
+  .scroll { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; background:var(--panel); border-radius:8px; overflow:hidden; }
+  th, td { padding:6px 8px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap; }
+  th { color:var(--dim); font-weight:600; font-size:.8rem; }
+  td:first-child, th:first-child { text-align:left; }
+  tr.sel td { background:#33291f; }
+  tbody tr { cursor:pointer; }
+  .good { color:var(--good); } .warn { color:var(--warn); } .bad { color:var(--bad); }
+  .muted { color:var(--dim); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Horde Warrior vs Champion Fighter</h1>
+  <p>Average damage per round over a four-round fight against one target. The Fighter is the baseline; the target is anything up to <b>+50%</b>.
+     <span class="good">green</span> = within the band, <span class="warn">amber</span> = below the Fighter, <span class="bad">red</span> = over +50%. Click a row to select the level.</p>
+
+  <div class="controls">
+    <label>Resources <select id="mode"><option value="repeatable">Repeatable (no rest resources)</option><option value="fresh">Fresh (rest resources spent)</option></select></label>
+    <label>Bloodrage <select id="bloodrage"><option value="off">Off (no Bloodrage)</option><option value="on">On (bonus action whenever Rage ≤ 8)</option></select></label>
+    <label>External Advantage <select id="adv"><option value="0">0% of turns</option><option value="30" selected>30% of turns</option><option value="80">80% of turns</option></select></label>
+    <label>Fighter benchmark <select id="baseline">
+      <option value="matched">Style-matched</option>
+      <option value="fighter_heavy">Greatsword Fighter for both</option>
+      <option value="fighter_light">Dual-wield Fighter for both</option></select></label>
+    <label>Level <select id="level"></select></label>
+  </div>
+
+  <h2>Damage per round by level</h2>
+  <div class="scroll"><table id="main"></table></div>
+  <p>“No man.” = the same Warrior without Rage maneuvers (Heroic Strike, Execute, Focused Strike, Revenge). Style-matched: Arms vs the greatsword Fighter; Fury vs the dual-wield Fighter through level 9 and the greatsword Fighter from level 10 (Titan Grip).</p>
+
+  <h2 id="roundsTitle">Per-round damage</h2>
+  <div class="scroll"><table id="rounds"></table></div>
+
+  <h2 id="featTitle">Where the damage comes from</h2>
+  <p id="featNote"></p>
+  <div class="grid">
+    <div class="scroll"><table id="featArms"></table></div>
+    <div class="scroll"><table id="featFury"></table></div>
+  </div>
+
+  <h2>Assumptions</h2>
+  <ul>
+    <li>Strength modifier +3/+4/+5 at levels 1/4/8 (ASIs at 4 and 8; later ASIs/feats add no damage unless listed). Target AC 13/14/15/16/17/18 by tier.</li>
+    <li>Rolls are real d20s (Advantage = best of two). Damage dice use their average on a hit and double on a crit.</li>
+    <li>Fighter (Champion): Greatsword (Graze, Great Weapon Fighting, Great Weapon Master from 6) or Shortsword (Vex) + Scimitar (Nick), Two-Weapon Fighting, Dual Wielder from 6. Improved/Superior Critical, Heroic Inspiration from 10, Studied Attacks from 13, Action Surge in fresh mode.</li>
+    <li>Warrior: Rage starts at 0, gains 1/2/3 per turn at 1/6/14, capped at 10. Arms: Mortal Strike (2 Rage), Overpower, Rage on crits, Colossus Smash (fresh). Fury: light weapons with Nick and a bonus swing through 9; Titan Grip (two greatswords, one Nick swing each, no off-hand swing) from 10; Great Weapon Master from 12; Enrage from 7; Bloodthirst from 13 (used only when worth more than 2.5 damage per Rage); Unbridled Wrath from 15; Death Wish (fresh) from 17.</li>
+    <li>Maneuvers: Heroic Strike (1 Rage, +1d6, once per turn), Execute (2 Rage, +2d8, target Bloodied in rounds 3–4), Focused Strike (2 Rage, turns a miss within PB into a hit), Revenge (2 Rage, Reaction attack when the target misses you). Priority: Focused Strike on a near miss (only when the hit is worth at least 5 more damage than the miss) → Mortal Strike → Execute → Heroic Strike. Bloodthirst is used only when it beats spending that Rage on maneuvers (2.5 damage per Rage).</li>
+    <li>The target attacks the Warrior once per round and hits 50% of the time (Enrage) or misses (Revenge). Reaction damage counts toward DPR.</li>
+    <li>Bloodrage “On”: bonus action for +2 Rage whenever Rage ≤ 8, paid in HP; this replaces the off-hand swing and Battle Shout.</li>
+    <li>Feature contribution = damage lost when only that feature is removed (30% external Advantage). Contributions overlap, so they do not sum to the total.</li>
+  </ul>
+  <p class="muted" id="meta"></p>
+</main>
+<script>
+const DATA = /*DATA*/null;
+const FEATURE_NAMES = {
+  mortal_strike:"Mortal Strike", gwm:"Great Weapon Master", heroic:"Heroic Strike", execute:"Execute",
+  focused:"Focused Strike", revenge:"Revenge", bloodrage:"Bloodrage", crit_rage:"Rage on crits",
+  colossus:"Colossus Smash", shout:"Battle Shout", avatar:"Avatar", second_nick:"Titan Grip 2nd Nick swing",
+  bloodthirst:"Bloodthirst", enrage:"Enrage", unbridled:"Unbridled Wrath", death_wish:"Death Wish",
+};
+const $ = id => document.getElementById(id);
+for (let l = 1; l <= 20; l++) $("level").add(new Option(l, l));
+$("level").value = 12;
+
+function bench(name, level, baseline) {
+  if (baseline !== "matched") return baseline;
+  return name === "fury" && level < 10 ? "fighter_light" : "fighter_heavy";
+}
+const fmt = v => v.toFixed(1);
+function ratioCell(r) {
+  const cls = r > DATA.target ? "bad" : r < 1 ? "warn" : "good";
+  return `<td class="${cls}">${r >= 1 ? "+" : ""}${((r - 1) * 100).toFixed(1)}%</td>`;
+}
+function signed(v) { return `${v >= 0 ? "+" : ""}${v.toFixed(1)}`; }
+
+function render() {
+  const mode = $("mode").value, br = $("bloodrage").value, adv = $("adv").value, baseline = $("baseline").value;
+  const sel = +$("level").value;
+  const rows = DATA.scenarios[mode][br][adv];
+  const acs = [13,13,13,14,15,15,15,16,16,17,17,17,18,18,18,18,18,18,18,18];
+
+  let html = `<thead><tr><th>Lvl</th><th>AC</th><th>Fighter GS</th><th>Fighter DW</th><th>Arms</th><th>No man.</th><th>vs Fighter</th><th>Fury</th><th>No man.</th><th>vs Fighter</th></tr></thead><tbody>`;
+  rows.forEach((r, i) => {
+    const level = i + 1;
+    const a = r.arms.mean / r[bench("arms", level, baseline)].mean;
+    const f = r.fury.mean / r[bench("fury", level, baseline)].mean;
+    html += `<tr data-level="${level}" class="${level === sel ? "sel" : ""}"><td>${level}</td><td>${acs[i]}</td>
+      <td>${fmt(r.fighter_heavy.mean)}</td><td>${fmt(r.fighter_light.mean)}</td>
+      <td>${fmt(r.arms.mean)}</td><td class="muted">${fmt(r.arms_plain.mean)}</td>${ratioCell(a)}
+      <td>${fmt(r.fury.mean)}</td><td class="muted">${fmt(r.fury_plain.mean)}</td>${ratioCell(f)}</tr>`;
+  });
+  $("main").innerHTML = html + "</tbody>";
+  $("main").querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => { $("level").value = tr.dataset.level; render(); });
+
+  const r = rows[sel - 1];
+  const builds = [["Fighter GS","fighter_heavy"],["Fighter DW","fighter_light"],["Arms","arms"],["Arms (no man.)","arms_plain"],["Fury","fury"],["Fury (no man.)","fury_plain"]];
+  $("roundsTitle").textContent = `Per-round damage at level ${sel}`;
+  html = `<thead><tr><th>Build</th>${[1,2,3,4].map(n => `<th>Round ${n}</th>`).join("")}<th>Average</th><th>± 95%</th></tr></thead><tbody>`;
+  for (const [label, key] of builds) {
+    const b = r[key];
+    html += `<tr><td>${label}</td>${b.byRound.map(v => `<td>${fmt(v)}</td>`).join("")}<td><b>${fmt(b.mean)}</b></td><td class="muted">${(1.96 * b.se).toFixed(2)}</td></tr>`;
+  }
+  $("rounds").innerHTML = html + "</tbody>";
+
+  const ab = DATA.ablation[mode][br];
+  $("featTitle").textContent = `Where the damage comes from at level ${sel}`;
+  $("featNote").textContent = `Damage per round lost by removing one feature (${DATA.ablationAdv}% external Advantage, ${mode}, Bloodrage ${br}). “Δ vs ${sel - 1}” is how much that feature's contribution changed since the previous level. Level total change shown in the header.`;
+  for (const [name, id] of [["arms","featArms"],["fury","featFury"]]) {
+    const cur = ab[sel - 1][name], prev = sel > 1 ? ab[sel - 2][name] : null;
+    const prevRows = DATA.scenarios[mode][br][String(DATA.ablationAdv)];
+    const total = prevRows[sel - 1][name].mean, delta = sel > 1 ? total - prevRows[sel - 2][name].mean : 0;
+    html = `<thead><tr><th>${name === "arms" ? "Arms" : "Fury"} feature (total ${fmt(total)}${sel > 1 ? `, ${signed(delta)} vs ${sel - 1}` : ""})</th><th>Adds</th><th>Δ vs ${sel > 1 ? sel - 1 : "—"}</th></tr></thead><tbody>`;
+    const keys = Object.keys(cur).sort((x, y) => cur[y] - cur[x]);
+    for (const k of keys) {
+      const d = prev ? cur[k] - prev[k] : 0;
+      const shown = Math.abs(cur[k]) >= 0.05 || Math.abs(d) >= 0.05;
+      if (!shown) continue;
+      html += `<tr><td>${FEATURE_NAMES[k] || k}</td><td>${signed(cur[k])}</td><td class="${Math.abs(d) >= 1 ? "warn" : "muted"}">${prev ? signed(d) : "—"}</td></tr>`;
+    }
+    $(id).innerHTML = html + "</tbody>";
+  }
+  $("meta").textContent = `${DATA.fights.toLocaleString()} simulated fights per build, level and setting; target hits the Warrior ${DATA.enemyHit * 100}% of rounds.`;
+}
+for (const id of ["mode","bloodrage","adv","baseline","level"]) $(id).onchange = render;
+render();
+</script>
+</body>
+</html>

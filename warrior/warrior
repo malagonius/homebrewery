@@ -1,0 +1,286 @@
+# Warrior
+
+
+<style>
+  .page#p1{ text-align:center; counter-increment: none; }
+  .page#p1:after{ display:none; }
+  .page:nth-child(2n) .pageNumber { left: inherit !important; right: 2px !important; }
+  .page:nth-child(2n+1) .pageNumber { right: inherit !important; left: 2px !important; }
+  .page:nth-child(2n)::after { transform: scaleX(1); }
+  .page:nth-child(2n+1)::after { transform: scaleX(-1); }
+  .page:nth-child(2n) .footnote { left: inherit; text-align: right; }
+  .page:nth-child(2n+1) .footnote { left: 80px; text-align: left; }
+</style>
+
+{{margin-top:125px}}
+
+
+![cat warrior](https://c4.wallpaperflare.com/wallpaper/900/154/528/digital-art-garrosh-hellscream-hearthstone-horde-wallpaper-preview.jpg) {position:relative,left:0px,width:675px,mix-blend-mode:multiply}
+
+
+
+
+\page
+{{classTable,decoration,frame
+##### The Horde Warrior
+| Level | Proficiency Bonus | Features |Maneuvers Known| 
+|:---:|:---:|:---|:---:|
+| 1st | +2 | Rage; Rage Maneuvers | 2
+| 2nd | +2 | Bloodrage; Weapon Mastery | 2
+| 3rd | +2 | Specialization | 3
+| 4th | +2 | Ability Score Improvement | 3
+| 5th | +3 | Extra Attack | 4
+| 6th | +3 | Ability Score Improvement | 4 
+| 7th | +3 | Specialization Feature | 5
+| 8th | +3 | Ability Score Improvement | 5
+| 9th | +4 | Warrior's Shout | 6
+| 10th | +4 | Specialization Feature | 6
+| 11th | +4 | Two Extra Attack | 7
+| 12th | +4 | Ability Score Improvement | 7
+| 13th | +5 | Mastery Improvement | 8
+| 14th | +5 | Ability Score Improvement | 8
+| 15th | +5 | Specialization Feature | 8
+| 16th | +5 | Ability Score Improvement | 9
+| 17th | +6 | Specialization Feature | 9
+| 18th | +6 | Born to fight | 9
+| 19th | +6 | Epic Boon | 10
+| 20th | +6 | Avatar | 10
+}}
+
+
+
+#### Hit Points
+
+* *Hit Dice:* 1d10 per Horde Warrior level::
+* *Hit Points at 1st Level:* 10 + your Constitution modifier
+* *Hit Points at Higher Levels:* 1d10 + your Constitution modifier per Horde Warrior level after 1st</br>
+
+
+
+#### Proficiencies
+
+* **Armor**: Light armor, Medium Armor, Heavy Armor, shields 
+* **Weapons**: Simple and Martial weapons
+* **Tools**: None
+* **Saving** Throws: Strength, Constitution
+* **Skills**: Choose 2: Acrobatics, Animal Handling, Athletics, History, Insight, Intimidation, Persuasion, Perception, or Survival
+
+#### Equipment
+
+You start with the following Equipment, in addition to the Equipment granted by your background:
+Choose A, B, or C: 
+- (A) Chain Mail, Greatsword, Flail, 8 Javelins, Dungeoneer’s Pack, and 4 GP;
+- (B) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Dungeoneer’s Pack, and 11 GP;
+- (C) 155 GP
+
+:
+## Class Features
+
+### Rage
+At your first lvl you learn how to use your **Rage** in combat. You start with 0 **Rage** points and gain one rage point at the beginning of each of your turns in combat, which you can spend on special maneuvers detailed under "**Rage Maneuvers**" at the end of the warrior class description. You gain an additional **Rage** point at the beginning of each of your turns at 6th and 14th level.
+
+You can have a maximum of 10 **Rage** points. Out of combat, any unused rage points disappear after one minute.
+
+:
+
+### Rage Maneuvers
+Also at 1st lvl you know a small number of special techniques called **rage maneuvers** which you can use in battle. All rage maneuvers cost two rage points to use and are declared when you hit a target with a weapon attack, unless otherwise stated in the maneuver's description. You can only use one maneuver with a single attack, with the exception of Heroic Strike.
+
+You begin by knowing two maneuvers of your choice. You also know the **Heroic Strike** maneuver, which does not count against your number of maneuvers known. You learn additional maneuvers at the levels shown in the Maneuvers Known column of the Warrior class table. Each time you gain a warrior level, you can also replace one maneuver you know with a different one.
+
+Saving Throws
+Some of your rage maneuvers require your target to make a saving throw to resist the maneuver's effects. The saving throw DC is calculated as follows:
+
+Rage maneuver save DC = 8 + your proficiency bonus + STR mod.
+
+:
+
+### Bloodrage
+At your 2nd lvl, you can convert your own health pool in **Rage**. As a bonus action you can expend 1 Hit Dice or lose hp equal to your level to gain 2 **Rage** Point.
+At level 5 you can also forego one of your attacks to use bloderage feature.
+ 
+:
+
+### Weapon Mastery
+Also at your 2nd lvl, your training with weapons allows you to use the mastery properties of another Simple or Martial weapons of your choice. Whenever you finish a Long Rest, you can practice weapon drills and change one of your weapon choices.
+
+
+\page
+
+### Specialization
+At your 3rd lvl, you can choose a **Warrior Specialization** to forge your carrier. You can choose one beetween: **Arms**, **Fury** and **Protection**; every described below.
+
+:
+
+### Ability Score Improvement
+At your 4th lvl, you gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Warrior levels 6, 8, 12, 14, and 16.
+
+:
+
+### Extra Attack
+At your 5th lvl, you can attack twice instead of once whenever you take the Attack action on your turn.
+
+:
+
+### Warrior's Shout
+At your 9th lvl, you learn how to shouts to the top of your lungs to inspire or demotivate those around you. As a bonus action you can use one of those three shouts:
+* **Battle Shout**: Every friendly creature in a 30ft radious around you, gain your proficency bonus on theyr next attack roll.
+* **Demoralizing Shout**: Every enemy creature in a 30ft radious araound you, lose your proficency bonus on theyr next attack roll.
+* **Intimidating Shout**: Every enemy creature in a 30ft radious around you, must make a WIS save throw, or will be affected by the freightned condition.
+* **Rallying Shout**: Every friendly creature in a 30ft radious around you, gain your proficency bonus as Temp HP.
+
+You can shout a maximum time equal to your CON mod. You regain every use after a long rest.
+
+:
+
+### Two Extra Attack
+At your 11th lvl, you can attack three times instead of once whenever you take the Attack action on your turn.
+
+:
+
+### Epic Boon
+At your 19th lvl, you gain an Epic Boon feat or another feat of your choice for which you qualify.
+
+:
+
+### Avatar
+At your 20th lvl, you can take over of the **Avatar** of war. While in this for form you increase in size by 1 step, increase your Str and Con by 2, you have advantage on every attack roll, and you gain the three extra attack feat also, increase your AC by 2. This form last for 1 minute and you can use it again after you finish a long rest.
+
+\page
+
+## Arms Specialization
+
+### Great Weapon Fighting
+When you choose this specialization at your 3rd lvl, you gain the **Great Weapon Fighting** Style: 
+
+When you roll damage for an attack you make with a Melee weapon that you are holding with two hands, you can treat any 1 or 2 on a damage die as a 3. The weapon must have the Two-Handed or Versatile property to gain this benefit.
+
+:
+
+### Mortal Strike
+Also at your 3rd lvl you gain the "**Mortal Strike**" maneuver. Once per turn as an attack action you can spend 2 **Rage point** to increase your weapon damage by 1d6 also the creature hit can regain Hit Point untill the end of his next turn. Whenever you crit with this attack increase the damage done by another 1d6, apply this effect with the normale crit bonus.
+
+Mortal Strike damage is increased to 2d6 at level 11
+:
+
+### Overpower
+Starting at your 7th lvl, gain the *Graze* weapon mastery if not already learned, otherwise pick another one for free. You may also use the Graze mastery with any weapon regardless of it's type. Whenever you Graze, your next Mortal Strike gain its 1d6 damage bonus regardless of wheter it crits.
+
+:
+
+### Anger Management
+When you reach your 10th lvl, you can manage your rage better. Once per turn every time you make a critical Strike attack action, gain 1 **Rage**; Also increase your critical Strike range by 1.
+
+:
+
+### Colossus Smash
+Starting at your 13th lvl, you can smash your foes. As an attack action once per long rest, you Smash with devastating strength, double your normal weapon damage and leave your target weaknend untill the end of his next turn, while weaknend every attack roll made against him have advantage and take extra damage equal to your proficency bonus.
+
+:
+
+### Collateral Damage
+At your 15th lvl, you understood how to inflict more fatal strikes, increase your critical range by another 1 and now gain 2 rage on a critical.
+
+:
+
+### Bladestorm
+At your 17th lvl, you learn your ultimate maneuver,Consume ALL your rage point, and use all your attack action to attack every enemy creatur in a 10ft radious araound you. Every
+
+
+{{note
+##### Graze
+If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the attack roll. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier
+}}
+
+
+
+\page
+
+## Fury Specialization
+
+### Single minded fury
+At your 3rd level gain the following benefits:
+- Gain the **Nick** weapon specialization if not already learned, otherwise gain another one for free.
+- **Enhanced Dual Wielding**. When you take the Attack action on your turn and attack with a weapon that has the Light property, you can make one extra attack as a Bonus Action later on the same turn with a different weapon, which must be a Melee weapon that lacks the Two-Handed property. You don't add your ability modifier to the extra attack's damage unless that modifier is negative.
+- **Quick Draw.** You can draw or stow two weapons that lack the Two-Handed property when you would normally be able to draw or stow only one.
+
+### Enrage
+At level 7 whenever you suffered damage gain 1d4 damage to your next attack roll.
+
+:
+
+### Titan Grip
+At 10th level, you can wield a weapon with the Two-Handed property in one hand. While you hold such a weapon in each hand, both count as having the Light property for you. When you take the Attack action, the Nick property lets you make the extra Light attack with each weapon once per turn, instead of only once. You don't add your ability modifier to the damage of these extra attacks.
+
+At the start of each of your turns, choose one of the weapons as your main-hand weapon. While you wield two weapons with Titan Grip, Great Weapon Master's Heavy Weapon Mastery extra damage applies only to hits with your main-hand weapon that are part of the Attack action and aren't extra attacks from Nick.
+
+### BloodThirst
+Starting at 13th level, once per turn when you hit a creature with a weapon attack, you can spend 2 Rage to deal an extra 2d6 damage of the weapon's type. You regain Hit Points equal to the extra damage dealt. You can combine Bloodthirst with Heroic Strike on the same attack. Also gain 10ft movement speed untill the end of your next turn
+
+:
+
+### Unbridled Wrath
+Starting at level 15th, whenever you perform the attack action and hit the target, gain 1 rage (max 1 per attack action)
+
+:
+
+### Death Wish
+At your 17th lvl, you become a killing machine. Once per long rest you can enter a Death Trance. You become immune to stun, charm, frightened condition. Decrease your attack roll by 2, but your critical range by 5.
+
+{{note
+##### Nick
+When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.
+}}
+
+
+\page
+## Rage Maneuvers *(Draft)*
+
+The maneuvers are presented in alphabetical order. Unless a maneuver says otherwise, it costs 2 **Rage**, you declare it when you hit a creature with a weapon attack, and you can use only one maneuver per attack (**Heroic Strike** is the exception). If a maneuver forces a saving throw, it uses your Rage maneuver save DC.
+
+:
+
+### Heroic Strike
+*Known by every Warrior. Costs 1 Rage.*
+
+When you hit a creature with a weapon attack, you can spend 2 **Rage** to deal an extra 1d4 damage of the weapon's type. You can use Heroic Strike only once per turn, and you can combine it with another maneuver on the same attack.
+
+:
+
+### Maneuvers
+
+- ***Berserker Rage.*** As a Bonus Action, you can spend 2 **Rage** to end the Charmed or Frightened condition on yourself. Until the start of your next turn, you have Advantage on saving throws to avoid those conditions.
+
+- ***Call to Arms.*** When you take the Attack action on your turn, you can replace one of your attacks to spend 2 **Rage** and shout an order to an ally within 30 feet of you who can see or hear you. That ally can take a Reaction to make one weapon attack.
+
+- ***Charge.*** If you moved at least 20 feet in a straight line toward a creature immediately before hitting it with a melee weapon attack this turn, it must succeed on a Strength saving throw or have the Prone condition, if it is Large or smaller.
+
+- ***Concussion Blow.*** *Prerequisite: Level 7 Warrior.* The target must succeed on a Constitution saving throw or have the Stunned condition until the start of your next turn. You can use this maneuver only once per turn.
+
+- ***Disarm.*** The target must succeed on a Strength saving throw or drop one object of your choice that it's holding. The object lands in its space.
+
+- ***Execute.*** If the target is Bloodied (it has half its Hit Points or fewer), the attack deals an extra 2d8 damage of the weapon's type. You can use this maneuver only once per turn.
+
+- ***Focused Strike.*** When you miss with a weapon attack roll, you can spend 2 **Rage** to add your Proficiency Bonus to the roll, possibly turning the miss into a hit.
+
+- ***Hamstring.*** The target's Speed is halved until the end of your next turn.
+
+- ***Intervene.*** When a creature you can see makes an attack roll against an ally within 30 feet of you, you can take a Reaction and spend 2 **Rage** to move up to half your Speed to a space within 5 feet of that ally without provoking Opportunity Attacks. The attack roll has Disadvantage.
+
+- ***Pummel.*** *Prerequisite: Level 5 Warrior.* The target must succeed on a Constitution saving throw or be unable to cast spells with a Verbal component until the start of your next turn. If the target is concentrating, it has Disadvantage on the saving throw to maintain Concentration caused by this attack.
+
+- ***Revenge.*** When a creature you can see misses you with a melee attack roll, you can take a Reaction and spend 2 **Rage** to make one melee weapon attack against that creature.
+
+- ***Shield Block.*** While you are holding a Shield, when an attack roll hits you, you can take a Reaction and spend 2 **Rage** to reduce the damage by an amount equal to your Strength modifier plus your Proficiency Bonus.
+
+- ***Shockwave.*** Each creature of your choice within 5 feet of you, other than the target, must succeed on a Constitution saving throw or take Thunder damage equal to your Strength modifier and have its Speed halved until the start of your next turn.
+
+- ***Spell Reflection.*** *Prerequisite: Level 9 Warrior.* When you make a saving throw against a spell, you can take a Reaction and spend 2 **Rage** to gain Advantage on that save. If you succeed and the spell targets only you, it has no effect on you.
+
+- ***Sunder Armor.*** The next attack roll against the target by a creature other than you, before the start of your next turn, has Advantage.
+
+- ***Sweeping Strikes.*** Choose another creature within 5 feet of the target and within your reach. If the original attack roll would hit the second creature, it takes damage equal to your Strength modifier, of the weapon's type.
+
+- ***Taunt.*** The target must succeed on a Wisdom saving throw or have Disadvantage on attack rolls against creatures other than you until the end of your next turn.
+
+- ***Victory Rush.*** When you reduce a creature to 0 Hit Points with a melee weapon attack, you can spend 2 **Rage** to regain Hit Points equal to one roll of your Hit Die plus your Constitution modifier. You can use this maneuver only once per turn.

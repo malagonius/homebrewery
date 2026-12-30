@@ -1,0 +1,50 @@
+## Rage Maneuvers *(Draft)*
+
+The maneuvers are presented in alphabetical order. Unless a maneuver says otherwise, it costs 2 **Rage**, you declare it when you hit a creature with a weapon attack, and you can use only one maneuver per attack (**Heroic Strike** is the exception). If a maneuver forces a saving throw, it uses your Rage maneuver save DC.
+
+:
+
+### Heroic Strike
+*Known by every Warrior. Costs 1 Rage.*
+
+When you hit a creature with a weapon attack, you can spend 1 **Rage** to deal an extra 1d6 damage of the weapon's type. You can use Heroic Strike only once per turn, and you can combine it with another maneuver on the same attack.
+
+:
+
+### Maneuvers
+
+***Berserker Rage.*** As a Bonus Action, you can spend 2 **Rage** to end the Charmed or Frightened condition on yourself. Until the start of your next turn, you have Advantage on saving throws to avoid those conditions.
+
+***Call to Arms.*** When you take the Attack action on your turn, you can replace one of your attacks to spend 2 **Rage** and shout an order to an ally within 30 feet of you who can see or hear you. That ally can take a Reaction to make one weapon attack.
+
+***Charge.*** If you moved at least 20 feet in a straight line toward a creature immediately before hitting it with a melee weapon attack this turn, it must succeed on a Strength saving throw or have the Prone condition, if it is Large or smaller.
+
+***Concussion Blow.*** *Prerequisite: Level 7 Warrior.* The target must succeed on a Constitution saving throw or have the Stunned condition until the start of your next turn. You can use this maneuver only once per turn.
+
+***Disarm.*** The target must succeed on a Strength saving throw or drop one object of your choice that it's holding. The object lands in its space.
+
+***Execute.*** If the target is Bloodied (it has half its Hit Points or fewer), the attack deals an extra 2d8 damage of the weapon's type. You can use this maneuver only once per turn.
+
+***Focused Strike.*** When you miss with a weapon attack roll, you can spend 2 **Rage** to add your Proficiency Bonus to the roll, possibly turning the miss into a hit.
+
+***Hamstring.*** The target's Speed is halved until the end of your next turn.
+
+***Intervene.*** When a creature you can see makes an attack roll against an ally within 30 feet of you, you can take a Reaction and spend 2 **Rage** to move up to half your Speed to a space within 5 feet of that ally without provoking Opportunity Attacks. The attack roll has Disadvantage.
+
+***Pummel.*** *Prerequisite: Level 5 Warrior.* The target must succeed on a Constitution saving throw or be unable to cast spells with a Verbal component until the start of your next turn. If the target is concentrating, it has Disadvantage on the saving throw to maintain Concentration caused by this attack.
+
+***Revenge.*** When a creature you can see misses you with a melee attack roll, you can take a Reaction and spend 2 **Rage** to make one melee weapon attack against that creature.
+
+***Shield Block.*** While you are holding a Shield, when an attack roll hits you, you can take a Reaction and spend 2 **Rage** to reduce the damage by an amount equal to your Strength modifier plus your Proficiency Bonus.
+
+***Shockwave.*** Each creature of your choice within 5 feet of you, other than the target, must succeed on a Constitution saving throw or take Thunder damage equal to your Strength modifier and have its Speed halved until the start of your next turn.
+
+***Spell Reflection.*** *Prerequisite: Level 9 Warrior.* When you make a saving throw against a spell, you can take a Reaction and spend 2 **Rage** to gain Advantage on that save. If you succeed and the spell targets only you, it has no effect on you.
+
+***Sunder Armor.*** The next attack roll against the target by a creature other than you, before the start of your next turn, has Advantage.
+
+***Sweeping Strikes.*** Choose another creature within 5 feet of the target and within your reach. If the original attack roll would hit the second creature, it takes damage equal to your Strength modifier, of the weapon's type.
+
+***Taunt.*** The target must succeed on a Wisdom saving throw or have Disadvantage on attack rolls against creatures other than you until the end of your next turn.
+
+***Victory Rush.*** When you reduce a creature to 0 Hit Points with a melee weapon attack, you can spend 2 **Rage** to regain Hit Points equal to one roll of your Hit Die plus your Constitution modifier. You can use this maneuver only once per turn.

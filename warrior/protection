@@ -1,0 +1,46 @@
+## Protection Specialization *(Draft)*
+
+### Shield Specialist
+When you choose this specialization at your 3rd lvl, you gain the following benefits while you are holding a Shield:
+- **Bulwark.** Your Armor Class increases by 1.
+- **Guardian's Maneuvers.** You know the **Shield Block**, **Taunt** and **Intervene** maneuvers. They don't count against your number of maneuvers known.
+- **Intervene.** Intervene costs no **Rage**.
+
+:
+
+### Vengeful Rage
+Also at your 3rd lvl, the blows you endure fuel your anger. Once per round, when a creature hits you with an attack roll or you use **Shield Block**, you gain 1 **Rage**.
+
+:
+
+### Unyielding
+Starting at your 7th lvl, your Hit Point maximum increases by 1 for each Warrior level you have, and it increases by 1 again whenever you gain a Warrior level.
+
+In addition, **Revenge** costs no **Rage** while you are holding a Shield. You know Revenge; it doesn't count against your number of maneuvers known.
+
+:
+
+### Victorious
+When you reach your 10th lvl, you know **Victory Rush**; it doesn't count against your number of maneuvers known. When you use it, you don't spend **Rage** or expend a Hit Die. Instead, roll one of your Warrior Hit Dice without expending it, and regain Hit Points equal to the roll plus your Constitution modifier. You can still use Victory Rush only once per turn.
+
+In addition, when you use **Taunt** and the target fails its saving throw, you can choose another creature within 5 feet of you that you can see. It must also succeed on the saving throw or suffer the same effect.
+
+:
+
+### Shield Wall
+Starting at your 13th lvl, when you take damage while holding a Shield, you can take a Reaction to raise your Shield. You have Resistance to all damage except Psychic until the start of your next turn, including the triggering damage, and allies within 5 feet of you have Half Cover until then.
+
+Once you use this feature, you can't use it again until you finish a Short or Long Rest, unless you spend 5 **Rage** (no action required) to use it again.
+
+:
+
+### Last Stand
+At your 15th lvl, when you are reduced to 0 Hit Points but not killed outright, you can drop to 1 Hit Point instead and gain Temporary Hit Points equal to twice your Warrior level. Once you use this feature, you can't use it again until you finish a Long Rest.
+
+:
+
+### Bastion of the Horde
+At your 17th lvl, you become an unmovable wall for your allies. While you are holding a Shield, you gain the following benefits:
+- **Shield Block** can reduce the damage of an attack that hits an ally within 5 feet of you.
+- Once per round, you can use **Shield Block** or **Intervene** without taking a Reaction.
+- Creatures have Disadvantage on saving throws against your **Taunt**.

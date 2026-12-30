@@ -1,0 +1,402 @@
+# Shaman
+
+
+<style>
+  .page#p1{ text-align:center; counter-increment: none; }
+  .page#p1:after{ display:none; }
+  .page:nth-child(2n) .pageNumber { left: inherit !important; right: 2px !important; }
+  .page:nth-child(2n+1) .pageNumber { right: inherit !important; left: 2px !important; }
+  .page:nth-child(2n)::after { transform: scaleX(1); }
+  .page:nth-child(2n+1)::after { transform: scaleX(-1); }
+  .page:nth-child(2n) .footnote { left: inherit; text-align: right; }
+  .page:nth-child(2n+1) .footnote { left: 80px; text-align: left; }
+</style>
+
+{{margin-top:125px}}
+
+
+![shaman](https://i.ytimg.com/vi/IQ5TQn5gE7o/maxresdefault.jpg) {position:relative,left:0px,width:675px,mix-blend-mode:multiply}
+
+
+
+\page
+
+{{classTable,wide,frame,decoration
+##### The Horde Shaman
+| Level | Proficiency Bonus | Features | Awakenings | Prepared Spells | 1st | 2nd | 3rd | 4th | 5th |
+|:---:|:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1st | +2 | Spellcasting, Totems | — | 2 | 2 | — | — | — | — |
+| 2nd | +2 | Elemental Imbue, Ghost Wolf | — | 3 | 2 | — | — | — | — |
+| 3rd | +2 | Shaman Specialization, Elemental Affinity | — | 4 | 3 | — | — | — | — |
+| 4th | +2 | Ability Score Improvement | — | 5 | 3 | — | — | — | — |
+| 5th | +3 | Awakening, Farseer Rituals | 2 | 6 | 4 | 2 | — | — | — |
+| 6th | +3 | Elemental Shields | 2 | 6 | 4 | 2 | — | — | — |
+| 7th | +3 | Specialization Feature | 3 | 7 | 4 | 3 | — | — | — |
+| 8th | +3 | Ability Score Improvement | 3 | 7 | 4 | 3 | — | — | — |
+| 9th | +4 | Second Affinity | 3 | 9 | 4 | 3 | 2 | — | — |
+| 10th | +4 | Bloodlust | 3 | 9 | 4 | 3 | 2 | — | — |
+| 11th | +4 | Specialization Feature | 3 | 10 | 4 | 3 | 3 | — | — |
+| 12th | +4 | Ability Score Improvement | 3 | 10 | 4 | 3 | 3 | — | — |
+| 13th | +5 | Farseer Rituals improvement | 3 | 11 | 4 | 3 | 3 | 1 | — |
+| 14th | +5 | Third Affinity | 3 | 11 | 4 | 3 | 3 | 1 | — |
+| 15th | +5 | Specialization Feature | 4 | 12 | 4 | 3 | 3 | 2 | — |
+| 16th | +5 | Ability Score Improvement | 4 | 12 | 4 | 3 | 3 | 2 | — |
+| 17th | +6 | Call of the Elements | 4 | 14 | 4 | 3 | 3 | 3 | 1 |
+| 18th | +6 | Primal Totem | 4 | 14 | 4 | 3 | 3 | 3 | 1 |
+| 19th | +6 | Epic Boon | 4 | 15 | 4 | 3 | 3 | 3 | 2 |
+| 20th | +6 | For the Horde | 4 | 15 | 4 | 3 | 3 | 3 | 2 |
+}}
+
+#### Hit Points
+
+* **Hit Point Die:** D8 per Shaman level
+* **Hit Points at Level 1:** 8 + your Constitution modifier
+* **Hit Points per Level after Level 1:** 1D8 + your Constitution modifier, or 5 + your Constitution modifier
+
+#### Proficiencies
+
+* **Armor Training:** Light and Medium armor and Shields
+* **Weapon Proficiencies:** Simple and Martial weapons
+* **Tool Proficiencies:** Herbalism Kit
+* **Saving Throw Proficiencies:** Strength and Wisdom
+* **Skill Proficiencies:** *Choose 2:* Animal Handling, Athletics, Insight, Intimidation, Medicine, Nature, Religion, or Survival
+
+#### Starting Equipment
+
+*Choose A or B:* (A) Scale Mail, Shield, Battleaxe, 4 Javelins, Wooden Totem (Druidic Focus), Herbalism Kit, Explorer's Pack, and 9 GP; or (B) 150 GP
+
+::::
+
+## Shaman Class Features
+As a Shaman, you gain the following class features when you reach the specified Shaman levels. These features are listed in the Horde Shaman table.
+
+### Level 1: Spellcasting
+You have learned to channel the power of the elements through prayer and ritual. See the Player's Handbook for the rules on spellcasting. The information below details how you use those rules with Shaman spells, which appear in the Shaman Spell List at the end of the class's description.
+
+**Spell Slots.** The Horde Shaman table shows how many spell slots you have to cast your level 1+ spells and totems. You regain all expended slots when you finish a Long Rest.
+
+**Prepared Spells of Level 1+.** You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Shaman spells. The number of spells on your list increases as you gain Shaman levels, as shown in the Prepared Spells column of the Horde Shaman table. Whenever you finish a Long Rest, you can replace one spell on your list with another Shaman spell for which you have spell slots.
+
+**Spellcasting Ability.** Wisdom is your spellcasting ability for your Shaman spells and totems.
+
+**Spellcasting Focus.** You can use a Druidic Focus, such as a carved wooden totem, as a Spellcasting Focus for your Shaman spells.
+
+\page
+
+### Level 1: Totems
+You bind the spirits of the elements into totems. Each totem belongs to one element: Earth, Fire, Air, or Water. The totems are described in the Totem List after the Shaman Specializations.
+
+**Lesser Totems.** You always know the four Lesser Totems. Planting one takes a Bonus Action and doesn't cost anything.
+
+**Greater Totems.** A totem of level 1 or higher is a Greater Totem. Greater Totems are Shaman spells for you: you add them to your prepared spells like your other Shaman spells, and your Specialization and affinities grant some that are always prepared. You plant one by casting it as a Bonus Action, expending a spell slot of its level or higher. If you have affinity with its element, you can expend an Awakening use instead of a spell slot.
+
+Greater Totems don't require Concentration unless their description says *Concentration*. A Concentration totem works like a Concentration spell: you can't concentrate on it and on a spell (or another Concentration totem) at the same time, and the totem ends if your Concentration ends. Greater Totems count as Shaman spells for effects such as *Counterspell* and *Dispel Magic*.
+
+**Active Totems.** A totem appears in an unoccupied space on the ground that you can see within 30 feet of yourself and lasts for 1 minute. You can have only one active totem of each element, so no more than four active totems at once. Any of them can be a Greater Totem. If you plant a totem of an element you already have active, the older totem of that element ends. A totem also ends early if you are more than 120 feet away from it.
+
+**Totem Statistics.** A totem is a Tiny object that doesn't block movement. It has AC equal to your spell save DC, Immunity to Poison and Psychic damage, and automatically succeeds on all saving throws. A Lesser Totem has 1 Hit Point. A Greater Totem has Hit Points equal to twice your Shaman level. If a totem forces a saving throw, the DC equals your spell save DC.
+
+**Aura and Pulse.** A totem's Aura works automatically while the totem lasts. When you take the Attack action, you can replace any of its attacks with triggering the Pulse of one of your totems within 120 feet of you, including a totem you planted this turn.
+
+:
+
+### Level 2: Elemental Imbue
+Whenever you finish a Long Rest, you can imbue a weapon or Druidic Focus you are holding with one of the following elemental spirits. The imbue lasts until you finish your next Long Rest, and it ends early if you imbue another item. You benefit from it only while you are holding the imbued item.
+
+***Flametongue.*** The weapon counts as magical, and its damage can be Fire instead of its normal type. Starting at Shaman level 5, once on each of your turns, when you hit a creature with an attack using the weapon, you deal an extra 1d4 Fire damage. This extra damage increases to 1d6 at Shaman level 11.
+
+***Rockbitter.*** You gain a +1 bonus to Armor Class. In addition, you have Advantage on saving throws to avoid having the Prone condition or being pushed against your will.
+
+***Earthliving.*** You know two cantrips of your choice from the Druid spell list. They count as Shaman spells for you, and Wisdom is your spellcasting ability for them. Whenever you imbue Earthliving, you can replace either cantrip with another Druid cantrip.
+
+:
+
+### Level 2: Ghost Wolf
+The spirits teach you the oldest of the Farseer ways. As a Bonus Action, you can take the form of a spectral wolf for up to 10 minutes. While in this form, your Speed increases by 20 feet, you ignore Difficult Terrain, and you have Advantage on Wisdom (Perception) and Wisdom (Survival) checks that rely on smell. You can't cast spells or make attack rolls in this form, and doing so ends the form early. You can also end it as a Bonus Action. You can use Ghost Wolf a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Short or Long Rest.
+
+\page
+
+### Level 3: Shaman Specialization
+You gain a Shaman Specialization of your choice: Elemental, Enhancement, or Restoration. A Specialization is a subclass that grants you features at certain Shaman levels. For the rest of your career, you gain each of your Specialization's features that are of your Shaman level or lower.
+
+:
+
+### Level 3: Elemental Affinity
+You perform a ritual to commune with one of the four Elemental Gods, and that God accepts you as its own. Your Specialization determines your first affinity, called your **Primary Affinity**: Fire for Elemental, Air for Enhancement, and Water for Restoration.
+
+While you have affinity with an element, you have Resistance to its damage type, and starting at Shaman level 5 you can plant its Greater Totems with Awakening (see Awakening). You also always have that element's gift totem, shown in the table below, prepared once you have spell slots of its level. It doesn't count against your prepared spells.
+
+{{
+| Element | Elemental God's Gift | Resistance |
+|:---:|:---|:---:|
+| Fire | Liquid Magma | Fire |
+| Earth | Earthgrab | Poison |
+| Air | Windfury | Lightning |
+| Water | Healing Tide | Cold |
+}}
+
+**More Affinities.** You gain affinity with a second element of your choice at Shaman level 9, and with a third element at Shaman level 14. You never gain affinity with all four elements.
+
+**Changing an Affinity.** Your Primary Affinity can't change. To replace one of your other affinities, you must spend 7 days of downtime in a trance with the new Elemental God, completing a task it sets you to prove your worth. At the end of the trance, the new affinity replaces the old one.
+
+### Level 4: Ability Score Improvement
+You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Shaman levels 8, 12, and 16.
+
+:
+
+### Level 5: Awakening
+The Elemental Gods answer your call without asking for your own power. You can expend an Awakening use instead of a spell slot to plant a Greater Totem of an element you have affinity with. The use counts as a spell slot of the highest level you have, to a maximum of level 3.
+
+You have the number of uses shown in the Awakenings column of the Horde Shaman table. You regain one expended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest.
+
+:
+
+### Level 5: Farseer Rituals
+You learn the rituals of the Farseers. You can cast each spell below without a spell slot, but only as a Ritual, even if the spell doesn't have the Ritual tag. You don't need to prepare these spells, and Wisdom is your spellcasting ability for them.
+
+***Water Walking (Level 5).*** You can cast *Water Walk*.
+
+***Far Sight (Level 13).*** You can cast *Clairvoyance*.
+
+***Astral Recall (Level 13).*** You can perform a 1-hour ritual to bind yourself to a shrine, such as a sacred grove, a temple, or a home. You can be bound to only one shrine at a time. As a Magic action, you and up to five willing creatures within 5 feet of you teleport to your bound shrine, as if you had cast *Word of Recall*. Once you teleport this way, you can't do so again until you finish a Long Rest.
+
+\page
+
+### Level 6: Elemental Shields
+As a Bonus Action, you can surround yourself with one of the following shields for 10 minutes. The shield ends early if you create another shield. You can create a shield a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.
+
+* **Lightning Shield.** When a creature within 5 feet of you hits you with an attack roll, you can take a Reaction to deal 2d6 Lightning damage to it.
+* **Water Shield.** When you take damage, you can take a Reaction to regain 1d8 + your Wisdom modifier Hit Points.
+
+:
+
+### Level 10: Bloodlust
+As a Bonus Action, you let out a war cry. Choose up to a number of creatures equal to your Wisdom modifier (minimum of one) within 30 feet of yourself, which can include you. For 1 minute, or until your Concentration ends (as if concentrating on a spell), each target's Speed doubles, and each target can take one of the following actions as a Bonus Action on each of its turns:
+
+* Make one weapon attack.
+* Cast a cantrip that has a casting time of an action.
+
+That attack or cantrip deals only half damage.
+
+When the effect ends, each target gains 1 Exhaustion level. Once you use this feature, you can't use it again until you finish a Long Rest.
+
+:
+
+### Level 17: Call of the Elements
+When you roll Initiative and have no Awakening uses remaining, you regain one expended use.
+
+In addition, when you plant a Lesser Totem, you can plant a second Lesser Totem of a different element with the same Bonus Action.
+
+\page
+
+### Level 18: Primal Totem *(Draft)*
+As a Bonus Action, you can plant the Primal Totem of your Primary Affinity element without expending a spell slot. It counts as a Greater Totem of that element. Once you do so, you can't do so again until you finish a Long Rest.
+
+***Ancestral Protection (Earth).*** For 1 minute, the first time a creature of your choice within 30 feet of the totem would drop to 0 Hit Points, it drops to 1 Hit Point instead and gains Temporary Hit Points equal to half its Hit Point maximum. Each creature can benefit from this only once per Primal Totem.
+
+***Fire Elemental (Fire).*** The totem becomes a Fire Elemental, as if you had cast *Conjure Elemental* (Fire) using a level 5 spell slot. You must maintain Concentration on it as if concentrating on a spell. The elemental has extra Hit Points equal to twice your Shaman level, and its attacks add your Wisdom modifier to their damage.
+
+***Skyfury (Air).*** *Concentration.* For 1 minute, creatures of your choice within 30 feet of the totem gain the following benefits. Once on each of their turns, when they hit with a weapon attack as part of the Attack action, they can make one additional attack with the same weapon. In addition, their weapon attacks deal an extra 1d6 Lightning damage.
+
+***Spirit Link (Water).*** *Concentration.* For 1 minute, creatures of your choice within 30 feet of the totem have Resistance to all damage. At the start of each of your turns, each of those creatures regains 2d8 Hit Points.
+
+:
+
+### Level 19: Epic Boon
+You gain an Epic Boon feat or another feat of your choice for which you qualify. Boon of the Night Spirit is recommended.
+
+:
+
+### Level 20: For the Horde *(Draft)*
+Bloodlust no longer causes Exhaustion, and you regain its use when you finish a Short or Long Rest. In addition, you can plant the Primal Totem of any element you have affinity with.
+
+\page
+
+## Shaman Specializations
+Each Specialization represents a different way of serving the Elemental Gods. Each one grants Specialization Totems: you always have these totems prepared once you reach the specified Shaman level, and they don't count against your prepared spells.
+
+## Elemental
+Elemental Shamans wield fire and lightning, striking from a distance while their totems burn the ground beneath their foes.
+
+### Level 3: Elemental Totems
+
+{{
+| Shaman Level | Totems |
+|:---:|:---|
+| 5th | Fire Nova |
+| 13th | Totem of Wrath |
+}}
+
+### Level 3: Elemental Fury
+Your Searing totem becomes your main weapon. You gain the following benefits:
+
+* Your Fire Greater Totems carry the Searing spirit. While one of them is active, it also has Searing's Pulse, in addition to its own effects.
+* You can trigger Searing's Pulse as a Magic action.
+* Searing's Pulse can target a creature within 60 feet of the totem, its damage dice are d10s instead of d6s, and you add your Wisdom modifier to its damage.
+* Starting at Shaman level 5, Searing's Pulse deals one extra damage die (2d10 at level 5, 3d10 at level 11).
+
+### Level 3: Overload
+Once on each of your turns, when you hit a creature with Searing's Pulse, you can expend a spell slot to deal an extra 2d6 Lightning damage, plus 1d6 for each spell slot level above 1.
+
+### Level 7: Master of the Elements
+When you cast a Shaman spell or plant a Greater Totem using a spell slot, you can move one of your totems up to 30 feet to an unoccupied space on the ground (no action required).
+
+### Level 11: Storm Keeper *(Draft)*
+As a Bonus Action, you can expend one Awakening use to gather the storm. For 1 minute, the first time you hit with Searing's Pulse on each of your turns, it deals an extra 2d8 Lightning damage.
+
+### Level 15: Specialization Feature *(To be designed)*
+
+\page
+
+## Enhancement
+Enhancement Shamans channel the elements through their weapons, fighting at the front line alongside their totems.
+
+### Level 3: Enhancement Totems
+
+{{
+| Shaman Level | Totems |
+|:---:|:---|
+| 3rd | Capacitor |
+| 5th | Windwall |
+}}
+
+### Level 3: Weapon Attunement
+When you attack with a weapon you are proficient with, you can use your Wisdom modifier, instead of Strength or Dexterity, for the attack and damage rolls.
+
+You can also use the mastery properties of two kinds of weapons of your choice with which you have proficiency. Whenever you finish a Long Rest, you can change the kinds of weapons you chose.
+
+Starting at Shaman level 5, you can attack twice instead of once whenever you take the Attack action on your turn.
+
+### Level 3: Stormstrike
+Once on each of your turns, when you hit a creature with a weapon attack, you can expend a spell slot to deal an extra 2d6 Lightning damage to it, plus 1d6 for each spell slot level above 1.
+
+### Level 7: Dual Imbue
+You can have two Elemental Imbues at once, each on a different item.
+
+### Level 11: Shamanistic Rage *(Draft)*
+When you take damage, you can take a Reaction to gain Resistance to all damage until the end of your next turn. Once you use this feature, you can't use it again until you finish a Short or Long Rest unless you expend an Awakening use to use it again.
+
+### Level 15: Specialization Feature *(To be designed)*
+
+\page
+
+## Restoration
+Restoration Shamans lead with their totems, keeping several spirits awake at once to heal and protect their allies.
+
+### Level 3: Restoration Totems
+
+{{
+| Shaman Level | Totems |
+|:---:|:---|
+| 5th | Cleansing |
+| 9th | Healing Rain |
+}}
+
+### Level 3: Totemic Focus
+Your Water Greater Totems carry the Healing Stream spirit. While one of them is active, it also has Healing Stream's Aura and Pulse, in addition to its own effects. Your Water totems also have twice their normal Hit Points.
+
+In addition, Healing Tide can heal one additional creature each turn.
+
+### Level 3: Earth Shield
+As a Bonus Action, you can expend a level 1+ spell slot to place a shield of earth on a creature you can see within 60 feet of yourself for 1 hour. While the shield lasts, the creature has a +1 bonus to Armor Class. When the creature takes damage while you can see it, you can take a Reaction to have it regain 1d8 + your Wisdom modifier Hit Points. Only one creature can have your Earth Shield at a time.
+
+You can use this feature once without expending a spell slot, and you regain that use when you finish a Long Rest.
+
+### Level 7: Totemic Mastery
+Each creature healed by Healing Tide or Healing Rain regains extra Hit Points equal to your Wisdom modifier.
+
+### Level 11: Ancestral Vigor *(Draft)*
+When a creature within 30 feet of one of your totems drops to 0 Hit Points, you can take a Reaction to destroy that totem. The creature drops to 1 Hit Point instead.
+
+### Level 15: Specialization Feature *(To be designed)*
+
+\page
+
+## Totem List
+Totems are listed by level. Lesser Totems are always known and cost nothing to plant. Greater Totems are prepared like your other Shaman spells.
+
+### Lesser Totems
+
+***Earthbind (Earth).*** *Aura:* Ground within 10 feet of the totem is Difficult Terrain for creatures of your choice.
+
+***Searing (Fire).*** *Pulse:* Make a ranged spell attack against a creature within 30 feet of the totem. On a hit, the target takes 1d6 Fire damage. This damage increases to 2d6 at Shaman level 11.
+
+***Windrush (Air).*** *Aura:* Creatures of your choice that start their turn within 10 feet of the totem have their Speed increased by 10 feet until the end of that turn. *Pulse:* One creature of your choice within 10 feet of the totem must succeed on a Strength saving throw or be pushed 10 feet away from the totem.
+
+***Healing Stream (Water).*** *Aura:* A creature with 0 Hit Points that starts its turn within 10 feet of the totem becomes Stable. *Pulse:* One creature of your choice within 30 feet of the totem gains Temporary Hit Points equal to 1d6. This increases to 2d6 at Shaman level 11 and to 3d6 at Shaman level 17.
+
+### Level 1 Totems
+
+***Capacitor (Air).*** At the start of your next turn after you plant the totem, each creature of your choice within 10 feet of it makes a Constitution saving throw. On a failed save, a creature takes 2d8 Lightning damage and can't take Reactions until the start of its next turn. On a successful save, it takes half as much damage only. The totem then ends. *Using a Higher-Level Spell Slot:* The damage increases by 1d8 for each spell slot level above 1.
+
+***Healing Tide (Water).*** The totem lasts until the end of your third turn after you plant it. At the start of each of your turns, one creature of your choice within 15 feet of the totem regains 1d4 + your Wisdom modifier Hit Points. *Using a Higher-Level Spell Slot:* With a level 3+ slot, the totem heals two creatures each turn instead of one.
+
+***Liquid Magma (Fire).*** *Aura:* A creature of your choice that enters the area within 10 feet of the totem for the first time on a turn or ends its turn there makes a Dexterity saving throw, taking 1d6 Fire damage on a failed save or half as much damage on a successful one. A creature makes this save only once per turn. *Using a Higher-Level Spell Slot:* The damage increases by 1d6 for each spell slot level above 2.
+
+***Stoneskin (Earth).*** *Concentration.* *Aura:* When a creature of your choice within 10 feet of the totem takes damage from an attack roll, that damage is reduced by 3. *Using a Higher-Level Spell Slot:* The reduction increases by 1 for each spell slot level above 1.
+
+***Tremor (Earth).*** *Pulse:* Each creature of your choice within 10 feet of the totem ends the Charmed and Frightened conditions on itself. *Using a Higher-Level Spell Slot:* The radius increases by 5 feet for each spell slot level above 1.
+
+\page
+
+### Level 2 Totems
+
+***Cleansing (Water).*** *Aura:* At the start of each of your turns, you can end one of the following conditions on one creature of your choice within 15 feet of the totem: Blinded, Deafened, Paralyzed, or Poisoned. You can also end one disease affecting it instead.
+
+***Earthgrab (Earth).*** *Concentration.* *Aura:* Ground within 15 feet of the totem is Difficult Terrain for creatures of your choice. A creature of your choice that enters that area for the first time on a turn or starts its turn there must succeed on a Strength saving throw or have its Speed reduced to 0 until the start of its next turn. *Using a Higher-Level Spell Slot:* With a level 3+ slot, a creature that fails also has the Restrained condition until the start of its next turn.
+
+***Fire Nova (Fire).*** *Pulse:* The totem flares with a roaring light, and every creature within 60 feet of it that can see or hear it knows it is about to explode. At the start of your next turn, the totem explodes and ends. Each creature in a 20-foot-radius Sphere centered on it makes a Dexterity saving throw, taking 8d6 Fire damage on a failed save or half as much damage on a successful one. *Using a Higher-Level Spell Slot:* The damage increases by 2d6 for each spell slot level above 2.
+
+***Windwall (Air).*** *Aura:* Creatures of your choice within 15 feet of the totem have Advantage on Dexterity saving throws.
+
+### Level 3 Totems
+
+***Elemental Resistance (Any).*** When you plant this totem, choose Fire, Earth, Air, or Water; the totem belongs to that element. *Aura:* Creatures of your choice within 15 feet of the totem have Resistance to that element's damage type: Fire, Poison, Lightning, or Cold.
+
+***Grounding (Air).*** Once while the totem lasts, when a creature of your choice within 30 feet of the totem is targeted by a spell or must make a saving throw against a spell, you can take a Reaction to have the totem absorb it. The spell has no effect on that creature, and the totem is destroyed.
+
+***Healing Rain (Water).*** The totem lasts until the end of your third turn after you plant it. At the start of each of your turns, each creature of your choice within 10 feet of the totem regains 1d6 Hit Points. *Using a Higher-Level Spell Slot:* The healing increases by 1d6 for each spell slot level above 3.
+
+***Flame Tongue (Fire).*** *Aura:* Once on each of their turns, creatures of your choice within 20 feet of the totem deal an extra 1d4 Fire damage when they hit with an attack roll. *Using a Higher-Level Spell Slot:* With a level 5 slot, the extra damage increases to 1d6.
+
+***Stoneclaw (Earth).*** *Pulse:* Each creature of your choice within 20 feet of the totem makes a Wisdom saving throw. On a failed save, the creature must spend its next turn attacking the totem: it moves toward the totem if it needs to, takes the Attack action against the totem, and its turn then ends. If the totem is gone before that turn, the creature acts normally.
+
+### Level 4 Totems
+
+***Windfury (Air).*** *Aura:* Once per round, when a creature of your choice within 15 feet of the totem hits with a melee weapon attack as part of the Attack action, it can immediately make one additional attack with the same weapon. Don't add the creature's ability modifier to that attack's damage. *Using a Higher-Level Spell Slot:* With a level 5 slot, this can happen twice per round, for two different creatures.
+
+***Strength of Earth (Earth).*** *Concentration.* *Aura:* Creatures of your choice within 15 feet of the totem have a +2 bonus to attack rolls, damage rolls, and saving throws that use Strength or Dexterity.
+
+***Living Water (Water).*** *Concentration.* *Aura:* Creatures of your choice within 15 feet of the totem have Advantage on saving throws.
+
+***Totem of Wrath (Fire).*** *Pulse:* Until the end of its next turn, each creature of your choice within 15 feet of the totem has Advantage on the next attack roll it makes. If it instead casts a spell that forces a saving throw, one target of its choice has Disadvantage on that save.
+
+### Level 5 Totems
+
+***Grace of Air (Air).*** *Aura:* For creatures of your choice within 15 feet of the totem, the lowest d20 roll that scores a Critical Hit on their attack rolls is reduced by 1 (normally a 19 or 20 instead of only a 20). This stacks with other features that expand the critical range, such as the Champion's Improved Critical: a creature that normally scores a Critical Hit on a 19 or 20 does so on an 18–20.
+
+***Stoneheart (Earth).*** The totem has Hit Points equal to your Hit Point maximum instead of the normal amount. *Aura:* Whenever you take damage while you are within 15 feet of the totem, you take only half of it (round down), and the totem takes the rest. This damage to the totem can't be reduced in any way. When the totem drops to 0 Hit Points, it ends.
+
+***Mana Spring (Water).*** *Pulse:* Up to three creatures of your choice within 15 feet of the totem each regain expended spell slots with a combined level of up to 4. The totem then ends.
+
+***Living Flame (Fire).*** *Aura:* When you take the Magic action and make an attack roll as part of it, such as with a spell or Searing's Pulse, you can repeat that attack against a different creature within range. That attack deals only half damage, and extra damage from features such as Overload doesn't apply to it.
+
+\page
+
+## Shaman Spell List
+This list is curated from existing spells. Use the Player's Handbook for spell descriptions.
+
+#### Level 1
+*Create or Destroy Water*, *Cure Wounds*, *Detect Magic*, *Entangle*, *Faerie Fire*, *Fog Cloud*, *Healing Word*, *Ice Knife*, *Protection from Evil and Good*, *Purify Food and Drink*, *Speak with Animals*, *Thunderwave*
+
+#### Level 2
+*Aid*, *Augury*, *Barkskin*, *Enhance Ability*, *Flame Blade*, *Gust of Wind*, *Heat Metal*, *Lesser Restoration*, *Locate Object*, *Magic Weapon*, *Pass without Trace*, *Prayer of Healing*, *Shatter*, *Spike Growth*
+
+#### Level 3
+*Call Lightning*, *Dispel Magic*, *Elemental Weapon*, *Lightning Bolt*, *Mass Healing Word*, *Protection from Energy*, *Remove Curse*, *Revivify*, *Sleet Storm*, *Speak with Dead*, *Water Breathing*, *Water Walk*, *Wind Wall*
+
+#### Level 4
+*Aura of Life*, *Control Water*, *Death Ward*, *Divination*, *Fire Shield*, *Freedom of Movement*, *Ice Storm*, *Stone Shape*, *Wall of Fire*
+
+#### Level 5
+*Commune with Nature*, *Conjure Elemental*, *Destructive Wave*, *Greater Restoration*, *Mass Cure Wounds*, *Raise Dead*, *Tree Stride*, *Wall of Stone*

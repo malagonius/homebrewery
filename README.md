@@ -31,3 +31,16 @@ python .\balance-sim\shaman\shaman_sim.py
 ```
 
 The simulator reads its own [template](balance-sim/shaman/template.html) and compares the three Specializations, both as first drafted and with the revised rules, against the 2024 Paladin (and Ranger), in three resource modes: no resources, spell slots, everything.
+
+## Warrior
+
+- [Class source](warrior/warrior), [Rage Maneuvers draft](warrior/rage-maneuvers) and [Protection draft](warrior/protection)
+- [Damage simulator](balance-sim/warrior/warrior_sim.py), [template](balance-sim/warrior/template.html), and [damage report](balance-sim/warrior/warrior-damage-profile.html)
+
+To regenerate the standalone report, run this from the `homebrewery` folder:
+
+```powershell
+python .\balance-sim\warrior\warrior_sim.py
+```
+
+Arms and Fury are compared against two 2024 Champion Fighter builds, with a choice of style-matched or shared benchmarks. The report flags levels over **+50% DPR** and separates repeatable combat damage from fights with fresh resources. Titan Grip is modeled as **one Nick follow-up with each of the two two-handed weapons per turn** from level 10. The Warrior uses the [Rage maneuvers](warrior/rage-maneuvers) that deal damage (Heroic Strike, Execute, Focused Strike, Revenge). The report also shows each Warrior without maneuvers, has a Bloodrage on/off toggle, and includes a per-level table of how much damage each feature adds. The run takes about 3 minutes using all CPU cores; the Python tests are in `test_warrior_sim.py`.
