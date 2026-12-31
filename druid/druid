@@ -14,7 +14,8 @@
 
 {{margin-top:125px}}
 
-*Brainstorm draft. Half-caster chassis (2024 Ranger and Artificer). The 2024 Druid is a reference for the spell list, shape-shift power, and flavor only.*
+![cat warrior]( https://i.pinimg.com/originals/7d/16/da/7d16da10b655ff3e2986c531edcc7823.jpg ) {position:relative,left:60px,width:575px,height:600px}
+
 
 \page
 
@@ -23,25 +24,25 @@
 | Level | Proficiency Bonus | Features | Incarnations | Prepared Spells | 1st | 2nd | 3rd | 4th | 5th |
 |:---:|:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 1st | +2 | Spellcasting, Shapeshift, Druidic | — | 2 | 2 | — | — | — | — |
-| 2nd | +2 | Incarnation, Clearcasting | 2 | 3 | 2 | — | — | — | — |
+| 2nd | +2 | Incarnation, Clearcasting | 1 | 3 | 2 | — | — | — | — |
 | 3rd | +2 | Druid Specialization | 2 | 4 | 3 | — | — | — | — |
 | 4th | +2 | Ability Score Improvement | 2 | 5 | 3 | — | — | — | — |
-| 5th | +3 | Shapeshift improvement | 2 | 6 | 4 | 2 | — | — | — |
+| 5th | +3 | Shapeshift improvement |3 | 6 | 4 | 2 | — | — | — |
 | 6th | +3 | Wild Resurgence | 3 | 6 | 4 | 2 | — | — | — |
-| 7th | +3 | Specialization Feature | 3 | 7 | 4 | 3 | — | — | — |
-| 8th | +3 | Ability Score Improvement | 3 | 7 | 4 | 3 | — | — | — |
-| 9th | +4 | Voice of the Wild | 3 | 9 | 4 | 3 | 2 | — | — |
-| 10th | +4 | Innervate | 3 | 9 | 4 | 3 | 2 | — | — |
-| 11th | +4 | Specialization Feature, Clearcasting improvement | 3 | 10 | 4 | 3 | 3 | — | — |
-| 12th | +4 | Ability Score Improvement | 3 | 10 | 4 | 3 | 3 | — | — |
-| 13th | +5 | Shapeshift improvement | 3 | 11 | 4 | 3 | 3 | 1 | — |
-| 14th | +5 | Rebirth | 3 | 11 | 4 | 3 | 3 | 1 | — |
-| 15th | +5 | Specialization Feature | 3 | 12 | 4 | 3 | 3 | 2 | — |
-| 16th | +5 | Ability Score Improvement | 3 | 12 | 4 | 3 | 3 | 2 | — |
-| 17th | +6 | Heart of the Wild | 4 | 14 | 4 | 3 | 3 | 3 | 1 |
-| 18th | +6 | Power of the Archdruid | 4 | 14 | 4 | 3 | 3 | 3 | 1 |
-| 19th | +6 | Epic Boon | 4 | 15 | 4 | 3 | 3 | 3 | 2 |
-| 20th | +6 | Mark of the Wild | 4 | 15 | 4 | 3 | 3 | 3 | 2 |
+| 7th | +3 | Specialization Feature | 4 | 7 | 4 | 3 | — | — | — |
+| 8th | +3 | Ability Score Improvement |4 | 7 | 4 | 3 | — | — | — |
+| 9th | +4 | Voice of the Wild | 5 | 9 | 4 | 3 | 2 | — | — |
+| 10th | +4 | Innervate | 5 | 9 | 4 | 3 | 2 | — | — |
+| 11th | +4 | Specialization Feature, Clearcasting improvement | 6 | 10 | 4 | 3 | 3 | — | — |
+| 12th | +4 | Ability Score Improvement | 6 | 10 | 4 | 3 | 3 | — | — |
+| 13th | +5 | Shapeshift improvement | 7 | 11 | 4 | 3 | 3 | 1 | — |
+| 14th | +5 | Rebirth | 7 | 11 | 4 | 3 | 3 | 1 | — |
+| 15th | +5 | Specialization Feature | 8 | 12 | 4 | 3 | 3 | 2 | — |
+| 16th | +5 | Ability Score Improvement | 8 | 12 | 4 | 3 | 3 | 2 | — |
+| 17th | +6 | Heart of the Wild | 9 | 14 | 4 | 3 | 3 | 3 | 1 |
+| 18th | +6 | Power of the Archdruid | 9 | 14 | 4 | 3 | 3 | 3 | 1 |
+| 19th | +6 | Epic Boon | 10 | 15 | 4 | 3 | 3 | 3 | 2 |
+| 20th | +6 | Mark of the Wild | 10 | 15 | 4 | 3 | 3 | 3 | 2 |
 }}
 
 #### Hit Points
@@ -91,6 +92,7 @@ The animals of the world lend you their shapes. As a Magic action, you shape-shi
 * ***No Extra Hit Points.*** You keep your Hit Points and Hit Point Dice. You don't gain Temporary Hit Points from the form.
 * ***Game Statistics.*** Your game statistics are replaced by the Beast's stat block, but you keep your creature type, Hit Points, Hit Point Dice, Intelligence, Wisdom, and Charisma scores, class features, languages, and feats. You also keep your skill and saving throw proficiencies. If a modifier in the stat block is higher than yours, use the stat block's.
 * ***No Spellcasting.*** You can't cast spells, but shape-shifting doesn't break your Concentration.
+* ***Cr 0***. 
 * ***Objects.*** The form's limbs determine what you can handle. Your equipment falls in your space or merges into the form (your choice). Merged equipment has no effect until you leave the form.
 
 **Wild Forms.** You unlock more forms as you gain Druid levels:
@@ -143,10 +145,6 @@ You gain the Ability Score Improvement feat or another feat of your choice for w
 
 :
 
-### Level 5: Shapeshift Improvement
-You unlock the Travel Forms of your Shapeshift feature.
-
-:
 
 ### Level 6: Wild Resurgence
 Once on each of your turns, if you have no Incarnation uses left, you can expend a spell slot (no action required) to regain one use.
@@ -154,12 +152,13 @@ Once on each of your turns, if you have no Incarnation uses left, you can expend
 :
 
 ### Level 9: Voice of the Wild
-Plants and the land itself speak to you. You can cast *Speak with Plants* and *Commune with Nature* without a spell slot or preparing them, but only as a Ritual. Wisdom is your spellcasting ability for them.
+Plants and the land itself speak to you. You can cast *Speak with Plants*, *Plant Growth*, *Speak with Animals* and *Commune with Nature* without a spell slot or preparing them, but only as a Ritual. Wisdom is your spellcasting ability for them.
 
 :
 
 ### Level 10: Innervate *(Draft)*
-As a Bonus Action, you can expend one Incarnation use to touch the spirit of another willing creature you can see within 30 feet of yourself. Within the next minute, the creature can cast one spell of level 3 or lower without expending a spell slot. The spell is cast at its lowest level. If the creature can't cast spells, it gains Heroic Inspiration instead.
+Starting at level 10 you can cast innervate on a friendly target with spellcasting, for the next minute it gains the Clearcasting feature. He may cast spell of it's own school.
+Once you cast innervate you can't do so untill you finish a long rest.
 
 
 
@@ -168,23 +167,22 @@ You now gain Clearcasting on an 11 or 12. While you are in your Incarnation form
 
 :
 
-### Level 13: Shapeshift Improvement
-You unlock the Flight Form of your Shapeshift feature.
+### Level 13: Heart of the Wild *(Draft)*
+The spirits of all four paths answer you. When you take your Incarnation form, choose one of the following traits from a form of another Specialization. You have that trait, as described in its form, until your Incarnation form ends:
 
-:
+* ***Instict*** (Cat Form)
+* ***Bulk*** (Bear Form)
+* ***Focus of the Stars*** (Owlkin Form)
+* ***Lifebloom*** (Treant Form)
+
 
 ### Level 14: Rebirth
 You always have *Revivify* prepared. You can cast it once without a spell slot and without its Material component. Once you do so, you can't do so again until you finish a Long Rest.
 
 :
 
-### Level 17: Heart of the Wild *(Draft)*
-The spirits of all four paths answer you. When you take your Incarnation form, choose one of the following traits from a form of another Specialization. You have that trait, as described in its form, until your Incarnation form ends:
-
-* ***Prowl*** (Cat Form)
-* ***Bulk*** (Bear Form)
-* ***Focus of the Stars*** (Owlkin Form)
-* ***Lifebloom*** (Treant Form)
+### Level 17: Leader of the pack *(Draft)*
+At level 17, while incarnation is active, increase critical score range by 1, stacks with similar effects.
 
 :
 
@@ -211,10 +209,10 @@ While a creature has the Mark of the Wild, its Strength, Dexterity, Constitution
 
 ## Druid Specializations
 Each Specialization is a path of the old faith. Each one grants Specialization Spells: you always have these spells prepared once you reach the specified Druid level, and they don't count against your prepared spells. They count as Druid spells for you.
-
+:
 ## Feral
 Feral Druids hunt as great cats, weaving claw and spell in quick, nimble strikes.
-
+:
 ### Level 3: Feral Spells
 
 {{
@@ -226,30 +224,33 @@ Feral Druids hunt as great cats, weaving claw and spell in quick, nimble strikes
 | 13th | *Freedom of Movement* |
 | 17th | *Steel Wind Strike* |
 }}
-
+:
 ### Level 3: Cat Form
 Your Incarnation form is a lithe great cat, or a hybrid of you and one. While in this form, you gain the following benefits:
 
 * ***Claws.*** Your Wild Strikes deal 2d8 Slashing damage.
 * ***Prowl.*** Your Speed increases by 10 feet. You can take the Dash, Disengage, or Hide action as a Bonus Action.
 * ***Instinct.*** You can shapeshift as a bonus action.
-
+:
 ### Level 3: Feral Instinct
 You gain proficiency in the Stealth skill. Starting at Druid level 5, you can attack twice instead of once whenever you take the Attack action on your turn.
 
 **Primal Weaving.** When you take the Attack action on your turn, you can replace one of the attacks with a Druid spell that you cast with Clearcasting. You can also replace one of the attacks with a casting of one of your Druid cantrips that has a casting time of an action, but if you do so while you are in Cat Form, Cat Form ends after the cantrip. A cantrip cast with Primal Weaving doesn't gain its level 17 Cantrip Upgrade.
-
+:
 ### Level 3: Ferocious Bite *(Draft)*
 Once on each of your turns, when you hit a creature with a melee attack, you can expend a spell slot to make the creature take extra Slashing damage. The extra damage is 2d6 for a level 1 spell slot, plus 1d6 for each spell slot level above 1.
 
 Ferocious Bite counts as expending a spell slot to cast a spell for the rule that limits you to one spell slot per turn.
-
+:
 ### Level 7: Spellclaw
 Immediately after you take the Magic action to cast a level 1+ Druid spell, you can make one melee attack as a Bonus Action.
+:
+### Level 11: Predator's Prowl
+While in Cat Form, you can take a Bonus Action to gain the Invisible condition. No Concentration is required. The invisibility ends when Cat Form ends or immediately after you make an attack roll, deal damage, or cast a spell. Once you use this Bonus Action, you can't use it again until you take Cat Form again.
 
-### Level 11: Shred
-While you are in Cat Form, once on each of your turns when you hit a creature with a melee attack, it takes an extra 2d8 Slashing damage, and it has Disadvantage on the next saving throw it makes against a spell you cast before the end of your next turn.
+**Sudden Ambush.** If the attack roll that ends this invisibility is for a Wild Strike and it hits, the target takes an extra 2d8 Slashing damage.
 
+:
 ### Level 15: Pounce *(Draft)*
 When you cast a spell using Clearcasting, you can move up to twice your Speed towards an enemy without provoking Opportunity Attacks, and then make one Wild Strike (no action required).
 
@@ -328,13 +329,13 @@ After you cast a level 1+ Druid spell, you switch to the other Eclipse. Your Ecl
 
 ***Lunar Eclipse.*** When you cast a Druid spell that has a "Using a Higher-Level Spell Slot" section, it is cast as if you expended a spell slot one level higher than the one you expended (maximum level 9).
 
-***Solar Eclipse.*** When you cast a level 2+ Druid spell that has a "Using a Higher-Level Spell Slot" section, you can expend a spell slot one level lower than the spell's level. If you do, the spell is cast at its own level but loses one level of the benefit from that section. For example, *Moonbeam* cast with a level 1 slot deals 1d10 Radiant damage instead of 2d10. A level 1 spell cast in Solar Eclipse works normally.
+***Solar Eclipse.*** When you cast a level 2+ Druid spell that has a "Using a Higher-Level Spell Slot" section, you can expend a spell slot one level lower than the spell's level.
 
 ### Level 7: Moonfire and Sunfire
 When you hit a creature with a Druid cantrip or it fails its saving throw against one, the cantrip has an extra effect based on your Eclipse:
 
-* ***Moonfire (Lunar).*** Until the start of your next turn, the target sheds Dim Light in a 10-foot radius and can't benefit from the Invisible condition.
-* ***Sunfire (Solar).*** One other creature of your choice within 5 feet of the target takes Fire damage equal to your Wisdom modifier.
+* ***Moonfire (Lunar).*** One other creature of your choice within 5 feet of the target takes radiant damage equal to your Wisdom modifier.
+* ***Sunfire (Solar).*** Until the start of your next turn, the target sheds Dim Light in a 10-foot radius and can't benefit from the Invisible condition and loses 1 to attack rolls.
 
 ### Level 11: Celestial Alignment *(Draft)*
 When you take Owlkin Form, you can expend one additional Incarnation use to align the sun and the moon. While the form lasts, you have both Eclipses at the same time and you don't switch. Your Druid spells get the benefit of Lunar Eclipse, and you can also use Solar Eclipse to cast a spell with a slot one level lower than the spell's level.
@@ -370,7 +371,7 @@ Your Incarnation form is a walking tree of living wood. While in this form, you 
 
 * ***Branches.*** Your Wild Strikes deal 1d8 Bludgeoning damage.
 * ***Rooted.*** You have Advantage on saving throws to avoid having the Prone condition or being moved against your will.
-* ***Lifebloom.*** At the start of each of your turns, you can choose yourself or one creature you can see within 30 feet of yourself. That creature regains Hit Points equal to 1d6 plus your Wisdom modifier.
+* ***Lifebloom.*** At the start of each of your turns, you can choose yourself or one bloodied creature you can see within 30 feet of yourself. That creature regains Hit Points equal to 1d6 plus your Wisdom modifier.
 
 ### Level 3: Nature's Bounty
 When you cast a level 1+ Druid spell, including with Clearcasting, you can choose one creature you can see within 30 feet of yourself. That creature regains Hit Points equal to your Wisdom modifier plus the spell's level.
@@ -382,7 +383,7 @@ When a creature you can see within 30 feet of yourself takes damage, you can tak
 As a Magic action, you can expend one Incarnation use to fill the air with calm. Up to six creatures of your choice that you can see within 30 feet of yourself regain Hit Points equal to 3d8 plus your Wisdom modifier. Starting at Druid level 17, the healing increases to 5d8 plus your Wisdom modifier.
 
 ### Level 15: Flourish *(Draft)*
-Your Lifebloom affects up to two creatures of your choice within 30 feet of yourself, instead of only one creature.
+Your Lifebloom affects up to two creatures of your choice within 30 feet of yourself, instead of only one creature. Lifebloom can also target non bloodied creatures.
 
 \page
 
