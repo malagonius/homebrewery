@@ -46,6 +46,10 @@ python .\balance-sim\druid\druid_sim.py
 
 The simulator compares the four Specializations against the 2024 Paladin and Ranger in three resource modes (no resources, spell slots, everything). It also has a tank check (Guardian vs Paladin, damage taken) and a healer check (Restoration's healing without spell slots vs Lay on Hands). Set `CLEARCASTING = False` to measure what Clearcasting adds.
 
+## Death Knight
+
+- [Class source](death-knight/death-knight) (brainstorm draft): martial class on the Warrior skeleton, no spell slots. It spends Souls (from kills, Bloodied targets, crits, or Hit Point Dice) on Death Powers. Damage ceiling: 2x the 2024 Paladin. No sim yet.
+
 ## Warrior
 
 - [Class source](warrior/warrior), [Rage Maneuvers draft](warrior/rage-maneuvers) and [Protection draft](warrior/protection)
