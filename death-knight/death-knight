@@ -20,22 +20,22 @@
 
 {{classTable,wide,frame,decoration
 ##### The Death Knight
-| Level | Proficiency Bonus | Features | Max Souls | Dark Powers Known |
+| Level | Proficiency Bonus | Features | Max Souls | Death Powers Known |
 |:---:|:---:|:---|:---:|:---:|
-| 1st | +2 | Runeblade, Death Powers, Undeath, Weapon Mastery | 3 | 2 |
+| 1st | +2 | Runeblade, Death Runes, Undeath, Weapon Mastery | 3 | 2 |
 | 2nd | +2 | Presences, Runeforging | 3 | 2 |
-| 3rd | +2 | Death Knight Specialization, Death Coil | 3 | 2 |
+| 3rd | +2 | Death Knight Specialization | 3 | 2 |
 | 4th | +2 | Ability Score Improvement | 3 | 2 |
-| 5th | +3 | Empowered Runeblade, Mind Freeze | 4 | 3 |
-| 6th | +3 | Anti-Magic Shell | 4 | 3 |
+| 5th | +3 | Empowered Runeblade | 4 | 3 |
+| 6th | +3 | Soul Reaper | 4 | 3 |
 | 7th | +3 | Specialization Feature | 4 | 3 |
 | 8th | +3 | Ability Score Improvement | 4 | 3 |
-| 9th | +4 | Raise Ally | 5 | 4 |
+| 9th | +4 | Dread Presences | 5 | 4 |
 | 10th | +4 | Specialization Feature | 5 | 4 |
 | 11th | +4 | Empowered Runeblade Improvement | 5 | 4 |
 | 12th | +4 | Ability Score Improvement | 5 | 4 |
 | 13th | +5 | Presence Weaving | 6 | 5 |
-| 14th | +5 | Anti-Magic Zone | 6 | 5 |
+| 14th | +5 | Soul Reaper Improvement | 6 | 5 |
 | 15th | +5 | Specialization Feature | 6 | 5 |
 | 16th | +5 | Ability Score Improvement | 6 | 5 |
 | 17th | +6 | Specialization Feature, Empowered Runeblade Improvement | 7 | 6 |
@@ -72,22 +72,24 @@ You carry a cursed weapon that hungers for souls. When you finish a Long Rest, y
 
 **Souls.** Your Runeblade holds trapped **Souls**. You spend them to use your Death Powers. The Max Souls column of the Death Knight table shows how many Souls the Runeblade can hold. Souls stay in the Runeblade until you spend them: you don't lose them when you finish a rest. When you gain this feature, the Runeblade holds 3 Souls.
 
-**Harvest.** Once per turn, you gain 1 Soul when one of the following happens:
+**Harvest.** Once per turn, you can gain 1 Soul when one of the following happens:
 - A creature you can see dies within 30 feet of you. The creature can't be a Construct or a creature that a spell or other magic summoned or created. The DM can rule that a creature is too weak to hold a soul.
 - You hit a creature with an attack and the creature becomes Bloodied (it has half its Hit Points or fewer).
 - You score a Critical Hit with a weapon attack.
 
-**Feed the Blade.** As a Bonus Action, you can expend one of your Hit Point Dice (don't roll it) to gain 1 Soul. The Runeblade takes some of your own soul.
+**Feed the Blade.** As a Bonus Action, you can expend one of your Hit Point Dice (don't roll it) to gain 1 Soul. The Runeblade takes some of your own soul. This doesn't count toward Harvest's once-per-turn limit.
+
+**A Soul Taken.** A creature whose Soul you harvest can't be returned to life by any means short of a *Wish* or *True Resurrection* spell.
 
 :
 
-### Level 1: Death Powers *(Draft)*
-You know dark techniques called **Death Powers**. Death Powers are magical, but they aren't spells: you don't need components, and you can't use them through effects that cast spells.
+### Level 1: Death Runes *(Draft)*
+You carve the Souls in your Runeblade into dark runes, and each rune fuels a **Death Power**. Death Powers are magical, but they aren't spells: you don't need components, and you can't use them through effects that cast spells. The Death Powers appear in the Death Power List at the end of this class.
 
-**Iconic Powers.** You always know the iconic powers below. You learn each one at the Death Knight level shown in the table.
+**Always-Known Powers.** You always know the Death Powers below. You learn each one at the Death Knight level shown in the table, and they don't count against the number of Death Powers you know.
 
 {{
-| Level | Iconic Power |
+| Level | Death Powers |
 |:---:|:---|
 | 1 | Death Grip, Death Strike |
 | 3 | Death Coil |
@@ -97,20 +99,24 @@ You know dark techniques called **Death Powers**. Death Powers are magical, but 
 | 14 | Anti-Magic Zone |
 }}
 
-**Dark Powers.** You also know two Dark Powers of your choice from the Dark Powers list at the end of this class. You learn more at the levels shown in the Dark Powers Known column of the Death Knight table. Each time you gain a Death Knight level, you can replace one Dark Power you know with another one.
+**Death Powers Known.** You also know two other Death Powers of your choice from the Death Power List. You learn more at the levels shown in the Death Powers Known column of the Death Knight table. Each time you gain a Death Knight level, you can replace one of these powers with another one from the list.
 
 **Power Ability.** Each power shows the ability it uses: Constitution (*you succumb to the blade*) or Charisma (*the blade succumbs to you*).
 - **Death Power save DC** = 8 + your Proficiency Bonus + the power's ability modifier
 - **Death Power attack bonus** = your Proficiency Bonus + the power's ability modifier
 
-**Soul Cost.** Each power shows its cost in Souls. A cost of 0 means the power is free.
+**Cost.** Each power shows its cost in Souls. A cost of 0 means the power is free.
 
 \page
 
 ### Level 1: Undeath *(Draft)*
-You died, and the Runeblade brought you back. You keep your creature type, but you count as an Undead for any effect that targets or affects Undead. Examples are *Turn Undead*, the extra damage of *Divine Smite*, and *Protection from Evil and Good*.
+The Runeblade has fed on your soul. What is left of it is cold, hungry, and bound to the blade. Your body still walks, but life no longer welcomes you. You gain the following traits.
 
-In addition, you don't need to eat, drink, or breathe, and you have Resistance to Necrotic and Poison damage.
+***Unliving.*** You keep your creature type, but you count as an Undead for any effect that targets or affects Undead, such as *Turn Undead*, the extra damage of *Divine Smite*, and *Protection from Evil and Good*. You don't need to eat, drink, or breathe, and you have Resistance to Necrotic and Poison damage.
+
+***Life Rejects You.*** When a spell, potion, or other magical effect would restore Hit Points to you, you take Radiant damage equal to the Hit Points it would restore instead. This doesn't apply to your own Death Powers and Death Knight features, to necromantic effects that drain life (such as *Vampiric Touch*), or to Hit Point Dice you spend.
+
+***Grave-Slow.*** Your Speed decreases by 5 feet.
 
 :
 
@@ -120,15 +126,22 @@ Your training with weapons lets you use the mastery properties of two kinds of S
 :
 
 ### Level 2: Presences *(Draft)*
-You learn to fill the air around you with the power of blood, frost, or unholy death. A presence is a 10-foot Emanation that comes from you. It affects you in one way and **every other creature** in it, allies included, in a different way.
+You learn to fill the air around you with the power of blood, frost, or unholy death. A presence is a 10-foot Emanation that comes from you. It affects **every creature** in it the same way, you and your allies included. The presence spares no one: your other traits (such as Undeath) only decide how well you survive in it.
 
-As a Magic action, you enter one presence. You stay in it until you enter a different presence, you have the Incapacitated condition, or you end it (no action required). You can be in only one presence at a time.
+**Entering a Presence.** As a Magic action, you enter one presence. You can be in only one presence at a time, so entering a different presence ends the current one. You can also end a presence (no action required).
 
-***Blood Presence.*** You have Resistance to Bludgeoning, Piercing, and Slashing damage. Other creatures in the Emanation can't regain Hit Points.
+**Lingering Presence.** A presence doesn't end when you have the Incapacitated condition or die. It stays on you or your body for a number of rounds equal to your Death Knight level. If you are still Incapacitated or dead when that time ends, the presence ends.
 
-***Frost Presence.*** Once on each of your turns, when you hit a creature with a weapon attack, you deal an extra 1d6 Cold damage. The Emanation is Difficult Terrain for other creatures.
+***Blood Presence.*** *The air tastes of iron. Small cuts don't stop bleeding, spilled blood stays warm and liquid, and Beasts nearby become restless and hungry.*
+- Each creature in the Emanation counts as Bloodied. This doesn't trigger Harvest.
+- A creature that starts its turn in the Emanation loses 1 Hit Point.
 
-***Unholy Presence.*** Your Speed increases by 10 feet, and you can take the Dash action as a Bonus Action. Other creatures in the Emanation have Disadvantage on Constitution saving throws.
+***Frost Presence.*** *The temperature falls below freezing. Frost covers every surface, breath turns to mist, and the surface of water in the Emanation freezes into ice that can hold a Medium creature.*
+- The Emanation is Difficult Terrain.
+
+***Unholy Presence.*** *Everything becomes unholy. Nonmagical plants in the Emanation wither and die, food and water spoil, and flames burn a sickly green.*
+- Radiant damage dealt to a creature in the Emanation becomes Necrotic damage.
+- When a creature in the Emanation would regain Hit Points, it takes Necrotic damage equal to that number instead. This includes Hit Points from your Death Powers. Temporary Hit Points aren't affected.
 
 :
 
@@ -156,9 +169,39 @@ You gain the Ability Score Improvement feat or another feat of your choice for w
 \page
 
 ### Level 5: Empowered Runeblade *(Draft)*
-You don't gain Extra Attack. Instead, each of your blows strikes like several. When you hit a creature with the Runeblade as part of the Attack action, roll the weapon's damage dice two more times and add them to the damage. A Critical Hit doubles these dice too.
+You don't gain Extra Attack. Instead, each blow of your Runeblade lands with the weight of two. When you hit a creature with the Runeblade as part of the Attack action, you roll the weapon's damage dice **twice** and add the rolls together. You add your ability modifier only once. A Critical Hit doubles all of these dice.
 
-The number of extra rolls increases to three at Death Knight level 11 and to four at Death Knight level 17.
+You roll the weapon's damage dice three times at Death Knight level 11 and four times at Death Knight level 17.
+
+{{
+| Weapon | Levels 1-4 | Level 5 | Level 11 | Level 17 |
+|:---|:---:|:---:|:---:|:---:|
+| Greataxe (1d12) | 1d12 | 2d12 | 3d12 | 4d12 |
+| Greatsword (2d6) | 2d6 | 4d6 | 6d6 | 8d6 |
+| Longsword (1d8) | 1d8 | 2d8 | 3d8 | 4d8 |
+}}
+
+*Example:* a level 5 Death Knight with Strength 18 hits with a greataxe and deals 2d12 + 4 Slashing damage.
+
+If you also have Extra Attack from another class, you can't use it and this feature on the same turn.
+
+:
+
+### Level 6: Soul Reaper *(Draft)*
+You can harvest a soul even after its creature dies. As a Magic action, you can touch the corpse of a creature that died within the last hour to gain 1 Soul. The corpse must meet the Harvest rules, and nobody can have harvested its Soul already. This doesn't count toward Harvest's once-per-turn limit.
+
+At Death Knight level 14, the creature can have died within the last 10 days.
+
+:
+
+### Level 9: Dread Presences *(Draft)*
+Your presences grow. Each presence is a 20-foot Emanation, and it gains its Dread effect below.
+
+***Dread Blood.*** A creature that starts its turn in the Emanation loses Hit Points equal to your Proficiency Bonus instead of 1.
+
+***Dread Frost.*** A creature that starts its turn in the Emanation has its Speed reduced by 10 feet until the start of its next turn.
+
+***Dread Unholy.*** Creatures in the Emanation have Disadvantage on Death Saving Throws. An Undead in the Emanation has Advantage on saving throws against effects that turn Undead.
 
 :
 
@@ -168,7 +211,7 @@ You can enter a presence as a Bonus Action instead of a Magic action.
 :
 
 ### Level 18: Frozen Throne *(Draft)*
-You can be in two different presences at the same time. When you enter a presence while you are already in two, choose which one it replaces.
+Your presences are a 30-foot Emanation. You can be in two different presences at the same time. When you enter a presence while you are already in two, choose which one it replaces.
 
 :
 
@@ -178,61 +221,202 @@ You gain an Epic Boon feat or another feat of your choice for which you qualify.
 :
 
 ### Level 20: The Lich King *(Draft)*
-As a Bonus Action, you can become the master of death for 1 minute. For the duration, you are in all three presences at the same time, Harvest has no once-per-turn limit, and the Soul cost of each of your Death Powers decreases by 1 (minimum 0). Once you use this feature, you can't use it again until you finish a Long Rest.
+As a Bonus Action, you take the Frozen Throne for 1 minute. Once you use this feature, you can't use it again until you finish a Long Rest. For the duration, you gain the following benefits.
+
+***Death Presence.*** You are in Blood, Frost, and Unholy Presence at the same time, Dread effects included, in a 30-foot Emanation. They combine into one **Death Presence**. Unlike a normal presence, it affects only the creatures of your choice in the Emanation.
+
+***Frostmourne Hungers.*** Once on each of your turns, when you hit a Bloodied creature that has 100 Hit Points or fewer with the Runeblade, it must succeed on a Constitution saving throw against your Death Power save DC (Constitution or Charisma, your choice) or die. Its Soul goes into the Runeblade.
+
+***Endless Harvest.*** Harvest has no once-per-turn limit.
 
 \page
 
-## Iconic Powers *(Draft)*
+## Death Power List *(Draft)*
 
-***Anti-Magic Shell.*** *Level 6. 2 Souls.* When you make a saving throw against a spell or take damage from a spell, you can take a Reaction to wrap yourself in a dark shell. Until the start of your next turn, you have Advantage on saving throws against spells and Resistance to damage from spells, including the triggering spell.
+The Death Powers are in alphabetical order. The first line under each name shows the ability the power uses and when you can know it. A power marked "always known" is one of the powers of the Death Runes feature. A power with a level prerequisite can be learned only at that Death Knight level or higher. Death Powers aren't spells, so they show a **Cost** in Souls instead of Components.
 
-***Anti-Magic Zone.*** *Level 14. 2 additional Souls.* When you use Anti-Magic Shell, you can spend 2 more Souls to give the same benefits to each ally of your choice in a 15-foot Emanation from you. The benefits on your allies also last until the start of your next turn, and they don't move with you.
+#### Anti-Magic Shell
+*Death Power (always known at level 6)*
+**Casting Time:** :: Reaction, which you take when you make a saving throw against a spell or take damage from a spell
+**Range:** :: Self
+**Cost:** :: 2 Souls
+**Duration:** :: Until the start of your next turn
 
-***Death Coil.*** *Level 3. Charisma. 1 Soul.* As a Bonus Action, choose one creature you can see within 60 feet of you:
+You wrap yourself in a dark shell. For the duration, you have Advantage on saving throws against spells and Resistance to damage from spells, including the triggering spell.
+
+#### Anti-Magic Zone
+*Death Power (always known at level 14)*
+**Casting Time:** :: Part of Anti-Magic Shell
+**Range:** :: Self (15-foot Emanation)
+**Cost:** :: 2 more Souls
+**Duration:** :: Until the start of your next turn
+
+When you use Anti-Magic Shell, you can spend 2 more Souls to give its benefits to each ally of your choice in a 15-foot Emanation from you. The benefits stay on those allies for the duration, even if they leave the Emanation.
+
+#### Asphyxiate
+*Charisma Death Power (prerequisite: level 5)*
+**Casting Time:** :: Bonus Action
+**Range:** :: 30 feet
+**Cost:** :: 2 Souls
+**Duration:** :: Until the start of your next turn
+
+Choose one creature you can see within range. It must succeed on a Constitution saving throw or have the Restrained condition and be unable to speak for the duration.
+
+#### Blinding Sleet
+*Constitution Death Power*
+**Casting Time:** :: Bonus Action
+**Range:** :: Self (15-foot Cone)
+**Cost:** :: 2 Souls
+**Duration:** :: Until the start of your next turn
+
+You exhale freezing sleet. Each creature in the Cone must succeed on a Constitution saving throw or have the Blinded condition for the duration. The condition ends early on a creature if it takes damage.
+
+#### Chains of Ice
+*Constitution Death Power*
+**Casting Time:** :: None; you use it when you hit a creature with a weapon attack
+**Range:** :: The creature you hit
+**Cost:** :: 1 Soul
+**Duration:** :: Until the start of your next turn
+
+The creature must succeed on a Strength saving throw or have a Speed of 0 for the duration. On a successful save, its Speed is halved for the duration instead.
+
+\page
+
+#### Control Undead
+*Charisma Death Power (prerequisite: level 9)*
+**Casting Time:** :: Magic action
+**Range:** :: 60 feet
+**Cost:** :: 3 Souls
+**Duration:** :: 1 minute
+
+Choose one Undead you can see within range. It must succeed on a Wisdom saving throw or have the Charmed condition for the duration. It repeats the save at the end of each of its turns, and the effect ends on a success.
+
+#### Corpse Exploder
+*Charisma Death Power*
+**Casting Time:** :: Bonus Action
+**Range:** :: 60 feet
+**Cost:** :: 1 Soul
+**Duration:** :: Instantaneous
+
+Choose a corpse you can see within range. It explodes, and each creature in a 10-foot-radius Sphere centered on it makes a Dexterity saving throw. A creature takes 2d6 Necrotic damage on a failed save or half as much damage on a successful one. The damage increases by 1d6 at Death Knight levels 5, 11, and 17.
+
+#### Dark Command
+*Charisma Death Power*
+**Casting Time:** :: Bonus Action
+**Range:** :: 30 feet
+**Cost:** :: 1 Soul
+**Duration:** :: Until the end of your next turn
+
+Choose one creature you can see within range. It must succeed on a Wisdom saving throw or have Disadvantage on attack rolls against creatures other than you for the duration.
+
+#### Death and Decay
+*Charisma Death Power*
+**Casting Time:** :: Bonus Action
+**Range:** :: 30 feet
+**Cost:** :: 2 Souls
+**Duration:** :: 1 minute
+
+You corrupt the ground in a 10-foot-radius Sphere centered on a point you can see within range. You can have only one Death and Decay at a time. While you are in the area, when you hit a creature in the area with a weapon attack, each other creature of your choice in the area takes Necrotic damage equal to your Charisma modifier.
+
+#### Death Coil
+*Charisma Death Power (always known at level 3)*
+**Casting Time:** :: Bonus Action
+**Range:** :: 60 feet
+**Cost:** :: 1 Soul
+**Duration:** :: Instantaneous
+
+Choose one creature you can see within range, and choose one effect:
 - **Harm.** Make a Death Power attack roll against the creature. On a hit, it takes 2d8 Necrotic damage.
-- **Heal.** A willing Undead (you count, thanks to Undeath) regains Hit Points equal to 2d8 + your Charisma modifier.
+- **Heal.** A willing Undead (you count, because of Undeath) regains Hit Points equal to 2d8 + your Charisma modifier.
 
 The dice increase to 3d8 at Death Knight level 5, 4d8 at level 11, and 5d8 at level 17.
 
-***Death Grip.*** *Level 1. Charisma. 0 or 1 Soul.* As a Bonus Action, choose one Large or smaller creature you can see within 30 feet of you. It must succeed on a Strength saving throw or be pulled in a straight line to an unoccupied space within 5 feet of you. The first time you use Death Grip after you roll Initiative, it costs 0 Souls. After that, it costs 1 Soul.
-- **Level 9.** The range is 60 feet, and you can grip a Huge or smaller creature.
-- **Level 13.** When a creature you can see within range makes an attack roll against one of your allies, you can use Death Grip as a Reaction instead. The attack roll has Disadvantage, and if the creature fails its save, it is pulled after the attack.
+#### Death Gate
+*Death Power (prerequisite: level 9)*
+**Casting Time:** :: 10 minutes
+**Range:** :: Self (10-foot Emanation)
+**Cost:** :: 0 Souls
+**Duration:** :: Instantaneous
 
-***Death Strike.*** *Level 1. Constitution. 1 Soul.* Once per turn, when you hit a creature with a melee weapon attack, you can regain Hit Points equal to half the damage the attack deals (minimum equal to your Constitution modifier).
-
-***Mind Freeze.*** *Level 5. Charisma. 1 Soul.* When a creature you can see within your reach casts a spell, you can take a Reaction to strike its mind. The creature must succeed on a Constitution saving throw, or the spell dissipates with no effect, and the action, Bonus Action, or Reaction used to cast it is wasted. If the spell was cast with a spell slot, the slot isn't expended.
-
-***Raise Ally.*** *Level 9. Charisma. 3 Souls.* As a Magic action, you touch a creature that has died within the last minute. That creature returns to life with Hit Points equal to your Death Knight level. This power can't restore missing body parts. Until the creature finishes a Long Rest, it has your Undeath trait.
+You bind a place you know as your stronghold by staying there for 8 hours. When you use this power, you and up to eight willing creatures in the Emanation teleport to the stronghold. Once you use this power, you can't use it again until you finish a Long Rest.
 
 \page
 
-## Dark Powers *(Draft)*
+#### Death Grip
+*Charisma Death Power (always known at level 1)*
+**Casting Time:** :: Bonus Action
+**Range:** :: 30 feet
+**Cost:** :: 0 or 1 Soul
+**Duration:** :: Instantaneous
 
-The powers are in alphabetical order. A power with a level prerequisite can be learned only at that Death Knight level or higher.
+Choose one Large or smaller creature you can see within range. It must succeed on a Strength saving throw or be pulled in a straight line to an unoccupied space within 5 feet of you. The first time you use Death Grip after you roll Initiative, it costs 0 Souls. After that, it costs 1 Soul.
+- **Level 9.** The range is 60 feet, and you can grip a Huge or smaller creature.
+- **Level 13.** When a creature you can see within range makes an attack roll against one of your allies, you can use Death Grip as a Reaction instead. The attack roll has Disadvantage, and if the creature fails its save, it is pulled after the attack.
 
-***Asphyxiate.*** *Prerequisite: Level 5. Charisma. 2 Souls.* As a Bonus Action, choose one creature you can see within 30 feet of you. It must succeed on a Constitution saving throw or have the Restrained condition and be unable to speak until the start of your next turn.
+#### Death Strike
+*Constitution Death Power (always known at level 1)*
+**Casting Time:** :: None; you use it when you hit a creature with a melee weapon attack (once per turn)
+**Range:** :: Self
+**Cost:** :: 1 Soul
+**Duration:** :: Instantaneous
 
-***Blinding Sleet.*** *Constitution. 2 Souls.* As a Bonus Action, you exhale freezing sleet in a 15-foot Cone. Each creature in the Cone must succeed on a Constitution saving throw or have the Blinded condition until the start of your next turn. The condition ends early on a creature if it takes damage.
+You regain Hit Points equal to half the damage the attack deals (minimum equal to your Constitution modifier).
 
-***Chains of Ice.*** *Constitution. 1 Soul.* When you hit a creature with a weapon attack, it must succeed on a Strength saving throw or have a Speed of 0 until the start of your next turn. On a successful save, its Speed is halved instead.
+#### Icebound Fortitude
+*Constitution Death Power*
+**Casting Time:** :: Reaction, which you take when you take damage
+**Range:** :: Self
+**Cost:** :: 2 Souls
+**Duration:** :: Until the start of your next turn
 
-***Control Undead.*** *Prerequisite: Level 9. Charisma. 3 Souls.* As a Magic action, choose one Undead you can see within 60 feet of you. It must succeed on a Wisdom saving throw or have the Charmed condition for 1 minute. It repeats the save at the end of each of its turns, and the effect ends on a success.
+For the duration, you have Resistance to all damage, including the triggering damage, and Immunity to the Stunned condition.
 
-***Corpse Exploder.*** *Charisma. 1 Soul.* As a Bonus Action, choose a corpse you can see within 60 feet of you. It explodes, and each creature in a 10-foot-radius Sphere centered on it makes a Dexterity saving throw. A creature takes 2d6 Necrotic damage on a failed save or half as much on a success. The damage increases by 1d6 at Death Knight levels 5, 11, and 17.
+#### Lichborne
+*Death Power*
+**Casting Time:** :: Bonus Action
+**Range:** :: Self
+**Cost:** :: 1 Soul
+**Duration:** :: 1 minute
 
-***Dark Command.*** *Charisma. 1 Soul.* As a Bonus Action, choose one creature you can see within 30 feet of you. It must succeed on a Wisdom saving throw or have Disadvantage on attack rolls against creatures other than you until the end of your next turn.
+You end the Charmed and Frightened conditions on yourself, and you have Immunity to them for the duration.
 
-***Death and Decay.*** *Charisma. 2 Souls.* As a Bonus Action, you corrupt the ground in a 10-foot-radius Sphere centered on a point you can see within 30 feet of you. It lasts for 1 minute, and you can have only one at a time. While you are in the area, when you hit a creature in the area with a weapon attack, each other creature of your choice in the area takes Necrotic damage equal to your Charisma modifier.
+#### Mind Freeze
+*Charisma Death Power (always known at level 5)*
+**Casting Time:** :: Reaction, which you take when a creature you can see within your reach casts a spell
+**Range:** :: Your reach
+**Cost:** :: 1 Soul
+**Duration:** :: Instantaneous
 
-***Death Gate.*** *Prerequisite: Level 9. 0 Souls.* You bind a place you know as your stronghold by staying there for 8 hours. Once per Long Rest, you can spend 10 minutes opening a gate to it. You and up to eight willing creatures within 10 feet of you teleport to the stronghold.
+You strike the caster's mind. The creature must succeed on a Constitution saving throw, or the spell dissipates with no effect, and the action, Bonus Action, or Reaction used to cast it is wasted. If the spell was cast with a spell slot, the slot isn't expended.
 
-***Icebound Fortitude.*** *Constitution. 2 Souls.* When you take damage, you can take a Reaction to gain Resistance to all damage, including the triggering damage, until the start of your next turn. For the same duration, you have Immunity to the Stunned condition.
+\page
 
-***Lichborne.*** *1 Soul.* As a Bonus Action, you end the Charmed and Frightened conditions on yourself, and you have Immunity to them for 1 minute.
+#### Path of Frost
+*Death Power*
+**Casting Time:** :: Magic action
+**Range:** :: 30 feet
+**Cost:** :: 0 Souls
+**Duration:** :: 1 hour
 
-***Path of Frost.*** *0 Souls.* As a Magic action, you and up to ten creatures of your choice within 30 feet of you can walk on liquid surfaces and ice as if they were solid ground for 1 hour.
+You and up to ten creatures of your choice within range can walk on liquid surfaces and ice as if they were solid ground for the duration.
 
-***Wraith Walk.*** *1 Soul.* As a Bonus Action, until the end of your turn your Speed increases by 20 feet, you ignore Difficult Terrain, and your movement doesn't provoke Opportunity Attacks. You also end the Grappled and Restrained conditions on yourself.
+#### Raise Ally
+*Charisma Death Power (always known at level 9)*
+**Casting Time:** :: Magic action
+**Range:** :: Touch
+**Cost:** :: 3 Souls
+**Duration:** :: Instantaneous
+
+You touch a creature that died within the last minute. That creature returns to life with Hit Points equal to your Death Knight level. This power can't restore missing body parts, and it fails if the creature's Soul was harvested. Until the creature finishes a Long Rest, it has your Undeath trait, including Life Rejects You.
+
+#### Wraith Walk
+*Death Power*
+**Casting Time:** :: Bonus Action
+**Range:** :: Self
+**Cost:** :: 1 Soul
+**Duration:** :: Until the end of your turn
+
+You end the Grappled and Restrained conditions on yourself. For the duration, your Speed increases by 20 feet, you ignore Difficult Terrain, and your movement doesn't provoke Opportunity Attacks.
 
 \page
 
@@ -270,7 +454,7 @@ When you drop to 0 Hit Points and don't die outright, you can drop to 1 Hit Poin
 *Constitution. The Frost Death Knight is a cold executioner.*
 
 ### Level 3: Obliterate
-When you hit a creature with the Runeblade as part of the Attack action while you hold it with two hands, you can spend 1 Soul to roll the weapon's damage dice two more times and add them to the damage.
+When you hit a creature with the Runeblade as part of the Attack action while you hold it with two hands, you can spend 1 Soul to roll the weapon's damage dice one more time and add the roll to the damage.
 
 **Killing Machine.** Your weapon attacks score a Critical Hit on a roll of 19 or 20 against a creature whose Speed is reduced.
 
@@ -318,7 +502,7 @@ If the ghoul dies, you can raise it again as a Magic action by spending 1 Soul, 
 :
 
 ### Level 7: Defile
-You always know the Death and Decay Dark Power, and it doesn't count against your Dark Powers Known. When you use it, you can center the area on yourself, and it moves with you. Creatures of your choice in the area have Disadvantage on saving throws against your Death Powers.
+You always know the Death and Decay Death Power, and it doesn't count against your Death Powers Known. When you use it, you can center the area on yourself, and it moves with you. Creatures of your choice in the area have Disadvantage on saving throws against your Death Powers.
 
 :
 

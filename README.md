@@ -48,7 +48,7 @@ The simulator compares the four Specializations against the 2024 Paladin and Ran
 
 ## Death Knight
 
-- [Class source](death-knight/death-knight) (brainstorm draft): martial class on the Warrior skeleton, no spell slots. It spends Souls (from kills, Bloodied targets, crits, or Hit Point Dice) on Death Powers. Damage ceiling: 2x the 2024 Paladin. No sim yet.
+- [Class source](death-knight/death-knight) (brainstorm draft): martial class on the Warrior skeleton, no spell slots. It spends Souls (from kills, Bloodied targets, crits, corpses, or Hit Point Dice) on Death Powers (Death Runes feature). Damage ceiling: 2x the 2024 Paladin. No sim yet.
 
 ## Warrior
 
