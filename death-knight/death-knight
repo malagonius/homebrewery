@@ -62,7 +62,6 @@
 
 *Choose A or B:* (A) Chain Mail, Greatsword, 4 Javelins, Dungeoneer's Pack, and 8 GP; or (B) 155 GP
 
-::::
 
 ## Death Knight Class Features
 As a Death Knight, you gain the following class features when you reach the specified Death Knight levels. These features are listed in the Death Knight table.
@@ -81,7 +80,7 @@ You carry a cursed weapon that hungers for souls. When you finish a Long Rest, y
 
 **A Soul Taken.** A creature whose Soul you harvest can't be returned to life by any means short of a *Wish* or *True Resurrection* spell.
 
-:
+\page
 
 ### Level 1: Death Runes *(Draft)*
 You carve the Souls in your Runeblade into dark runes, and each rune fuels a **Death Power**. Death Powers are magical, but they aren't spells: you don't need components, and you can't use them through effects that cast spells. The Death Powers appear in the Death Power List at the end of this class.
@@ -107,7 +106,6 @@ You carve the Souls in your Runeblade into dark runes, and each rune fuels a **D
 
 **Cost.** Each power shows its cost in Souls. A cost of 0 means the power is free.
 
-\page
 
 ### Level 1: Undeath *(Draft)*
 The Runeblade has fed on your soul. What is left of it is cold, hungry, and bound to the blade. Your body still walks, but life no longer welcomes you. You gain the following traits.
@@ -131,7 +129,7 @@ You learn to fill the air around you with the power of blood, frost, or unholy d
 **Entering a Presence.** As a Magic action, you enter one presence. You can be in only one presence at a time, so entering a different presence ends the current one. You can also end a presence (no action required).
 
 **Lingering Presence.** A presence doesn't end when you have the Incapacitated condition or die. It stays on you or your body for a number of rounds equal to your Death Knight level. If you are still Incapacitated or dead when that time ends, the presence ends.
-
+:
 ***Blood Presence.*** *The air tastes of iron. Small cuts don't stop bleeding, spilled blood stays warm and liquid, and Beasts nearby become restless and hungry.*
 - Each creature in the Emanation counts as Bloodied. This doesn't trigger Harvest.
 - A creature that starts its turn in the Emanation loses 1 Hit Point.
@@ -143,8 +141,7 @@ You learn to fill the air around you with the power of blood, frost, or unholy d
 - Radiant damage dealt to a creature in the Emanation becomes Necrotic damage.
 - When a creature in the Emanation would regain Hit Points, it takes Necrotic damage equal to that number instead. This includes Hit Points from your Death Powers. Temporary Hit Points aren't affected.
 
-:
-
+\page
 ### Level 2: Runeforging *(Draft)*
 Whenever you finish a Long Rest, you can carve one of the runes below into your Runeblade. The rune lasts until you carve a different one.
 
@@ -156,17 +153,17 @@ Whenever you finish a Long Rest, you can carve one of the runes below into your 
 
 ***Rune of Spellbreaking.*** While you hold the Runeblade, you have Advantage on saving throws against spells.
 
-:
+
 
 ### Level 3: Death Knight Specialization
 You gain a Death Knight Specialization of your choice: Blood, Frost, or Unholy. A Specialization is a subclass that grants you features at certain Death Knight levels. For the rest of your career, you gain each of your Specialization's features that are of your Death Knight level or lower.
 
-:
+
 
 ### Level 4: Ability Score Improvement
 You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Death Knight levels 8, 12, and 16.
 
-\page
+
 
 ### Level 5: Empowered Runeblade *(Draft)*
 You don't gain Extra Attack. Instead, each blow of your Runeblade lands with the weight of two. When you hit a creature with the Runeblade as part of the Attack action, you roll the weapon's damage dice **twice** and add the rolls together. You add your ability modifier only once. A Critical Hit doubles all of these dice.
@@ -181,11 +178,10 @@ You roll the weapon's damage dice three times at Death Knight level 11 and four 
 | Longsword (1d8) | 1d8 | 2d8 | 3d8 | 4d8 |
 }}
 
-*Example:* a level 5 Death Knight with Strength 18 hits with a greataxe and deals 2d12 + 4 Slashing damage.
 
-If you also have Extra Attack from another class, you can't use it and this feature on the same turn.
+If you also have Extra Attack from another class, add a die following the table above.
 
-:
+::::::
 
 ### Level 6: Soul Reaper *(Draft)*
 You can harvest a soul even after its creature dies. As a Magic action, you can touch the corpse of a creature that died within the last hour to gain 1 Soul. The corpse must meet the Harvest rules, and nobody can have harvested its Soul already. This doesn't count toward Harvest's once-per-turn limit.
@@ -206,7 +202,7 @@ Your presences grow. Each presence is a 20-foot Emanation, and it gains its Drea
 :
 
 ### Level 13: Presence Weaving *(Draft)*
-You can enter a presence as a Bonus Action instead of a Magic action.
+You can enter a presence as a Bonus Action instead of a Magic action. You may also chose who suffer your blood, frost and unholy presence.
 
 :
 
@@ -223,7 +219,7 @@ You gain an Epic Boon feat or another feat of your choice for which you qualify.
 ### Level 20: The Lich King *(Draft)*
 As a Bonus Action, you take the Frozen Throne for 1 minute. Once you use this feature, you can't use it again until you finish a Long Rest. For the duration, you gain the following benefits.
 
-***Death Presence.*** You are in Blood, Frost, and Unholy Presence at the same time, Dread effects included, in a 30-foot Emanation. They combine into one **Death Presence**. Unlike a normal presence, it affects only the creatures of your choice in the Emanation.
+***Death Presence.*** You are in Blood, Frost, and Unholy Presence at the same time, Dread effects included, in a 100-foot Emanation. They combine into one **Death Presence**.
 
 ***Frostmourne Hungers.*** Once on each of your turns, when you hit a Bloodied creature that has 100 Hit Points or fewer with the Runeblade, it must succeed on a Constitution saving throw against your Death Power save DC (Constitution or Charisma, your choice) or die. Its Soul goes into the Runeblade.
 
