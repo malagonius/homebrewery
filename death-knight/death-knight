@@ -124,7 +124,7 @@ Your training with weapons lets you use the mastery properties of two kinds of S
 :
 
 ### Level 2: Presences *(Draft)*
-You learn to fill the air around you with the power of blood, frost, or unholy death. A presence is a 10-foot Emanation that comes from you. It affects **every creature** in it the same way, you and your allies included. The presence spares no one: your other traits (such as Undeath) only decide how well you survive in it.
+You learn to fill the air around you with the power of blood, frost, or unholy death. A presence is a 10-foot Emanation that comes from you. It affects **every creature** in it the same way, you and your allies included. The presence spares no one: your other traits (such as Undeath) only decide how well you survive in it. At level 13, Presence Weaving lets you spare a few creatures.
 
 **Entering a Presence.** As a Magic action, you enter one presence. You can be in only one presence at a time, so entering a different presence ends the current one. You can also end a presence (no action required).
 
@@ -132,14 +132,14 @@ You learn to fill the air around you with the power of blood, frost, or unholy d
 :
 ***Blood Presence.*** *The air tastes of iron. Small cuts don't stop bleeding, spilled blood stays warm and liquid, and Beasts nearby become restless and hungry.*
 - Each creature in the Emanation counts as Bloodied. This doesn't trigger Harvest.
-- A creature that starts its turn in the Emanation loses 1 Hit Point.
 
 ***Frost Presence.*** *The temperature falls below freezing. Frost covers every surface, breath turns to mist, and the surface of water in the Emanation freezes into ice that can hold a Medium creature.*
 - The Emanation is Difficult Terrain.
 
 ***Unholy Presence.*** *Everything becomes unholy. Nonmagical plants in the Emanation wither and die, food and water spoil, and flames burn a sickly green.*
 - Radiant damage dealt to a creature in the Emanation becomes Necrotic damage.
-- When a creature in the Emanation would regain Hit Points, it takes Necrotic damage equal to that number instead. This includes Hit Points from your Death Powers. Temporary Hit Points aren't affected.
+- Positive energy turns negative. When a creature in the Emanation would regain Hit Points, it takes Necrotic damage equal to that number instead. Temporary Hit Points aren't affected.
+- Undead are already reversed, so negative energy restores them. An Undead in the Emanation, including you because of Undeath, regains Hit Points normally, and Life Rejects You doesn't apply to you while you are in the Emanation.
 
 \page
 ### Level 2: Runeforging *(Draft)*
@@ -179,7 +179,7 @@ You roll the weapon's damage dice three times at Death Knight level 11 and four 
 }}
 
 
-If you also have Extra Attack from another class, add a die following the table above.
+**Other Extra Attacks.** Whenever a feature or spell would let you make an extra weapon attack, such as Extra Attack from another class, the *Haste* spell, or a Shaman's Bloodlust, you can give up that attack. If you do, the next time you hit with the Runeblade on the same turn, you roll the weapon's damage dice one more time. *(Draft: remove if too strong.)*
 
 ::::::
 
@@ -193,7 +193,7 @@ At Death Knight level 14, the creature can have died within the last 10 days.
 ### Level 9: Dread Presences *(Draft)*
 Your presences grow. Each presence is a 20-foot Emanation, and it gains its Dread effect below.
 
-***Dread Blood.*** A creature that starts its turn in the Emanation loses Hit Points equal to your Proficiency Bonus instead of 1.
+***Dread Blood.*** The wounds don't close. A creature that starts its turn in the Emanation loses 1 Hit Point.
 
 ***Dread Frost.*** A creature that starts its turn in the Emanation has its Speed reduced by 10 feet until the start of its next turn.
 
@@ -202,12 +202,20 @@ Your presences grow. Each presence is a 20-foot Emanation, and it gains its Drea
 :
 
 ### Level 13: Presence Weaving *(Draft)*
-You can enter a presence as a Bonus Action instead of a Magic action. You may also chose who suffer your blood, frost and unholy presence.
+You can enter a presence as a Bonus Action instead of a Magic action.
+
+In addition, when you enter a presence, you can choose a number of creatures up to your Proficiency Bonus. Your presence doesn't affect them until you enter a presence again. You can't choose yourself: the presence always takes its toll on you. *(Draft: caveat to be tested.)*
 
 :
 
 ### Level 18: Frozen Throne *(Draft)*
-Your presences are a 30-foot Emanation. You can be in two different presences at the same time. When you enter a presence while you are already in two, choose which one it replaces.
+Your presences are a 30-foot Emanation, and each one gains its Throne effect below in addition to its Dread effect.
+
+***Throne of Blood.*** A creature that starts its turn in the Emanation loses Hit Points equal to your Proficiency Bonus instead of 1. A creature in the Emanation can't regain Hit Points above half its Hit Point maximum.
+
+***Throne of Frost.*** Creatures in the Emanation lose Resistance to Cold damage, and a creature with Immunity to Cold damage has Resistance to it instead. A creature that starts its turn in the Emanation can't take Reactions until the start of its next turn.
+
+***Throne of Unholy.*** Creatures in the Emanation lose Resistance to Necrotic damage, and a creature with Immunity to Necrotic damage has Resistance to it instead. An Undead that starts its turn in the Emanation regains Hit Points equal to your Proficiency Bonus.
 
 :
 
@@ -219,7 +227,7 @@ You gain an Epic Boon feat or another feat of your choice for which you qualify.
 ### Level 20: The Lich King *(Draft)*
 As a Bonus Action, you take the Frozen Throne for 1 minute. Once you use this feature, you can't use it again until you finish a Long Rest. For the duration, you gain the following benefits.
 
-***Death Presence.*** You are in Blood, Frost, and Unholy Presence at the same time, Dread effects included, in a 100-foot Emanation. They combine into one **Death Presence**.
+***Death Presence.*** You are in Blood, Frost, and Unholy Presence at the same time, Dread and Throne effects included, in a 100-foot Emanation. They combine into one **Death Presence**.
 
 ***Frostmourne Hungers.*** Once on each of your turns, when you hit a Bloodied creature that has 100 Hit Points or fewer with the Runeblade, it must succeed on a Constitution saving throw against your Death Power save DC (Constitution or Charisma, your choice) or die. Its Soul goes into the Runeblade.
 
