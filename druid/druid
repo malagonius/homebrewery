@@ -27,7 +27,7 @@
 | 2nd | +2 | Incarnation, Clearcasting | 1 | 3 | 2 | — | — | — | — |
 | 3rd | +2 | Druid Specialization | 2 | 4 | 3 | — | — | — | — |
 | 4th | +2 | Ability Score Improvement | 2 | 5 | 3 | — | — | — | — |
-| 5th | +3 | Shapeshift improvement |3 | 6 | 4 | 2 | — | — | — |
+| 5th | +3 | Shapeshift improvement /Dance |3 | 6 | 4 | 2 | — | — | — |
 | 6th | +3 | Wild Resurgence | 3 | 6 | 4 | 2 | — | — | — |
 | 7th | +3 | Specialization Feature | 4 | 7 | 4 | 3 | — | — | — |
 | 8th | +3 | Ability Score Improvement |4 | 7 | 4 | 3 | — | — | — |
@@ -144,7 +144,8 @@ You gain a Druid Specialization of your choice: Feral, Guardian, Balance, or Res
 You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Druid levels 8, 12, and 16.
 
 :
-
+### Level 5: /Dance
+At level 5 your incarnation becomes cool as fuck. Literally you are awesome. Your performance(dance) check gains proficency and advantage.
 
 ### Level 6: Wild Resurgence
 Once on each of your turns, if you have no Incarnation uses left, you can expend a spell slot (no action required) to regain one use.
@@ -248,7 +249,8 @@ Immediately after you take the Magic action to cast a level 1+ Druid spell, you 
 ### Level 11: Predator's Prowl
 While in Cat Form, you can take a Bonus Action to gain the Invisible condition. No Concentration is required. The invisibility ends when Cat Form ends or immediately after you make an attack roll, deal damage, or cast a spell. Once you use this Bonus Action, you can't use it again until you take Cat Form again.
 
-**Sudden Ambush.** If the attack roll that ends this invisibility is for a Wild Strike and it hits, the target takes an extra 2d8 Slashing damage.
+**Sudden Ambush.** If the attack roll that ends this invisibility is for a Wild Strike and it hits, the hit is a Critical Hit, the target takes an extra 2d8 Slashing damage, and it can't take Reactions until the start of your next turn.
+
 
 :
 ### Level 15: Pounce *(Draft)*
