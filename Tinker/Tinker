@@ -1,0 +1,222 @@
+# Tinker
+
+
+<style>
+  .page#p1{ text-align:center; counter-increment: none; }
+  .page#p1:after{ display:none; }
+  .page:nth-child(2n) .pageNumber { left: inherit !important; right: 2px !important; }
+  .page:nth-child(2n+1) .pageNumber { right: inherit !important; left: 2px !important; }
+  .page:nth-child(2n)::after { transform: scaleX(1); }
+  .page:nth-child(2n+1)::after { transform: scaleX(-1); }
+  .page:nth-child(2n) .footnote { left: inherit; text-align: right; }
+  .page:nth-child(2n+1) .footnote { left: 80px; text-align: left; }
+  .background-image {position: absolute;
+    width: 100%;
+    left: 0%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;}
+   .background-image p img{ 
+      width:60%; 
+      top: -40px;
+      position:relative;
+      mix-blend-mode:multiply;}
+</style>
+
+{{margin-top:125px}}
+
+<div class="background-image">
+![cat warrior](https://lh3.googleusercontent.com/d/1hzb90A0l5yqzrRMee6E6zq97IlCLz7W7)
+</div>
+
+
+
+
+\page
+{{pageNumber,auto}}
+{{classTable,frame,decoration,wide
+
+##### The Horde Tinker
+| Level | Proficiency Bonus | Features | Magic Creations | Cantrips | Prepared Spells | 1st | 2nd | 3rd | 4th | 5th |
+|:---:|:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:----:|
+| 1st | +2 | Spellcasting, Inventions | — | 2 | 2 | 2 | — | — | — | — |
+| 2nd | +2 | Incarnation, Clearcasting | 2 | 2 | 3 | 2 | — | — | — | — |
+| 3rd | +2 | Druid Specialization | 3 | 2 | 4 | 3 | — | — | — | — |
+| 4th | +2 | Ability Score Improvement | 4 | 2 | 5 | 3 | — | — | — | — |
+| 5th | +3 | Shapeshift improvement | 5 | 2 | 6 | 4 | 2 | — | — | — |
+| 6th | +3 | Wild Resurgence | 6 | 2 | 6 | 4 | 2 | — | — | — |
+| 7th | +3 | Specialization Feature | 7 | 2 | 7 | 4 | 3 | — | — | — |
+| 8th | +3 | Ability Score Improvement | 8 | 2 | 7 | 4 | 3 | — | — | — |
+| 9th | +4 | Voice of the Wild | 9 | 2 | 9 | 4 | 3 | 2 | — | — |
+| 10th | +4 | Innervate | 10 | 3 | 9 | 4 | 3 | 2 | — | — |
+| 11th | +4 | Specialization Feature, Clearcasting improvement | 11 | 3 | 10 | 4 | 3 | 3 | — | — |
+| 12th | +4 | Ability Score Improvement | 12 | 3 | 10 | 4 | 3 | 3 | — | — |
+| 13th | +5 | Shapeshift improvement | 13 | 3 | 11 | 4 | 3 | 3 | 1 | — |
+| 14th | +5 | Rebirth | 14 | 4 | 11 | 4 | 3 | 3 | 1 | — |
+| 15th | +5 | Specialization Feature | 15 | 4 | 12 | 4 | 3 | 3 | 2 | — |
+| 16th | +5 | Ability Score Improvement | 16 |4 | 12 | 4 | 3 | 3 | 2 | — |
+| 17th | +6 | Heart of the Wild | 17 | 4 | 14 | 4 | 3 | 3 | 3 | 1 |
+| 18th | +6 | Power of the Archdruid | 18 | 4 | 14 | 4 | 3 | 3 | 3 | 1 |
+| 19th | +6 | Epic Boon | 19 |4 | 15 | 4 | 3 | 3 | 3 | 2 |
+| 20th | +6 | Mark of the Wild | 20 | 4 | 15 | 4 | 3 | 3 | 3 | 2 |
+}}
+
+#### Hit Points
+
+* **Hit Point Die:** 1D6 per Tinker level
+* **Hit Points at Level 1:** 6 + your Constitution modifier
+* **Hit Points per Level after Level 1:** 1D6 + your Constitution modifier, or 4 + your Constitution modifier
+
+#### Proficiencies
+
+* **Armor Training:** Light and Medium armor and Shields
+* **Weapon Proficiencies:** Simple weapons and firearms.
+* **Tool Proficiencies:** Thieves’ Tools, Tinker’s Tools, and one type of Artisan’s Tools of your choice
+* **Saving Throw Proficiencies:** Intelligence and Wisdom
+* **Skill Proficiencies:** *Choose 2:* Animal Handling, Arcana, Insight, Medicine, Nature, Perception, Religion, or Survival
+
+#### Starting Equipment
+
+Choose A or B: 
+(A) Studded Leather Armor, Dagger, Thieves’ Tools, Tinker’s Tools, Dungeoneer’s Pack, and 16 GP; (B) 150 Gp
+
+### Level 1 Spellcasting
+Tools Required. You produce your Tinker spells through tools. You can use Thieves’ Tools, Tinker’s Tools, or another kind of Artisan’s Tools with which you have proficiency as a Spellcasting Focus, and you must have one of those focuses in hand when you cast an Artificer spell (meaning the spell has an M component when you cast it).
+
+Cantrips. You know two Artificer cantrips of your choice.
+
+Spell Slots. The Tinker Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.
+
+The number of spells on your list increases as you gain Tinker levels, as shown in the Prepared Spells column of the Artificer Features table. Whenever that number increases, choose additional Artificer spells until the number of spells on your list matches the number on the table. The chosen spells must be of a level for which you have spell slots.
+
+If another Tinker feature gives you spells that you always have prepared, those don’t count against the number of spells you can prepare with this feature, but those spells otherwise count as Tinker spells for you.
+
+Spellcasting Ability. Intelligence is your spellcasting ability for your Tinker spells.
+
+\page
+
+### Level 1 Inventions
+You know the Mending cantrip that does not count towards your cantrips limit.
+
+As a Magic action while holding Tinker’s Tools, you can create one item in an unoccupied space within 5 feet of yourself; you can create any NONmagical/perishable item that has a value of your tinker lvl X2 Gold or less. Any item created in this way will disappear when u finish a long rest.
+
+:
+
+### Level 2 Magic Creations
+During your daily preparation you can craft any number of magical item limited by the table above "Magic Creation". Any magical item has a cost:
+ - Common: 1 Point
+ - Uncommon: 2 Point
+ - Rare: 3 Point
+ - Very Rare: 5 Point
+ - Legendary: 10 Point
+
+You can arrange your creations using this cost in any combination that you like.
+
+:
+
+### Level 3: Tinker Specialization
+You gain a Tinker Specialization of your choice: Mecha, Inventor and Field Medic. A Specialization is a subclass that grants you features at certain Tinker levels. For the rest of your career, you gain each of your Specialization’s features that are of your Tinker level or lower.
+
+:
+
+### Level 4: Ability Score Improvement
+You gain the Ability Score Improvement feat or another feat of your choice for which you qualify. You gain this feature again at Tinker levels 8, 12, and 16.
+
+:
+
+### Level 5: Mechanical Companion
+You can build your own Mechanical companion, you need 12 hours in order to build it in any shape that you like (At your DM discretion); without flying or swimming speed. Your companion have your same Hit Point and have a base AC of 16, uses your stats for any skills chech that he can perform. You always know where he is, what he sees and what he hears, but we can't speak. He can carry any item that you create with "Invention" and "Magic creation"; in order to his phisical limit, if he wear any weapon he can use your intelligence modifier for any attack and damage roll. You can use your Action to command him to do any simple action you want, he will keep doing that action untill is complete, once is done he will just stand near you protecting you.
+
+::
+
+### Level 6: Firearm's Specialist
+You are incredibly talented on using firearms. Gain "Slow" and "Vex" as weapon mastery for your firearms, you can use your intellingece for damage and attack roll and you can use your firearm as spell focus for your spells. Also ignore the "Reload" weapon trait.
+
+:
+
+### Level 9: Magic Empowerement
+As a bonus action you can Empower any magical item you touch for 1 minute, once is done roll 1d12
+on a 1 the magic item will brake and you will need hours in order to repair it. While empowered consider the magic item 1 step higher, for example a +1 sword become a +2. For any other item is a DM discretion. You can Empower a magic item only once every hour. You can command your companion to do it as well.
+
+:
+
+### Level 10: Magic Item Adept
+You can now attune to up to four magic items at once. And you have 10 more Magic Creation point just for yourself that dosen't count to the limit.
+
+:
+
+### Level 13: Advanced Companion
+Your Companion become more tecnologically advanced. He can now have flying and swimming speed, he can adjust his size from medium to small as needed. Double his Hp, and increase his AC to 20. Now he can use your Proficency bonus to do anything. Also now you can use your bonus action to command him to do complex actions.
+
+:
+
+### Level 14: Flash of Genius
+When you or a creature you can see or you companion see, within 30 feet of you fails an ability check or a saving throw, you can take a Reaction to add a bonus to the roll, potentially causing it to succeed. The bonus equals your Intelligence modifier (minimum of +1).
+
+You can take this Reaction a number of times equal to your Intelligence modifier (minimum of once). You regain all expended uses when you finish a Short Rest.
+
+:
+\page
+### Level 18 Engeneering Specialization
+Chose one between gnomish or goblin engeneering
+
+* **Briliantly-precise Gnomish Engeneering**: - As per wish spell, you may create any effect, as you please in the form of a gadget, creation building or whatever fits your design. You may also replicate or create legendary-like weapon, armor or other mithical equipment in exsistance or of your imagination. Working with DM discretion you know exactly what you need and what it takes to accomplish that. The DM has to be very precise in the material, time and cost you need to make your creations. Your wish has NEVER any side effect, and it ALWAYS work as expected
+:
+
+* **Grand-Lustrous Goblin Engeneering**: - As per wish spell, you may create any effect, as you please in the form of a gadget, creation building or whatever fits your design. You may also replicate or create legendary-like weapon, armor or other mithical equipment in exsistance or of your imagination. Working with DM discretion you may get an idea of what you need, but you found a way to do it cheaper, faster and cooler. Your wish has ALWAYS side effects, some time negatives, some time positives, it NEVER works as expected; nevertheless the main purpose of the item should remain intact.
+
+
+
+:
+
+### Level 19: Epic Boon
+You gain an Epic Boon feat or another feat of your choice for which you qualify.
+
+:
+
+### Level 20: Artifact Creations
+As an Action you can create an artifact for your party, speficic for his class and specialization that last for 1 minute. Once is done you can't create the same artifacat untill you finish a long rest.
+
+\page
+
+## Mecha Specialization
+
+### Level 3 Mech Suit
+You crafted your own Mech Suit, while you are wearing your suit gain the following benefits:
+- Increase your AC by 3
+- Once on each of your turns, when you hit a creature, the creature has Disadvantage on attack rolls against creatures other than you until the start of your next turn.
+- You can use your Suit as an arcane focus for your spellcasting.
+
+Also you can customize your own suit choosing two options from the list below: 
+- Energy Shield: Gain Temp Hp equal to your Tinker lvl at the start of your each turn if you haven't recived any damage untill that moment.
+- Thunder Pulse: As a reaction whenever a creature make an attack roll against you, using a spell slot you can emanate a Thunder Pulse toward that creature, he must succed a Constitution saving throw, on fail suffer 2d8 Thunder damage and get pushed 10ft away from you, in this way a melee attack roll would end; on a success the creature take half damage and are not pushed away. You can spend a higher lvl of spell slot, increase the damage by 2d8 for any spell slot used after the 2nd.
+- Sledge Hammer: You crafted a BIG Hammer onto your suit, the hammer count as a melee weapon that you are proficency with, that deal 1d12 bludgeoning damage and you can use your INT mod to the attack and damage roll instead of the STR.
+- Lightweight: Increase your movement speed by 10ft, also you gain proficency in stealth check and advantage if you din't have it.
+- Giant Stature: As a bonus action you grow in size and stick your feet into the ground, doing so increase your size by 1 step, increase your reach by 5ft, gain 1 extra AC, your movement speed become 0 but you can't be pushed by any way. You can end this with a bonus action in any moment.
+
+:
+
+### Level 5 Extra Attack
+You can attack twice instead of once whenever you take the Attack action on your turn.
+
+:
+
+### Level 9 Improved Suit
+You can now choose 1 extra option from the list above and upgrade them:
+- Gain your Proficency bonus as Temp Hp from the Energy Shield
+- You can now add your INT mod to the thunder pulse damage.
+- Gain any 1 weapon mastery of your choice for the Sledge Hammer.
+- Increase the movement speed for lightweight by another 5ft and also halve the fall damage.
+- Gain 1 extra AC from the Giant Stature feat.
+
+:
+
+### Level 15 Perfected Suit
+Choose two options from the list below to fully customize your suit with powerfull armaments:
+- Rocket Fuel: Gain a flying speed equal to your movement speed, also as a bonus action you can active your full rocket power to double your movement speed util the end of your next turn. While under the effect of this bonus your attacks roll are made with advantage.
+- Hyper Beam: As an action once per long rest you can fully deploy your suit power, doing so every creature in a 60ft long and 15 ft widt line suffer 10d10+10 Force Damage.
+- Energy Sword: Every time you make an attack action, as part of the same action you can hit a creature with the energy sword, the sword deal 2d6 force damage and you can use your INT instead of STR for the attack and damage roll.
+- Impenetrable Field: As an action you create a 20ft impenetrable field around you, every friendly creature inside the field have advantage versus any saving throw, have the half cover condition and also have resistance to any magical damage. This field last untill you leave it, you can use it only once per long rest.
+- Metti quello che vuoi.

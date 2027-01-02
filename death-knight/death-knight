@@ -14,7 +14,7 @@
 
 {{margin-top:125px}}
 
-*(Draft - first brainstorm version. Numbers are not tuned yet.)*
+![cat warrior](https://wallpaperaccess.com/full/34240.jpg) {position:relative,left:0px,width:675px,mix-blend-mode:multiply}
 
 \page
 
@@ -72,8 +72,8 @@ You carry a cursed weapon that hungers for souls. When you finish a Long Rest, y
 **Souls.** Your Runeblade holds trapped **Souls**. You spend them to use your Death Powers. The Max Souls column of the Death Knight table shows how many Souls the Runeblade can hold. Souls stay in the Runeblade until you spend them: you don't lose them when you finish a rest. When you gain this feature, the Runeblade holds 3 Souls.
 
 **Harvest.** Once per turn, you can gain 1 Soul when one of the following happens:
-- A creature you can see dies within 30 feet of you. The creature can't be a Construct or a creature that a spell or other magic summoned or created. The DM can rule that a creature is too weak to hold a soul.
-- You hit a creature with an attack and the creature becomes Bloodied (it has half its Hit Points or fewer).
+- A creature you can see dies within 30 feet of you. The creature can't be a Construct or a creature that a spell or other magic summoned or created. The DM can rule that a creature is too weak to hold a soul, or that a particular creature may grant more then one soul.
+- You hit a creature with an attack and the creature becomes Bloodied (it has half its Hit Points or fewer) or the first time you attack a creature that is already Bloodied.
 - You score a Critical Hit with a weapon attack.
 
 **Feed the Blade.** As a Bonus Action, you can expend one of your Hit Point Dice (don't roll it) to gain 1 Soul. The Runeblade takes some of your own soul. This doesn't count toward Harvest's once-per-turn limit.
@@ -128,10 +128,10 @@ You learn to fill the air around you with the power of blood, frost, or unholy d
 
 **Entering a Presence.** As a Magic action, you enter one presence. You can be in only one presence at a time, so entering a different presence ends the current one. You can also end a presence (no action required).
 
-**Lingering Presence.** A presence doesn't end when you have the Incapacitated condition or die. It stays on you or your body for a number of rounds equal to your Death Knight level. If you are still Incapacitated or dead when that time ends, the presence ends.
+**Lingering Presence.** A presence doesn't end when you have the Incapacitated condition or die. It stays on you or your body for a number of days equal to your Death Knight level. If you are still Incapacitated or dead when that time ends, the presence ends.
 :
 ***Blood Presence.*** *The air tastes of iron. Small cuts don't stop bleeding, spilled blood stays warm and liquid, and Beasts nearby become restless and hungry.*
-- Each creature in the Emanation counts as Bloodied. This doesn't trigger Harvest.
+- Each creature in the Emanation counts as Bloodied.
 
 ***Frost Presence.*** *The temperature falls below freezing. Frost covers every surface, breath turns to mist, and the surface of water in the Emanation freezes into ice that can hold a Medium creature.*
 - The Emanation is Difficult Terrain.
@@ -139,7 +139,13 @@ You learn to fill the air around you with the power of blood, frost, or unholy d
 ***Unholy Presence.*** *Everything becomes unholy. Nonmagical plants in the Emanation wither and die, food and water spoil, and flames burn a sickly green.*
 - Radiant damage dealt to a creature in the Emanation becomes Necrotic damage.
 - Positive energy turns negative. When a creature in the Emanation would regain Hit Points, it takes Necrotic damage equal to that number instead. Temporary Hit Points aren't affected.
-- Undead are already reversed, so negative energy restores them. An Undead in the Emanation, including you because of Undeath, regains Hit Points normally, and Life Rejects You doesn't apply to you while you are in the Emanation.
+
+{{note
+##### Positive vs Negative energy
+Undead are already reversed, so negative energy restores hp to them them while radiant and healing spell damages them. Because of this, actions like Death Strike would still heal you normally, and is not reversed, and spell like healing word, could technically damage a non undead target.
+}}
+
+
 
 \page
 ### Level 2: Runeforging *(Draft)*
@@ -151,7 +157,7 @@ Whenever you finish a Long Rest, you can carve one of the runes below into your 
 
 ***Rune of the Stoneskin Gargoyle.*** While you hold the Runeblade, you gain a +1 bonus to Armor Class.
 
-***Rune of Spellbreaking.*** While you hold the Runeblade, you have Advantage on saving throws against spells.
+***Rune of Spellbreaking.*** While you hold the Runeblade, you may chose to have Advantage on saving throws against spells. When Rune of Spellbreaking makes you pass a roll succesfully, you need a expend a soul to use this again, or finish a Long Rest.
 
 
 
@@ -181,7 +187,7 @@ You roll the weapon's damage dice three times at Death Knight level 11 and four 
 
 **Other Extra Attacks.** Whenever a feature or spell would let you make an extra weapon attack, such as Extra Attack from another class, the *Haste* spell, or a Shaman's Bloodlust, you can give up that attack. If you do, the next time you hit with the Runeblade on the same turn, you roll the weapon's damage dice one more time. *(Draft: remove if too strong.)*
 
-::::::
+
 
 ### Level 6: Soul Reaper *(Draft)*
 You can harvest a soul even after its creature dies. As a Magic action, you can touch the corpse of a creature that died within the last hour to gain 1 Soul. The corpse must meet the Harvest rules, and nobody can have harvested its Soul already. This doesn't count toward Harvest's once-per-turn limit.
@@ -193,29 +199,37 @@ At Death Knight level 14, the creature can have died within the last 10 days.
 ### Level 9: Dread Presences *(Draft)*
 Your presences grow. Each presence is a 20-foot Emanation, and it gains its Dread effect below.
 
-***Dread Blood.*** The wounds don't close. A creature that starts its turn in the Emanation loses 1 Hit Point.
+***Dread Blood.*** The wounds don't close. A creature that starts its turn in the Emanation loses 1 Hit Point, and can't regain hit points. trough positive energy
 
-***Dread Frost.*** A creature that starts its turn in the Emanation has its Speed reduced by 10 feet until the start of its next turn.
+***Dread Frost.*** A creature that starts its turn in the Emanation has its Speed reduced by 10 feet until the start of its next turn. Immuniy to difficult terrain now is ignored and target loses half their movement speed instead
 
-***Dread Unholy.*** Creatures in the Emanation have Disadvantage on Death Saving Throws. An Undead in the Emanation has Advantage on saving throws against effects that turn Undead.
+***Dread Unholy.*** Creatures in the Emanation have Disadvantage on Death Saving Throws. You gain advantage on Social rolls ( at DM discretion )
+- **Unholy Specialization.** When a creature restores Hit Points to a Plagued creature, or to a creature in the Emanation, the healer must succeed on a Constitution saving throw against your Death Power save DC (Charisma) or become Plagued. *The sick infect those who tend to them.*
 
 :
+
+{{note
+##### Dread Unholy
+You are an harbringer of death, everything you touch decay and rot at sight, thus people can become afraid of you, either by threathening to rot them(intimidation), you show them your power that it can be theirs(persuasion), you do a little show off of your unholiness (performance)
+
+ ***These are just example*** and at dm Discretion you could use the dread Unholy to work at your advantage in different ways
+}}
 
 ### Level 13: Presence Weaving *(Draft)*
 You can enter a presence as a Bonus Action instead of a Magic action.
 
-In addition, when you enter a presence, you can choose a number of creatures up to your Proficiency Bonus. Your presence doesn't affect them until you enter a presence again. You can't choose yourself: the presence always takes its toll on you. *(Draft: caveat to be tested.)*
+In addition, when you enter a presence, you can choose a number of creatures up to your Proficiency Bonus. Your presence might not affect them. They can roll against your save dc ( Constitution for blood and frost, Charisma for unholy). On a success they are not affected by your presence untill you change them, otherwise they suffer the consequences as normal.
 
-:
+\page
 
 ### Level 18: Frozen Throne *(Draft)*
 Your presences are a 30-foot Emanation, and each one gains its Throne effect below in addition to its Dread effect.
 
-***Throne of Blood.*** A creature that starts its turn in the Emanation loses Hit Points equal to your Proficiency Bonus instead of 1. A creature in the Emanation can't regain Hit Points above half its Hit Point maximum.
+***Throne of Blood.*** A creature that starts its turn in the Emanation loses Hit Points equal to your Proficiency Bonus instead of 1.
 
 ***Throne of Frost.*** Creatures in the Emanation lose Resistance to Cold damage, and a creature with Immunity to Cold damage has Resistance to it instead. A creature that starts its turn in the Emanation can't take Reactions until the start of its next turn.
 
-***Throne of Unholy.*** Creatures in the Emanation lose Resistance to Necrotic damage, and a creature with Immunity to Necrotic damage has Resistance to it instead. An Undead that starts its turn in the Emanation regains Hit Points equal to your Proficiency Bonus.
+***Throne of Unholy.*** Creatures in the Emanation lose Resistance to Necrotic damage, and a creature with Immunity to Necrotic damage has Resistance to it instead. Harvesting a soul with this presence summon a skeleton warrior
 
 :
 
@@ -428,29 +442,33 @@ You end the Grappled and Restrained conditions on yourself. For the duration, yo
 *Constitution. The Blood Death Knight holds the line and refuses to die.*
 
 ### Level 3: Heart Strike
-When you hit a creature with the Runeblade as part of the Attack action, one other creature of your choice within 5 feet of you or the target takes Necrotic damage equal to your Constitution modifier.
+When you hit a creature with the Runeblade as part of the Attack action, up to 2 other bloodied creature of your choice within 5 feet of you or the target takes Necrotic damage equal to your Constitution modifier.
 
 In addition, when you use Death Strike, you regain at least twice your Constitution modifier in Hit Points.
 
 :
 
 ### Level 7: Vampiric Blood
-*2 Souls.* As a Bonus Action, you gain Temporary Hit Points equal to your Death Knight level. For 1 minute, Death Strike restores Hit Points equal to all the damage the attack deals instead of half.
+*2 Souls.* As a Bonus Action, you gain Temporary Hit Points equal to your Death Knight level. For 1 minute, Death Strike costs no Souls while you are bloodied.
 
 :
 
 ### Level 10: Gorefiend's Grasp
-When you use Death Grip, you can spend 1 more Soul to target each creature of your choice within 15 feet of a point within range instead of one creature. Each target makes the save separately and is pulled to an unoccupied space as close to you as possible.
+When you use Death Grip, you can chose instead to target each creature of your choice within 15 feet of a point within range instead of one creature. Each target makes the save separately and is pulled to an unoccupied space as close to you as possible. Once you perform this action, you can perform it again only after finishing a short or long rest
 
 :
 
 ### Level 15: Dancing Rune Weapon
-*3 Souls.* As a Bonus Action, you summon a spectral copy of your Runeblade for 1 minute. When you take the Attack action, the copy makes one melee attack against a creature within 5 feet of you, using your attack bonus and the Runeblade's damage. It can deal the extra dice of Empowered Runeblade.
+Startig at level 15 a spectral copy of your runeblade dances around you, and floats around near you at DM discretion.
+Heart Strike can now damage target up to 15ft of range.
+Whenever you inflict damage to a bloodied target, as part of the same action you can expend a soul to force the dancing rune weapon to strike perform an attack roll with the rune weapon (same as yours) , wich deals half your damage. The target of your rune weapon is decided by a d4. Assign each Heart Strike target a number between 2,3,4 the result of the d4 dictates which target it strikes. On a 1 the Rune Weapon refuses to strike refunding the soul expended but granting you +1 to ac untill the start of your next turn.
 
 :
 
 ### Level 17: Purgatory
-When you drop to 0 Hit Points and don't die outright, you can drop to 1 Hit Point instead and gain Temporary Hit Points equal to twice your Death Knight level. Once you use this feature, you can't use it again until you finish a Long Rest.
+When you drop to 0 Hit Points and don't die outright and gain purgatory. You can drop to 1 Hit Point instead and gain Temporary Hit Points equal to your  twice your maximum hp. While purgatory is active, all your damage done is halved, but all your healt gained is doubled. After one minute or after you reach your maximum hp purgatory ends.
+In any circumstance, when purgatory finishes, you suffer damage equal to your maximum hp.
+Once you use this feature, you can't use it again until you finish a Long Rest.
 
 \page
 
@@ -467,16 +485,19 @@ When you hit a creature with the Runeblade as part of the Attack action while yo
 ### Level 7: Howling Blast
 *2 Souls.* As a Bonus Action, you release a blast of cold in a 15-foot Cone. Each creature in the Cone makes a Constitution saving throw. On a failed save, a creature takes 4d8 Cold damage and its Speed is halved until the start of your next turn. On a success, it takes half as much damage only.
 
+Howling Blast costs 0 souls against target with 0 movement speed.
+
+Howling Blast damage is incrased to 6d8 at level 11 and 8d8 at level 17
+
 :
 
 ### Level 10: Remorseless Winter
-*2 Souls.* As a Bonus Action, you start a blizzard in a 10-foot Emanation from you for 1 minute. The first time on a turn that an enemy enters the Emanation or starts its turn there, it must succeed on a Strength saving throw or have a Speed of 0 until the start of its next turn.
+Creatures inside your presence must make a con save or have their movement speed reduced by 5 untill the end of your next turn for every turn they failed this saving throw, possibly reducing their movement speed to 0. Creatures with a movement speed of 0 automatically pass the next saving throw against Remortless winter
 
 :
 
-### Level 15: Pillar of Frost
-*3 Souls.* As a Bonus Action, you become an icy pillar of strength for 1 minute. You have Advantage on Strength checks and Strength saving throws, you can't be moved against your will or knocked Prone, and your weapon attacks deal extra Cold damage equal to your Constitution modifier.
-
+### Level 15: Enanched Rune Weapom
+Perform a weapon attack as a Bonus Action and gain 2 souls. You can perform this feature again only after ending a short or long rest 
 :
 
 ### Level 17: Breath of Sindragosa
@@ -485,40 +506,73 @@ When you hit a creature with the Runeblade as part of the Attack action while yo
 \page
 
 ## Unholy Specialization *(Draft)*
-*Charisma. The Unholy Death Knight commands the dead and spreads plague.*
+*Charisma. The Unholy Death Knight is a walking plague. Where you pass, sickness follows, and it does not care whose side anyone is on.*
 
-### Level 3: Raise Dead
-You raise a **Risen Ghoul** that serves you. It is friendly to you and your allies and obeys your commands. It acts during your turn. On your turn, you can command it (no action required) to move. When you take the Attack action, the ghoul can take a Reaction to make one Claw attack. If you don't give it a command, it takes the Dodge action.
+### Level 3: Virulent Plague
+Your Runeblade carries a sickness born of your Unholy Presence. A creature infected by it has the **Plagued** condition.
 
-If the ghoul dies, you can raise it again as a Magic action by spending 1 Soul, or when you finish a Long Rest.
+**Infect.** Once on each of your turns, when you hit a creature with the Runeblade, it must succeed on a Constitution saving throw against your Death Power save DC (Charisma) or become Plagued.
+
+**Plagued.** A Plagued creature is either Plagued or it isn't: the plague doesn't stack, deal damage on its own, or need a duration tracked. While Plagued, a creature counts as being inside your Unholy Presence, wherever it is and whatever presence you are in. Healing turns into Necrotic damage for it, and Radiant damage dealt to it becomes Necrotic.
+
+**Ending the Plague.** The plague ends on a creature when you Scourge it (see below), when any effect ends a disease or the Poisoned condition on it (such as *Lesser Restoration* or Lay on Hands), or when it finishes a Long Rest.
+
+**Immunity.** Constructs and Undead can't become Plagued. You count as Undead because of Undeath, so you are a carrier and not a victim, unless a feature says otherwise.
 
 {{note
-##### Risen Ghoul
-*Medium Undead*
-- **AC** 13 + your Proficiency Bonus
-- **HP** 5 + five times your Death Knight level
-- **Speed** 30 ft.
-- **Str** 16, **Dex** 14, **Con** 14, **Int** 3, **Wis** 10, **Cha** 6
-- **Immunities** Poison; Charmed, Exhaustion, Poisoned
-- ***Claw.*** *Melee Attack Roll:* your Death Power attack bonus (Charisma), reach 5 ft. *Hit:* 1d8 + your Charisma modifier Slashing damage.
+##### Plague and Undead
+The plague brings your Unholy Presence with it, so it follows the same Positive vs Negative energy rule. An Undead that counts as being in the presence is already reversed. That is why Undead are immune: the plague has nothing left to corrupt in them.
 }}
 
-:
+### Level 3: Scourge Strike
+Once on each of your turns, when you hit a Plagued creature with the Runeblade, you can **Scourge** it instead of using Infect. The plague bursts out of the wound. The creature takes an extra 2d6 Necrotic damage and is no longer Plagued. Then one other creature of your choice within 5 feet of it must succeed on a Constitution saving throw or become Plagued.
 
-### Level 7: Defile
-You always know the Death and Decay Death Power, and it doesn't count against your Death Powers Known. When you use it, you can center the area on yourself, and it moves with you. Creatures of your choice in the area have Disadvantage on saving throws against your Death Powers.
+The extra damage increases by 1d6 at Death Knight levels 5, 11, and 17.
 
-:
-
-### Level 10: Dark Transformation
-*2 Souls.* As a Bonus Action, you turn your Risen Ghoul into an abomination for 1 minute. It becomes Large, gains Temporary Hit Points equal to twice your Death Knight level, and its Claw deals an extra 1d8 Necrotic damage.
+*On each hit you choose to spread the plague or to cash it in: infect, burst, jump, repeat.*
 
 :
 
-### Level 15: Apocalypse
-*3 Souls.* As a Bonus Action, you raise two more Risen Ghouls for 1 minute. They use the Risen Ghoul rules, but you can't use Dark Transformation on them. When the duration ends, they crumble to dust.
+### Level 7: Epidemic
+While you are in Unholy Presence, you gain the following benefits:
+- Plagued creatures have Disadvantage on saving throws against your Death Powers.
+- When you Scourge a creature, the plague can jump to any creature of your choice in your Unholy Presence, not only to a creature within 5 feet of the target.
+- When you use Corpse Exploder on the corpse of a creature that died while Plagued, each creature that fails its save also becomes Plagued.
 
 :
 
-### Level 17: Army of the Dead
-As a Magic action, you raise an army of the dead for 1 minute. *(To be designed: keep it to one roll per turn, no separate turns for each ghoul.)* Once you use this feature, you can't use it again until you finish a Long Rest.
+### Level 10: Outbreak
+*2 Souls.* As a Bonus Action, you release the plague in a wave. Each creature in your presence's Emanation, other than you, must succeed on a Constitution saving throw against your Death Power save DC (Charisma) or become Plagued.
+
+Outbreak doesn't spare your allies. Only the creatures who resisted your presence through Presence Weaving are left out.
+
+:
+
+### Level 15: Festering Eruption
+When a Plagued creature dies, its body bursts. Each creature within 10 feet of it makes a Constitution saving throw against your Death Power save DC (Charisma). On a failure, a creature takes 4d6 Necrotic damage and becomes Plagued. On a success, it takes half as much damage and isn't Plagued.
+
+A creature killed by an eruption erupts too. This affects every creature in range, you and your allies included.
+
+\page
+
+### Level 17: Defile
+*The ground rots under them, and the rot feeds on whoever stands in it.*
+
+As a Magic action while you are in Unholy Presence, you corrupt a point on the ground that you can see within 60 feet of you. A **Defile** rises there: a 5-foot Cube of black rot. It lasts 1 minute, and you can't end it early. Once you use this feature, you can't use it again until you finish a Long Rest.
+
+**The Rot Rises.** The Defile is always as tall as it is wide. Its base stays on the ground, so it grows outward and upward at the same time. Flying doesn't help for long: as the rot spreads across the ground, it also climbs higher into the air.
+
+**Feeding.** A creature that enters the Defile for the first time on a turn, or starts its turn there, must make a Constitution saving throw against your Death Power save DC (Charisma). On a failure, it takes **1d6 Necrotic damage for every 5 feet of the Defile's size**. On a success, it takes half as much damage. Plagued creatures have Disadvantage on this save. This includes you and your allies.
+
+**Growth.** At the start of each of your turns, if at least one creature fed the Defile since your last turn, the Defile **doubles** in size (5, 10, 20, 40 feet), spreading out from its center. It can grow to a maximum size of 60 feet. If nothing fed it, it stays the same size.
+
+**Carriers.** Undead (you included) take no damage from the Defile, but they still feed it whenever they would have made the save.
+
+{{note
+##### Running Defile
+You only track one number: the Defile's size. Its size sets its damage (a 20-foot Defile deals 4d6) and its height. Put a die on the map to show the size.
+
+A Defile that nobody touches stays small. Every round that something stays inside, it doubles. A creature that stays put takes 1d6, then 2d6, 4d6, 8d6, and finally 12d6 at the 60-foot maximum. Its height doubles along with it: 5, 10, 20, 40, then 60 feet. A flyer hovering 30 feet up is safe for three rounds, then gets swallowed.
+
+Ground creatures can outrun it, but only if they leave right away. Because Undead feed it without taking damage, a Death Knight standing inside keeps it doubling every round. That turns the Defile into a clock your own party has to run from.
+}}
